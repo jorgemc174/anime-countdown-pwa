@@ -1,38 +1,6 @@
 {
   "releases": [
     {
-      "id": "schedule-hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa-8-2026-12-06t17-06-00-01-00",
-      "animeKey": "hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa",
-      "titles": [
-        "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
-        "The Lonely Snow Widow and the Cursed Ring",
-        "人付き合いが苦手な未亡人の雪女さんと呪いの指輪"
-      ],
-      "title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
-      "route": "hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa",
-      "episode": "Ep 8",
-      "episodeNumber": "8",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2026-12-06T16:06:00.000Z",
-      "originalReleaseDate": "2026-12-06T16:06:00.000Z",
-      "service": "No legal platform",
-      "serviceUrl": "",
-      "allServices": [],
-      "hasAllowedPlatform": false,
-      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa-0f212be0a77629006e5418afb775701d.jpg",
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-11-30T00:26:16.730Z",
-      "officialSources": [
-        "https://anime-yukionna.af-original.com/",
-        "https://anime-yukionna.af-original.com/en/"
-      ],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed"
-    },
-    {
       "id": "schedule-detective-conan-1222-2026-12-05t13-30-00-01-00",
       "animeKey": "detective-conan",
       "titles": [
@@ -460,6 +428,83 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9c3aad11-76d3-4cc0-bea3-087c1947a3ef"
       },
       "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa-8-2026-12-06t17-06-00-01-00",
+      "animeKey": "hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa",
+      "titles": [
+        "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+        "The Lonely Snow Widow and the Cursed Ring",
+        "人付き合いが苦手な未亡人の雪女さんと呪いの指輪"
+      ],
+      "title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+      "route": "hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa",
+      "episode": "Ep 8",
+      "episodeNumber": "8",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2026-12-06T16:06:00.000Z",
+      "originalReleaseDate": "2026-12-06T16:06:00.000Z",
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/hitozukiai-ga-nigate-na-miboujin-no-yukionna-san-to-noroi-no-yubiwa-0f212be0a77629006e5418afb775701d.jpg",
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-11-30T00:26:16.730Z",
+      "officialSources": [
+        "https://anime-yukionna.af-original.com/",
+        "https://anime-yukionna.af-original.com/en/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "anilistOffers": [
+        {
+          "service": "OceanVeil",
+          "url": "https://oceanveil.net/anime_titles/523"
+        }
+      ],
+      "basePlatforms": {
+        "service": "No legal platform",
+        "serviceUrl": "",
+        "allServices": [],
+        "hasAllowedPlatform": false
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "The Lonely Snow Widow and the Cursed Ring",
+            "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+            "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
+            "The Shy Snow Woman and the Cursed Ring"
+          ],
+          "anilistOffers": [
+            {
+              "service": "OceanVeil",
+              "url": "https://oceanveil.net/anime_titles/523"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-11-30T00:26:19.430Z",
+          "lastAttemptAt": "2026-11-30T00:26:19.430Z",
+          "inputSignature": "[\"SHOW\",null,[\"Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa\",\"The Lonely Snow Widow and the Cursed Ring\",\"The Shy Snow Woman and the Cursed Ring\",\"人付き合いが苦手な未亡人の雪女さんと呪いの指輪\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-11-30T00:26:19.430Z",
+      "serviceUrls": {
+        "OceanVeil": "https://oceanveil.net/anime_titles/523"
+      },
+      "platformStatus": "not-found",
       "platformStale": false
     }
   ]
