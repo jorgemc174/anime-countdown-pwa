@@ -160,8 +160,8 @@
       "episodeNumber": "9",
       "airType": "SUB",
       "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2026-12-05T18:00:00.000Z",
+      "scheduleStatus": "pending",
+      "releaseDate": null,
       "originalReleaseDate": "2026-12-05T18:00:00.000Z",
       "service": "Bilibili",
       "serviceUrl": "https://www.bilibili.tv/en/media/2433041",
@@ -192,7 +192,7 @@
       "anilistScore": 75,
       "confirmedSubDate": "",
       "officialEvidence": [],
-      "lastDelayCheck": "2026-11-25T19:24:09.583Z",
+      "lastDelayCheck": "2026-12-05T18:08:32.164Z",
       "officialSources": [
         "https://nama-anaru.com/",
         "https://aniplexusa.com/studentholes/"
