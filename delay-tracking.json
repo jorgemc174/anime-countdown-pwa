@@ -144,104 +144,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-seitokai-ni-mo-ana-wa-aru-9-2026-12-05t19-00-00-01-00",
-      "animeKey": "seitokai-ni-mo-ana-wa-aru",
-      "titles": [
-        "Seitokai ni mo Ana wa Aru!",
-        "Even the Student Council Has Its Holes!",
-        "生徒会にも穴はある！",
-        "生穴る",
-        "NamaAnaru",
-        "สภานักเรียนฉบับรั่ว!"
-      ],
-      "title": "Seitokai ni mo Ana wa Aru!",
-      "route": "seitokai-ni-mo-ana-wa-aru",
-      "episode": "Ep 9",
-      "episodeNumber": "9",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "pending",
-      "releaseDate": null,
-      "originalReleaseDate": "2026-12-05T18:00:00.000Z",
-      "service": "Bilibili",
-      "serviceUrl": "https://www.bilibili.tv/en/media/2433041",
-      "allServices": [
-        "Bilibili"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
-      "anilistId": 191656,
-      "anilistOffers": [
-        {
-          "service": "OceanVeil",
-          "url": "https://oceanveil.net/anime_titles/542"
-        },
-        {
-          "service": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2433041"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/28ki6pjn6a1"
-        }
-      ],
-      "anilistTitle": "Even the Student Council Has Its Holes!",
-      "anilistUrl": "https://anilist.co/anime/191656",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 75,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-05T18:08:32.164Z",
-      "officialSources": [
-        "https://nama-anaru.com/",
-        "https://aniplexusa.com/studentholes/"
-      ],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed",
-      "basePlatforms": {
-        "service": "Bilibili",
-        "serviceUrl": "https://www.bilibili.tv/en/media/2433041",
-        "allServices": [
-          "Bilibili"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "no-offers",
-          "offers": [],
-          "justwatchId": "ts471256",
-          "matchedTitle": "Seitokai ni mo Ana wa Aru!",
-          "aliases": [
-            "Even the Student Council Has Its Holes!",
-            "Seitokai ni mo Ana wa Aru!",
-            "生徒会にも穴はある！",
-            "生穴る",
-            "NamaAnaru",
-            "สภานักเรียนฉบับรั่ว!"
-          ],
-          "season": null,
-          "lookupVersion": 9,
-          "checkedAt": "2026-11-25T19:24:14.749Z",
-          "lastAttemptAt": "2026-11-25T19:24:14.749Z",
-          "inputSignature": "[\"TV\",null,[\"Anche il consiglio studentesco cade in fallo!\",\"Even the Student Council Has Its Holes !\",\"Even the Student Council Has Its Holes!\",\"NamaAnaru\",\"Seitokai ni mo Ana wa Aru!\",\"สภานักเรียนฉบับรั่ว!\",\"生徒会にも穴はある！\",\"生穴る\"]]"
-        }
-      },
-      "platformSource": "anilist",
-      "jwVerified": false,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-11-25T19:24:14.749Z",
-      "serviceUrls": {
-        "OceanVeil": "https://oceanveil.net/anime_titles/542",
-        "Bilibili TV": "https://www.bilibili.tv/en/media/2433041",
-        "iQ": "https://www.iq.com/album/28ki6pjn6a1"
-      },
-      "platformStatus": "no-offers",
-      "platformStale": false
-    },
-    {
       "id": "schedule-psyяen-7-2026-11-30t15-30-00-01-00",
       "animeKey": "psyяen",
       "titles": [
@@ -341,7 +243,8 @@
       "titles": [
         "Battle Spirits [Re] Zekkai No Ku",
         "Battle Spirits [Re] 絶界の空",
-        "Battle Spirits [Re] Zekkai no Kuu"
+        "Battle Spirits [Re] Zekkai no Kuu",
+        "Battle Spirits [Re]: ห้วงมิติเขตแดนสัมบูรณ์"
       ],
       "title": "Battle Spirits [Re] Zekkai No Ku",
       "route": "battle-spirits-re-zekkai-no-ku",
@@ -505,6 +408,104 @@
         "OceanVeil": "https://oceanveil.net/anime_titles/523"
       },
       "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-seitokai-ni-mo-ana-wa-aru-9-2026-12-05t19-00-00-01-00",
+      "animeKey": "seitokai-ni-mo-ana-wa-aru",
+      "titles": [
+        "Seitokai ni mo Ana wa Aru!",
+        "Even the Student Council Has Its Holes!",
+        "生徒会にも穴はある！",
+        "生穴る",
+        "NamaAnaru",
+        "สภานักเรียนฉบับรั่ว!"
+      ],
+      "title": "Seitokai ni mo Ana wa Aru!",
+      "route": "seitokai-ni-mo-ana-wa-aru",
+      "episode": "Ep 9",
+      "episodeNumber": "9",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "pending",
+      "releaseDate": null,
+      "originalReleaseDate": "2026-12-05T18:00:00.000Z",
+      "service": "Bilibili",
+      "serviceUrl": "https://www.bilibili.tv/en/media/2433041",
+      "allServices": [
+        "Bilibili"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png",
+      "anilistId": 191656,
+      "anilistOffers": [
+        {
+          "service": "OceanVeil",
+          "url": "https://oceanveil.net/anime_titles/542"
+        },
+        {
+          "service": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2433041"
+        },
+        {
+          "service": "iQ",
+          "url": "https://www.iq.com/album/28ki6pjn6a1"
+        }
+      ],
+      "anilistTitle": "Even the Student Council Has Its Holes!",
+      "anilistUrl": "https://anilist.co/anime/191656",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 75,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-06T00:13:06.039Z",
+      "officialSources": [
+        "https://nama-anaru.com/",
+        "https://aniplexusa.com/studentholes/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "Bilibili",
+        "serviceUrl": "https://www.bilibili.tv/en/media/2433041",
+        "allServices": [
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "no-offers",
+          "offers": [],
+          "justwatchId": "ts471256",
+          "matchedTitle": "Seitokai ni mo Ana wa Aru!",
+          "aliases": [
+            "Even the Student Council Has Its Holes!",
+            "Seitokai ni mo Ana wa Aru!",
+            "生徒会にも穴はある！",
+            "生穴る",
+            "NamaAnaru",
+            "สภานักเรียนฉบับรั่ว!"
+          ],
+          "season": null,
+          "lookupVersion": 9,
+          "checkedAt": "2026-11-25T19:24:14.749Z",
+          "lastAttemptAt": "2026-11-25T19:24:14.749Z",
+          "inputSignature": "[\"TV\",null,[\"Anche il consiglio studentesco cade in fallo!\",\"Even the Student Council Has Its Holes !\",\"Even the Student Council Has Its Holes!\",\"NamaAnaru\",\"Seitokai ni mo Ana wa Aru!\",\"สภานักเรียนฉบับรั่ว!\",\"生徒会にも穴はある！\",\"生穴る\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-11-25T19:24:14.749Z",
+      "serviceUrls": {
+        "OceanVeil": "https://oceanveil.net/anime_titles/542",
+        "Bilibili TV": "https://www.bilibili.tv/en/media/2433041",
+        "iQ": "https://www.iq.com/album/28ki6pjn6a1"
+      },
+      "platformStatus": "no-offers",
       "platformStale": false
     }
   ]
