@@ -1,148 +1,106 @@
 {
   "releases": [
     {
-      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-11-2026-12-19t16-00-00-01-00",
-      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
+      "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
+      "animeKey": "magic-knight-rayearth-2026",
       "titles": [
-        "Marronnier Oukoku no Shichinin no Kishi",
-        "The Seven Knights of the Marronnier Kingdom",
-        "マロニエ王国の七人の騎士",
-        "Siedmiu Rycerzy Królestwa Marronnier",
-        "Os Sete Cavaleiros do Reino Marronnier",
-        "Los siete caballeros del Reino Marronnier",
-        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+        "Magic Knight Rayearth (2026)",
+        "魔法騎士レイアース (2026)",
+        "Magical Knight Rayearth New Project",
+        "เมจิกไนต์ เรย์เอิร์ธ"
       ],
-      "title": "Marronnier Oukoku no Shichinin no Kishi",
-      "route": "marronnier-oukoku-no-shichinin-no-kishi",
+      "title": "Magic Knight Rayearth (2026)",
+      "route": "magic-knight-rayearth-shin-anime",
       "episode": "Ep 11",
       "episodeNumber": "11",
       "airType": "SUB",
       "delayed": true,
       "scheduleStatus": "rescheduled",
-      "releaseDate": "2026-12-19T15:00:00.000Z",
-      "originalReleaseDate": "2026-12-19T15:00:00.000Z",
-      "service": "Prime Video",
-      "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
-      "allServices": [
-        "Apple TV+",
-        "Prime Video"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
-      "anilistId": 212799,
-      "anilistOffers": [
-        {
-          "service": "Prime Video",
-          "url": "https://www.amazon.com/dp/B0HG6N5R36"
-        }
-      ],
-      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
-      "anilistUrl": "https://anilist.co/anime/212799",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 71,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-13T21:53:23.390Z",
-      "officialSources": [
-        "https://www.nhk-character.com/chara/marronnier/"
-      ],
-      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
-      "delayResearchStatus": "error"
-    },
-    {
-      "id": "schedule-psyяen-7-2026-11-30t15-30-00-01-00",
-      "animeKey": "psyяen",
-      "titles": [
-        "PSYЯEN",
-        "PSYREN",
-        "PSYЯEN -サイレン-",
-        "PSYREN -サイレン-",
-        "САЙРЕН"
-      ],
-      "title": "PSYЯEN",
-      "route": "psyren",
-      "episode": "Ep 7",
-      "episodeNumber": "7",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2026-12-07T14:30:00.000Z",
-      "originalReleaseDate": "2026-11-30T14:30:00.000Z",
+      "releaseDate": "2027-01-06T15:15:00.000Z",
+      "originalReleaseDate": "2027-01-06T15:15:00.000Z",
       "service": "Crunchyroll",
-      "serviceUrl": "https://crunchyroll.com/series/GT00371866/psyren",
+      "serviceUrl": "https://crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
       "allServices": [
         "Apple TV+",
         "Crunchyroll"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg",
-      "anilistId": 204011,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
+      "anilistId": 178868,
       "anilistOffers": [
         {
           "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
+          "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT"
         }
       ],
-      "anilistTitle": "PSYREN",
-      "anilistUrl": "https://anilist.co/anime/204011",
+      "anilistTitle": "Magic Knight Rayearth (2026)",
+      "anilistUrl": "https://anilist.co/anime/178868",
       "anilistFormat": "TV",
       "anilistYear": null,
       "anilistScore": 69,
       "confirmedSubDate": "",
       "officialEvidence": [],
-      "lastDelayCheck": "2026-11-25T19:24:09.583Z",
+      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
       "officialSources": [
-        "https://psyren-anime.com/",
-        "https://psyren-anime-global.com/"
+        "https://rayearth-anime.com/"
       ],
       "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed",
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://crunchyroll.com/series/GT00371866/psyren",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384252FRFR",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.859f6f1e-02c3-4d8d-83f5-4f2971a4d06a",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts492175",
-          "matchedTitle": "Psyren",
-          "aliases": [],
-          "season": 1,
-          "lookupVersion": 9,
-          "checkedAt": "2026-11-25T19:24:14.749Z",
-          "lastAttemptAt": "2026-11-25T19:24:14.749Z",
-          "inputSignature": "[\"TV\",null,[\"PSYREN\",\"PSYREN -サイレン-\",\"PSYЯEN\",\"PSYЯEN -サイレン-\",\"Psyren\",\"САЙРЕН\"]]"
+      "delayResearchStatus": "unconfirmed"
+    },
+    {
+      "id": "schedule-keroro-gunsou-13-2027-01-09t02-00-00-01-00",
+      "animeKey": "keroro-gunsou",
+      "titles": [
+        "Keroro Gunsou☆",
+        "KERORO☆",
+        "ケロロ軍曹☆",
+        "Sgt. Frog☆"
+      ],
+      "title": "Keroro Gunsou☆",
+      "route": "keroro-gunsou-2026",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T01:00:00.000Z",
+      "originalReleaseDate": "2027-01-09T01:00:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00383995/keroro",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
+      "anilistId": 216557,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383995/"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@keroro"
         }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-11-25T19:24:14.749Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252FRFR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.859f6f1e-02c3-4d8d-83f5-4f2971a4d06a"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
+      ],
+      "anilistTitle": "KERORO☆",
+      "anilistUrl": "https://anilist.co/anime/216557",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 59,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
+      "officialSources": [
+        "https://www.bn-pictures.co.jp/keroro-anime/tv/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error"
     },
     {
       "id": "schedule-battle-spirits-re-zekkai-no-ku-10-2026-12-15t15-30-00-01-00",
@@ -332,6 +290,101 @@
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389351JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4aaa4105-e30f-4615-a315-ac838b9e7195"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-11-2026-12-19t16-00-00-01-00",
+      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
+      "titles": [
+        "Marronnier Oukoku no Shichinin no Kishi",
+        "The Seven Knights of the Marronnier Kingdom",
+        "マロニエ王国の七人の騎士",
+        "Siedmiu Rycerzy Królestwa Marronnier",
+        "Os Sete Cavaleiros do Reino Marronnier",
+        "Los siete caballeros del Reino Marronnier",
+        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+      ],
+      "title": "Marronnier Oukoku no Shichinin no Kishi",
+      "route": "marronnier-oukoku-no-shichinin-no-kishi",
+      "episode": "Ep 11",
+      "episodeNumber": "11",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2026-12-19T15:00:00.000Z",
+      "originalReleaseDate": "2026-12-19T15:00:00.000Z",
+      "service": "Prime Video",
+      "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
+      "allServices": [
+        "Apple TV+",
+        "Prime Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
+      "anilistId": 212799,
+      "anilistOffers": [
+        {
+          "service": "Prime Video",
+          "url": "https://www.amazon.com/dp/B0HG6N5R36"
+        }
+      ],
+      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
+      "anilistUrl": "https://anilist.co/anime/212799",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 71,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-13T21:53:23.390Z",
+      "officialSources": [
+        "https://www.nhk-character.com/chara/marronnier/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error",
+      "basePlatforms": {
+        "service": "Prime Video",
+        "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
+        "allServices": [
+          "Apple TV+",
+          "Prime Video"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Prime Video",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Amazon Prime Video with Ads",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts530857",
+          "matchedTitle": "Los siete caballeros del Reino Marronnier",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-13T21:53:24.149Z",
+          "lastAttemptAt": "2026-12-13T21:53:24.149Z",
+          "inputSignature": "[\"TV\",null,[\"Die sieben Ritter des Königreichs der Marronniers\",\"I sette cavalieri del regno di Marronnier\",\"Les 7 Chevaliers du Royaume des Marronniers\",\"Los siete caballeros del Reino Marronnier\",\"Marronnier Oukoku no Shichinin no Kishi\",\"Os Sete Cavaleiros do Reino Marronnier\",\"Siedmiu Rycerzy Królestwa Marronnier\",\"The Seven Knights of the Marronnier Kingdom\",\"เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์\",\"マロニエ王国の七人の騎士\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-13T21:53:24.149Z",
+      "serviceUrls": {
+        "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+        "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
       },
       "platformStatus": "verified",
       "platformStale": false
