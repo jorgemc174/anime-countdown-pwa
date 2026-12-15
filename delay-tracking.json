@@ -1,108 +1,6 @@
 {
   "releases": [
     {
-      "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
-      "animeKey": "magic-knight-rayearth-2026",
-      "titles": [
-        "Magic Knight Rayearth (2026)",
-        "魔法騎士レイアース (2026)",
-        "Magical Knight Rayearth New Project",
-        "เมจิกไนต์ เรย์เอิร์ธ"
-      ],
-      "title": "Magic Knight Rayearth (2026)",
-      "route": "magic-knight-rayearth-shin-anime",
-      "episode": "Ep 11",
-      "episodeNumber": "11",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-06T15:15:00.000Z",
-      "originalReleaseDate": "2027-01-06T15:15:00.000Z",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
-      "allServices": [
-        "Apple TV+",
-        "Crunchyroll"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
-      "anilistId": 178868,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026"
-        },
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT"
-        }
-      ],
-      "anilistTitle": "Magic Knight Rayearth (2026)",
-      "anilistUrl": "https://anilist.co/anime/178868",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 69,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
-      "officialSources": [
-        "https://rayearth-anime.com/"
-      ],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed"
-    },
-    {
-      "id": "schedule-keroro-gunsou-13-2027-01-09t02-00-00-01-00",
-      "animeKey": "keroro-gunsou",
-      "titles": [
-        "Keroro Gunsou☆",
-        "KERORO☆",
-        "ケロロ軍曹☆",
-        "Sgt. Frog☆"
-      ],
-      "title": "Keroro Gunsou☆",
-      "route": "keroro-gunsou-2026",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-09T01:00:00.000Z",
-      "originalReleaseDate": "2027-01-09T01:00:00.000Z",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/series/GT00383995/keroro",
-      "allServices": [
-        "Apple TV+",
-        "Crunchyroll"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
-      "anilistId": 216557,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383995/"
-        },
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/@keroro"
-        }
-      ],
-      "anilistTitle": "KERORO☆",
-      "anilistUrl": "https://anilist.co/anime/216557",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 59,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
-      "officialSources": [
-        "https://www.bn-pictures.co.jp/keroro-anime/tv/"
-      ],
-      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
-      "delayResearchStatus": "error"
-    },
-    {
       "id": "schedule-battle-spirits-re-zekkai-no-ku-10-2026-12-15t15-30-00-01-00",
       "animeKey": "battle-spirits-re-zekkai-no-ku",
       "titles": [
@@ -385,6 +283,198 @@
       "serviceUrls": {
         "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
         "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
+      "animeKey": "magic-knight-rayearth-2026",
+      "titles": [
+        "Magic Knight Rayearth (2026)",
+        "魔法騎士レイアース (2026)",
+        "Magical Knight Rayearth New Project",
+        "เมจิกไนต์ เรย์เอิร์ธ"
+      ],
+      "title": "Magic Knight Rayearth (2026)",
+      "route": "magic-knight-rayearth-shin-anime",
+      "episode": "Ep 11",
+      "episodeNumber": "11",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-06T15:15:00.000Z",
+      "originalReleaseDate": "2027-01-06T15:15:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178868-mfp0HIHNJNAm.jpg",
+      "anilistId": 178868,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLVs8KIyueUjWQEJ83sa8kpo4jIjWh_aWT"
+        }
+      ],
+      "anilistTitle": "Magic Knight Rayearth (2026)",
+      "anilistUrl": "https://anilist.co/anime/178868",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 69,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
+      "officialSources": [
+        "https://rayearth-anime.com/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://crunchyroll.com/series/GT00383994/magic-knight-rayearth-2026",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00385869ITIT",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c5bb7e32-cabf-45dc-b710-2306249173f0",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts566688",
+          "matchedTitle": "Magic Knight Rayearth (2026)",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-14T14:26:29.137Z",
+          "lastAttemptAt": "2026-12-14T14:26:29.137Z",
+          "inputSignature": "[\"TV\",null,[\"Magic Knight Rayearth (2026)\",\"Magical Knight Rayearth New Project\",\"เมจิกไนต์ เรย์เอิร์ธ\",\"魔法騎士レイアース (2026)\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-14T14:26:29.137Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385869ITIT",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c5bb7e32-cabf-45dc-b710-2306249173f0"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-keroro-gunsou-13-2027-01-09t02-00-00-01-00",
+      "animeKey": "keroro-gunsou",
+      "titles": [
+        "Keroro Gunsou☆",
+        "KERORO☆",
+        "ケロロ軍曹☆",
+        "Sgt. Frog☆"
+      ],
+      "title": "Keroro Gunsou☆",
+      "route": "keroro-gunsou-2026",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T01:00:00.000Z",
+      "originalReleaseDate": "2027-01-09T01:00:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00383995/keroro",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216557-b72dAqbVEDO7.jpg",
+      "anilistId": 216557,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00383995/"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@keroro"
+        }
+      ],
+      "anilistTitle": "KERORO☆",
+      "anilistUrl": "https://anilist.co/anime/216557",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 59,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-14T14:26:26.977Z",
+      "officialSources": [
+        "https://www.bn-pictures.co.jp/keroro-anime/tv/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error",
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00383995/keroro",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00385911JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1e6ba42c-994a-4f99-8758-1933236e6508",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts36105",
+          "matchedTitle": "Sargento Keroro",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-14T14:26:29.137Z",
+          "lastAttemptAt": "2026-12-14T14:26:29.137Z",
+          "inputSignature": "[\"TV\",null,[\"KERORO☆\",\"Keroro\",\"Keroro Gunsou☆\",\"Sargento Keroro\",\"Sergeant Keroro\",\"Sergent Keroro\",\"Sgt. Frog\",\"Sgt. Frog☆\",\"ケロロ軍曹☆\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-14T14:26:29.137Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385911JAJP",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1e6ba42c-994a-4f99-8758-1933236e6508"
       },
       "platformStatus": "verified",
       "platformStale": false
