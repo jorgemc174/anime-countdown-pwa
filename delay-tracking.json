@@ -1,62 +1,6 @@
 {
   "releases": [
     {
-      "id": "schedule-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku-13-2027-01-05t13-55-00-01-00",
-      "animeKey": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
-      "titles": [
-        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-        "Nia Liston: The Merciless Maiden",
-        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
-        "Kyouran Reijou Nia Liston",
-        "凶乱令嬢ニア・リストン",
-        "คุณหนูจอมคลั่ง เนีย ลิสตัน"
-      ],
-      "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-      "route": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-05T12:55:00.000Z",
-      "originalReleaseDate": "2027-01-05T12:55:00.000Z",
-      "service": "HIDIVE",
-      "serviceUrl": "https://hidive.com/season/39540",
-      "allServices": [
-        "Apple TV+",
-        "HIDIVE",
-        "Bilibili"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
-      "anilistId": 206949,
-      "anilistOffers": [
-        {
-          "service": "HIDIVE",
-          "url": "https://www.hidive.com/season/39540"
-        },
-        {
-          "service": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2433665"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/tvod2397yt"
-        }
-      ],
-      "anilistTitle": "Nia Liston: The Merciless Maiden",
-      "anilistUrl": "https://anilist.co/anime/206949",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 74,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-16T17:23:11.131Z",
-      "officialSources": [],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed"
-    },
-    {
       "id": "schedule-battle-spirits-re-zekkai-no-ku-10-2026-12-15t15-30-00-01-00",
       "animeKey": "battle-spirits-re-zekkai-no-ku",
       "titles": [
@@ -533,6 +477,102 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1e6ba42c-994a-4f99-8758-1933236e6508"
       },
       "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku-13-2027-01-05t13-55-00-01-00",
+      "animeKey": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+      "titles": [
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+        "Nia Liston: The Merciless Maiden",
+        "凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
+        "Kyouran Reijou Nia Liston",
+        "凶乱令嬢ニア・リストン",
+        "คุณหนูจอมคลั่ง เนีย ลิสตัน"
+      ],
+      "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "route": "kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-05T12:55:00.000Z",
+      "originalReleaseDate": "2027-01-05T12:55:00.000Z",
+      "service": "HIDIVE",
+      "serviceUrl": "https://hidive.com/season/39540",
+      "allServices": [
+        "Apple TV+",
+        "HIDIVE",
+        "Bilibili"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206949-4HYI3YuP0eLI.png",
+      "anilistId": 206949,
+      "anilistOffers": [
+        {
+          "service": "HIDIVE",
+          "url": "https://www.hidive.com/season/39540"
+        },
+        {
+          "service": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2433665"
+        },
+        {
+          "service": "iQ",
+          "url": "https://www.iq.com/album/tvod2397yt"
+        }
+      ],
+      "anilistTitle": "Nia Liston: The Merciless Maiden",
+      "anilistUrl": "https://anilist.co/anime/206949",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 74,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-16T17:23:11.131Z",
+      "officialSources": [],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "HIDIVE",
+        "serviceUrl": "https://hidive.com/season/39540",
+        "allServices": [
+          "Apple TV+",
+          "HIDIVE",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "no-offers",
+          "offers": [],
+          "justwatchId": "ts522861",
+          "matchedTitle": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+          "aliases": [
+            "Nia Liston: The Merciless Maiden",
+            "Kyouran Reijou Nia Liston",
+            "凶乱令嬢ニア・リストン"
+          ],
+          "season": null,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-16T17:23:11.449Z",
+          "lastAttemptAt": "2026-12-16T17:23:11.449Z",
+          "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-16T17:23:11.449Z",
+      "serviceUrls": {
+        "HIDIVE": "https://www.hidive.com/season/39540",
+        "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
+        "iQ": "https://www.iq.com/album/tvod2397yt"
+      },
+      "platformStatus": "no-offers",
       "platformStale": false
     }
   ]
