@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:38:36.553Z",
-  "checkedAt": "2026-12-19T00:38:36.553Z",
+  "updatedAt": "2026-12-19T09:23:37.244Z",
+  "checkedAt": "2026-12-19T09:23:37.244Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -848,7 +848,7 @@
       "anilistUrl": "https://anilist.co/anime/198727",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 79,
+      "anilistScore": 78,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle",
@@ -1320,8 +1320,12 @@
           "season": 2,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -1334,7 +1338,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.631f1feb-57c1-4149-acb4-5cd5e5444f9b"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-zi-jin-yu-miao-fang-14-2026-12-16t15-30-00-01-00",
@@ -1716,8 +1720,12 @@
           "season": 2,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"TV\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"TV\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -1729,7 +1737,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3132bef3-c6b5-4a2c-bb3c-4d00e8106ecb"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-fx-senshi-kurumi-chan-12-2026-12-17t13-31-00-01-00",
@@ -1917,7 +1925,7 @@
       "anilistUrl": "https://anilist.co/anime/199594",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 60,
+      "anilistScore": 61,
       "basePlatforms": {
         "service": "HIDIVE",
         "serviceUrl": "https://www.hidive.com/season/39542",
@@ -2153,7 +2161,7 @@
       "anilistUrl": "https://anilist.co/anime/212503",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 65,
+      "anilistScore": 66,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
@@ -2983,7 +2991,7 @@
       "anilistUrl": "https://anilist.co/anime/216557",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 60,
+      "anilistScore": 59,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00383995/keroro",
@@ -3251,7 +3259,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 77,
+      "anilistScore": 76,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -3925,8 +3933,12 @@
           "season": 1,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"ONA\",null,[\"Magical Explorer\",\"Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim\",\"Magical★Explorer\",\"Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru\",\"Majieku\",\"แมจิคัล เอกซ์พลอเรอร์\",\"マジエク\",\"マジカル★エクスプロ\",\"マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"ONA\",null,[\"Magical Explorer\",\"Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim\",\"Magical★Explorer\",\"Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru\",\"Majieku\",\"แมจิคัล เอกซ์พลอเรอร์\",\"マジエク\",\"マジカル★エクスプロ\",\"マジカル★エクスプローラー　エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -3939,7 +3951,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fbfe45bd-3513-42d8-be86-41a25817df5a"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-ranma-½-2024-3rd-season-12-2026-12-19t18-00-00-01-00",
@@ -6605,7 +6617,7 @@
       "anilistUrl": "https://anilist.co/anime/198727",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 79,
+      "anilistScore": 78,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle",
@@ -7052,8 +7064,12 @@
           "season": 2,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -7066,7 +7082,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.631f1feb-57c1-4149-acb4-5cd5e5444f9b"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-zi-jin-yu-miao-fang-15-2026-12-23t15-30-00-01-00",
@@ -7389,8 +7405,12 @@
           "season": 2,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"TV\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"TV\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -7402,7 +7422,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3132bef3-c6b5-4a2c-bb3c-4d00e8106ecb"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-koori-no-jouheki-2nd-season-13-2026-12-24t16-30-00-01-00",
@@ -7518,7 +7538,7 @@
       "anilistUrl": "https://anilist.co/anime/199594",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 60,
+      "anilistScore": 61,
       "basePlatforms": {
         "service": "HIDIVE",
         "serviceUrl": "https://www.hidive.com/season/39542",
@@ -7705,7 +7725,7 @@
       "anilistUrl": "https://anilist.co/anime/212503",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 65,
+      "anilistScore": 66,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GDKHZEP21/the-iceblade-sorcerer-shall-rule-the-world",
@@ -8639,7 +8659,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 77,
+      "anilistScore": 76,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -10580,8 +10600,12 @@
           "season": 2,
           "lookupVersion": 9,
           "checkedAt": "2026-12-18T12:57:51.583Z",
-          "lastAttemptAt": "2026-12-18T12:57:51.583Z",
-          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]"
+          "lastAttemptAt": "2026-12-19T09:23:37.540Z",
+          "inputSignature": "[\"TV\",null,[\"La detective esta muerta. 2\",\"La detective está muerta\",\"Tanmoshi 2\",\"Tantei wa Mou, Shindeiru.\",\"Tantei wa Mou, Shindeiru. 2nd Season\",\"Tantei wa Mou, Shindeiru. Season 2\",\"Tantei wa mou, Shindeiru. Season 2\",\"The Detective Is Already Dead\",\"The Detective Is Already Dead 2nd Season\",\"The Detective Is Already Dead Season 2\",\"นักสืบตายเเล้ว ภาค 2\",\"たんもし 2\",\"探偵はもう、死んでいる。Season2\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-19T09:38:37.540Z"
         }
       },
       "platformSource": "justwatch",
@@ -10594,7 +10618,7 @@
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.631f1feb-57c1-4149-acb4-5cd5e5444f9b"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-zi-jin-yu-miao-fang-16-2026-12-30t15-30-00-01-00",
@@ -11122,7 +11146,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 77,
+      "anilistScore": 76,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -12681,7 +12705,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 77,
+      "anilistScore": 76,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -13910,7 +13934,7 @@
       "anilistUrl": "https://anilist.co/anime/216557",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 60,
+      "anilistScore": 59,
       "confirmedSubDate": "",
       "officialEvidence": [],
       "lastDelayCheck": "2026-12-14T14:26:26.977Z",
@@ -14063,9 +14087,18 @@
     }
   ],
   "platforms": {
-    "checked": 16,
-    "errors": 2,
+    "checked": 3,
+    "errors": 3,
     "issues": [
+      {
+        "key": "anilist-152677",
+        "title": "Tantei wa Mou, Shindeiru. 2nd Season",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "verified",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-19T09:23:37.540Z"
+      },
       {
         "key": "tenseishitarakendeshita2",
         "title": "Tensei shitara Ken deshita 2",
@@ -14074,6 +14107,15 @@
         "status": "not-found",
         "errorProvider": null,
         "lastAttemptAt": "2026-12-19T00:38:36.686Z"
+      },
+      {
+        "key": "anilist-172192",
+        "title": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "verified",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-19T09:23:37.540Z"
       },
       {
         "key": "aokidenshouwelshshedar",
@@ -14092,6 +14134,15 @@
         "status": "error",
         "errorProvider": "JustWatch",
         "lastAttemptAt": "2026-12-18T19:49:53.313Z"
+      },
+      {
+        "key": "anilist-169581",
+        "title": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "verified",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-19T09:23:37.540Z"
       },
       {
         "key": "anilist-208025",
@@ -14113,22 +14164,22 @@
       }
     ],
     "degraded": false,
-    "totalFailure": false,
-    "queued": 0,
-    "rateLimited": false,
+    "totalFailure": true,
+    "queued": 69,
+    "rateLimited": true,
     "coverage": {
       "ES": {
         "total": 72,
         "verified": 55,
         "pending": 1,
-        "stale": 3
+        "stale": 58
       }
     },
     "countries": [
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-19T00:38:36.686Z",
+    "checkedAt": "2026-12-19T09:23:37.540Z",
     "series": 72
   }
 }
