@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T10:48:47.429Z",
-  "checkedAt": "2026-12-21T10:48:47.429Z",
+  "updatedAt": "2026-12-21T21:09:25.260Z",
+  "checkedAt": "2026-12-21T21:09:25.260Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -10,15 +10,7 @@
       "titles": [
         "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
         "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-        "どうも、好きな人に惚れ薬を依頼された魔女です。",
-        "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
-        "Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion",
-        "I'm a witch who's crush requested a love potion",
-        "惚れ魔女",
-        "Horemajo",
-        "Love Potion, la sorcière mal-aimée",
-        "สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์",
-        "Я ведьма, которую возлюбленный попросил создать любовное зелье"
+        "どうも、好きな人に惚れ薬を依頼された魔女です。"
       ],
       "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
       "route": "doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu",
@@ -36,19 +28,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207191-VgkIzfH92WoZ.jpg",
-      "anilistId": 207191,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00378072/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion"
-        }
-      ],
-      "anilistTitle": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "anilistUrl": "https://anilist.co/anime/207191",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 77,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu-062634ef7feba2702ce325f4ffb80de9.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00378072",
@@ -75,19 +56,18 @@
           ],
           "justwatchId": "ts518751",
           "matchedTitle": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"TV\",null,[\"Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.\",\"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.\",\"Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!\",\"Hello, I am a Witch and my Crush Wants me to Make a Love Potion!\",\"Hi, I'm a Witch, and My Crush Wants Me to Make a Love Potion\",\"Horemajo\",\"I'm a witch who's crush requested a love potion\",\"Love Potion, la sorcière mal-aimée\",\"Я ведьма, которую возлюбленный попросил создать любовное зелье\",\"สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์\",\"どうも、好きな人に惚れ薬を依頼された魔女です。\",\"惚れ魔女\"]]"
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"SHOW\",null,[\"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.\",\"Hello, I am a Witch and my Crush Wants me to Make a Love Potion!\",\"どうも、好きな人に惚れ薬を依頼された魔女です。\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00378314JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9240b2db-ed35-41ea-9b85-a77f2b923e3b"
@@ -101,11 +81,7 @@
       "titles": [
         "Tensei Goblin dakedo Shitsumon Aru?",
         "So What's Wrong with Getting Reborn as a Goblin?",
-        "転生ゴブリンだけど質問ある？",
-        "Tensei Goblin Dakedo Shitsumon Aru?",
-        "転ゴブ",
-        "เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?",
-        "Tengobu"
+        "転生ゴブリンだけど質問ある？"
       ],
       "title": "Tensei Goblin dakedo Shitsumon Aru?",
       "route": "tensei-goblin-dakedo-shitsumon-aru",
@@ -123,31 +99,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg",
-      "anilistId": 209219,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
-        },
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA"
-        },
-        {
-          "service": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2433441"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/ffeb3x9fd5"
-        }
-      ],
-      "anilistTitle": "So What's Wrong with Getting Reborn as a Goblin?",
-      "anilistUrl": "https://anilist.co/anime/209219",
-      "anilistFormat": "ONA",
-      "anilistYear": null,
-      "anilistScore": 64,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/tensei-goblin-dakedo-shitsumon-aru-e69e7e8a93ad3a18c8a397f8686a4dea.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00384010",
@@ -175,19 +128,18 @@
           ],
           "justwatchId": "ts524845",
           "matchedTitle": "Tensei Goblin dakedo Shitsumon Aru?",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"ONA\",null,[\"Reborn Goblin\",\"So What's Wrong with Getting Reborn as a Goblin?\",\"Tengobu\",\"Tensei Goblin Dakedo Shitsumon Aru?\",\"Tensei Goblin dakedo Shitsumon Aru?\",\"เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?\",\"転ゴブ\",\"転生ゴブリンだけど質問ある？\"]]"
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"SHOW\",null,[\"So What's Wrong with Getting Reborn as a Goblin?\",\"Tensei Goblin dakedo Shitsumon Aru?\",\"転生ゴブリンだけど質問ある？\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384315JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.54582d74-ea67-4d28-b986-9eff6b42c5b9"
@@ -286,11 +238,7 @@
       "titles": [
         "Mahou Shoujo Ikusei Keikaku: Restart",
         "Magical Girl Raising Project: Restart",
-        "魔法少女育成計画 restart",
-        "Mahou Shoujo Ikusei Keikaku: restart",
-        "MAGICAL GIRL RAISING PROJECT restart",
-        "まほいく",
-        "MahoIku"
+        "魔法少女育成計画 restart"
       ],
       "title": "Mahou Shoujo Ikusei Keikaku: Restart",
       "route": "mahou-shoujo-ikusei-keikaku-restart",
@@ -301,30 +249,12 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2026-12-21T17:30:00.000Z",
       "originalReleaseDate": "",
-      "service": "YouTube",
-      "serviceUrl": "https://www.youtube.com/@mahoiku2official",
-      "allServices": [
-        "YouTube",
-        "OceanVeil"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png",
-      "anilistId": 160803,
-      "anilistOffers": [
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/@mahoiku2official"
-        },
-        {
-          "service": "OceanVeil",
-          "url": "https://oceanveil.net/anime_titles/544"
-        }
-      ],
-      "anilistTitle": "MAGICAL GIRL RAISING PROJECT restart",
-      "anilistUrl": "https://anilist.co/anime/160803",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 63,
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/mahou-shoujo-ikusei-keikaku-restart-8fd4ef30820c1c8a4d8f327c9d6d1e7e.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "No legal platform",
         "serviceUrl": "",
@@ -333,29 +263,23 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "no-offers",
+          "status": "error",
           "offers": [],
-          "justwatchId": "ts557407",
-          "matchedTitle": "Mahou Shoujo Ikusei Keikaku: Restart",
-          "aliases": [],
-          "season": null,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"TV\",null,[\"MAGICAL GIRL RAISING PROJECT restart\",\"Magical Girl Raising Project Restart\",\"Magical Girl Raising Project: Restart\",\"MahoIku\",\"Mahou Shoujo Ikusei Keikaku: Restart\",\"Mahou Shoujo Ikusei Keikaku: restart\",\"まほいく\",\"魔法少女育成計画 restart\"]]"
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-21T21:24:25.572Z"
         }
       },
-      "platformSource": "anilist",
+      "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "YouTube": "https://www.youtube.com/@mahoiku2official",
-        "OceanVeil": "https://oceanveil.net/anime_titles/544"
-      },
-      "platformStatus": "no-offers",
-      "platformStale": false
+      "jwVerifiedAt": "",
+      "serviceUrls": {},
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku-12-2026-12-22t13-55-00-01-00",
@@ -778,8 +702,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -787,7 +711,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -1873,8 +1797,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"TETSURYO! Meet With Tetsudou Musume\",\"TETSURYO! Meet with Tetsudou Musume\",\"TETSURYO! meet with Tetsudou Musume\",\"Tetsuryou! Meet with Tetsudou Musume\",\"Tetsuryou! meet with Tetsudou Musume\",\"เท็ตสึเรียว! พบกับเท็ตสึโด มุสุเมะ\",\"てつりょー！meet with 鉄道むすめ\"]]"
         }
       },
@@ -1882,7 +1806,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39542",
         "YouTube": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ"
@@ -2968,11 +2892,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 13,
-          "nextRetryAt": "2026-12-21T16:48:47.650Z"
+          "consecutiveErrors": 14,
+          "nextRetryAt": "2026-12-22T03:09:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -3120,91 +3044,6 @@
         "CanalSurMas": "https://www.canalsurmas.es/videos/detail/270447-asesinato-en-la-monta%C3%B1a-rusa",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fb9e6f4c-156e-4505-a492-a4185715ad5b",
         "Rakuten TV": "https://www.rakuten.tv/es/tv_shows/detective-conan"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
-      "id": "schedule-black-clover-2nd-season-13-2026-12-26t16-00-00-01-00",
-      "animeKey": "black-clover-2nd-season",
-      "titles": [
-        "Black Clover 2nd Season",
-        "ブラッククローバー 第2期",
-        "Black Clover Season 2"
-      ],
-      "title": "Black Clover 2nd Season",
-      "route": "black-clover-2nd-season",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2026-12-26T15:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3",
-      "allServices": [
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
-      "anilistId": 195604,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
-        },
-        {
-          "service": "Bilibili TV",
-          "url": "https://www.bilibili.tv/en/media/2432940"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/qchxviq611"
-        }
-      ],
-      "anilistTitle": "Black Clover Season 2",
-      "anilistUrl": "https://anilist.co/anime/195604",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 88,
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/black-clover",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll",
-          "Bilibili"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts296797",
-          "matchedTitle": "Black Clover",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"TV\",null,[\"Black Clover\",\"Black Clover 2nd Season\",\"Black Clover Season 2\",\"ブラッククローバー 第2期\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -3385,6 +3224,91 @@
       "platformStale": false
     },
     {
+      "id": "schedule-black-clover-2nd-season-13-2026-12-26t16-20-00-01-00",
+      "animeKey": "black-clover-2nd-season",
+      "titles": [
+        "Black Clover 2nd Season",
+        "ブラッククローバー 第2期",
+        "Black Clover Season 2"
+      ],
+      "title": "Black Clover 2nd Season",
+      "route": "black-clover-2nd-season",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2026-12-26T15:20:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195604-tSZcfKbVqSEG.jpg",
+      "anilistId": 195604,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GRE50KV36/black-clover"
+        },
+        {
+          "service": "Bilibili TV",
+          "url": "https://www.bilibili.tv/en/media/2432940"
+        },
+        {
+          "service": "iQ",
+          "url": "https://www.iq.com/album/qchxviq611"
+        }
+      ],
+      "anilistTitle": "Black Clover Season 2",
+      "anilistUrl": "https://anilist.co/anime/195604",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 88,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/black-clover",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts296797",
+          "matchedTitle": "Black Clover",
+          "aliases": [],
+          "season": 2,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "inputSignature": "[\"TV\",null,[\"Black Clover\",\"Black Clover 2nd Season\",\"Black Clover Season 2\",\"ブラッククローバー 第2期\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0f8d9df-bf31-4cf9-ba65-7854ec683ad3"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
       "id": "schedule-seitokai-ni-mo-ana-wa-aru-12-2026-12-26t18-00-00-01-00",
       "animeKey": "seitokai-ni-mo-ana-wa-aru",
       "titles": [
@@ -3457,8 +3381,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"Anche il consiglio studentesco cade in fallo!\",\"Even the Student Council Has Its Holes !\",\"Even the Student Council Has Its Holes!\",\"NamaAnaru\",\"Seitokai ni mo Ana wa Aru!\",\"สภานักเรียนฉบับรั่ว!\",\"生徒会にも穴はある！\",\"生穴る\"]]"
         }
       },
@@ -3466,7 +3390,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "OceanVeil": "https://oceanveil.net/anime_titles/542",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433041",
@@ -3810,77 +3734,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-ao-ashi-2nd-season-13-2026-12-27t10-00-00-01-00",
-      "animeKey": "ao-ashi-2nd-season",
-      "titles": [
-        "Ao Ashi 2nd Season",
-        "アオアシ 第2期"
-      ],
-      "title": "Ao Ashi 2nd Season",
-      "route": "ao-ashi-2nd-season",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2026-12-27T09:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/ao-ashi-2nd-season-c7f95d28517ff7974a116fd93e9a8192.jpg",
-      "anilistOffers": [],
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/G4PH0WX5J/aoashi",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts288276",
-          "matchedTitle": "Ao Ashi",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"SHOW\",null,[\"Ao Ashi\",\"Ao Ashi 2nd Season\",\"アオアシ 第2期\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
       "id": "schedule-diamond-no-ace-act-ii-second-season-part-2-12-2026-12-27t10-00-00-01-00",
       "animeKey": "diamond-no-ace-act-ii-second-season-part-2",
       "titles": [
@@ -4028,8 +3881,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-21T21:24:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -4041,7 +3898,7 @@
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai-13-2026-12-27t15-00-00-01-00",
@@ -4415,94 +4272,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-kanata-kara-13-2026-12-27t17-00-00-01-00",
-      "animeKey": "kanata-kara",
-      "titles": [
-        "Kanata kara",
-        "From Far Away",
-        "彼方から",
-        "Kanata Kara"
-      ],
-      "title": "Kanata kara",
-      "route": "kanata-kara",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2026-12-27T16:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
-      "anilistId": 209463,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/vbssu42k2p"
-        }
-      ],
-      "anilistTitle": "From Far Away",
-      "anilistUrl": "https://anilist.co/anime/209463",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 70,
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts546525",
-          "matchedTitle": "Kanata kara",
-          "aliases": [],
-          "season": 1,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"TV\",null,[\"From Far Away\",\"From far away\",\"Kanata Kara\",\"Kanata kara\",\"彼方から\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
       "id": "schedule-psyяen-10-2026-12-28t15-30-00-01-00",
       "animeKey": "psyяen",
       "titles": [
@@ -4736,8 +4505,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -4745,7 +4514,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -5429,11 +5198,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 13,
-          "nextRetryAt": "2026-12-21T16:48:47.650Z"
+          "consecutiveErrors": 14,
+          "nextRetryAt": "2026-12-22T03:09:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -5762,77 +5531,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-ao-ashi-2nd-season-13-2027-01-03t10-00-00-01-00",
-      "animeKey": "ao-ashi-2nd-season",
-      "titles": [
-        "Ao Ashi 2nd Season",
-        "アオアシ 第2期"
-      ],
-      "title": "Ao Ashi 2nd Season",
-      "route": "ao-ashi-2nd-season",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2027-01-03T09:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/ao-ashi-2nd-season-c7f95d28517ff7974a116fd93e9a8192.jpg",
-      "anilistOffers": [],
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/G4PH0WX5J/aoashi",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts288276",
-          "matchedTitle": "Ao Ashi",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"SHOW\",null,[\"Ao Ashi\",\"Ao Ashi 2nd Season\",\"アオアシ 第2期\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
       "id": "schedule-holo-no-graffiti-399-2027-01-03t10-01-00-01-00",
       "animeKey": "holo-no-graffiti",
       "titles": [
@@ -5901,8 +5599,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-21T21:24:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -5914,7 +5616,7 @@
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-13-2027-01-03t17-00-00-01-00",
@@ -6023,94 +5725,6 @@
         "Disney+": "https://www.disneyplus.com/browse/entity-cbfdd45c-2b4c-43e9-821f-92928c4b2af1",
         "Animebox Channel Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
-      "id": "schedule-kanata-kara-14-2027-01-03t17-00-00-01-00",
-      "animeKey": "kanata-kara",
-      "titles": [
-        "Kanata kara",
-        "From Far Away",
-        "彼方から",
-        "Kanata Kara"
-      ],
-      "title": "Kanata kara",
-      "route": "kanata-kara",
-      "episode": "Ep 14",
-      "episodeNumber": "14",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2027-01-03T16:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
-      "anilistId": 209463,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away"
-        },
-        {
-          "service": "iQ",
-          "url": "https://www.iq.com/album/vbssu42k2p"
-        }
-      ],
-      "anilistTitle": "From Far Away",
-      "anilistUrl": "https://anilist.co/anime/209463",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 70,
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts546525",
-          "matchedTitle": "Kanata kara",
-          "aliases": [],
-          "season": 1,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"TV\",null,[\"From Far Away\",\"From far away\",\"Kanata Kara\",\"Kanata kara\",\"彼方から\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384179JAJP",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -6349,8 +5963,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -6358,7 +5972,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -6881,11 +6495,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 13,
-          "nextRetryAt": "2026-12-21T16:48:47.650Z"
+          "consecutiveErrors": 14,
+          "nextRetryAt": "2026-12-22T03:09:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -7214,77 +6828,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-ao-ashi-2nd-season-13-2027-01-10t10-00-00-01-00",
-      "animeKey": "ao-ashi-2nd-season",
-      "titles": [
-        "Ao Ashi 2nd Season",
-        "アオアシ 第2期"
-      ],
-      "title": "Ao Ashi 2nd Season",
-      "route": "ao-ashi-2nd-season",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2027-01-10T09:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/ao-ashi-2nd-season-c7f95d28517ff7974a116fd93e9a8192.jpg",
-      "anilistOffers": [],
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/G4PH0WX5J/aoashi",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts288276",
-          "matchedTitle": "Ao Ashi",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"SHOW\",null,[\"Ao Ashi\",\"Ao Ashi 2nd Season\",\"アオアシ 第2期\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
       "id": "schedule-holo-no-graffiti-400-2027-01-10t10-01-00-01-00",
       "animeKey": "holo-no-graffiti",
       "titles": [
@@ -7353,8 +6896,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-21T21:24:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -7366,7 +6913,7 @@
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-14-2027-01-10t17-00-00-01-00",
@@ -7480,7 +7027,7 @@
       "platformStale": false
     },
     {
-      "id": "schedule-kanata-kara-15-2027-01-10t17-00-00-01-00",
+      "id": "schedule-kanata-kara-14-2027-01-10t17-00-00-01-00",
       "animeKey": "kanata-kara",
       "titles": [
         "Kanata kara",
@@ -7490,8 +7037,8 @@
       ],
       "title": "Kanata kara",
       "route": "kanata-kara",
-      "episode": "Ep 15",
-      "episodeNumber": "15",
+      "episode": "Ep 14",
+      "episodeNumber": "14",
       "airType": "SUB",
       "delayed": false,
       "scheduleStatus": "scheduled",
@@ -7891,8 +7438,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "checkedAt": "2026-12-21T21:09:25.572Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -7900,7 +7447,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "jwVerifiedAt": "2026-12-21T21:09:25.572Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -8599,11 +8146,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 13,
-          "nextRetryAt": "2026-12-21T16:48:47.650Z"
+          "consecutiveErrors": 14,
+          "nextRetryAt": "2026-12-22T03:09:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -8992,77 +8539,6 @@
       "platformStale": false
     },
     {
-      "id": "schedule-ao-ashi-2nd-season-13-2027-01-17t10-00-00-01-00",
-      "animeKey": "ao-ashi-2nd-season",
-      "titles": [
-        "Ao Ashi 2nd Season",
-        "アオアシ 第2期"
-      ],
-      "title": "Ao Ashi 2nd Season",
-      "route": "ao-ashi-2nd-season",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": false,
-      "scheduleStatus": "scheduled",
-      "releaseDate": "2027-01-17T09:00:00.000Z",
-      "originalReleaseDate": "",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-      "allServices": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/ao-ashi-2nd-season-c7f95d28517ff7974a116fd93e9a8192.jpg",
-      "anilistOffers": [],
-      "basePlatforms": {
-        "service": "Crunchyroll",
-        "serviceUrl": "https://www.crunchyroll.com/series/G4PH0WX5J/aoashi",
-        "allServices": [
-          "Apple TV+",
-          "Crunchyroll"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts288276",
-          "matchedTitle": "Ao Ashi",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"SHOW\",null,[\"Ao Ashi\",\"Ao Ashi 2nd Season\",\"アオアシ 第2期\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
-      "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384109PTBR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6519034-6caf-4b1f-acca-774e5b56b643"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
       "id": "schedule-holo-no-graffiti-401-2027-01-17t10-01-00-01-00",
       "animeKey": "holo-no-graffiti",
       "titles": [
@@ -9131,8 +8607,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-21T10:48:47.650Z",
-          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-21T21:09:25.572Z",
+          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-21T21:24:25.572Z"
         }
       },
       "platformSource": "anilist",
@@ -9144,7 +8624,7 @@
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-15-2027-01-17t17-00-00-01-00",
@@ -9258,7 +8738,7 @@
       "platformStale": false
     },
     {
-      "id": "schedule-kanata-kara-16-2027-01-17t17-00-00-01-00",
+      "id": "schedule-kanata-kara-15-2027-01-17t17-00-00-01-00",
       "animeKey": "kanata-kara",
       "titles": [
         "Kanata kara",
@@ -9268,8 +8748,8 @@
       ],
       "title": "Kanata kara",
       "route": "kanata-kara",
-      "episode": "Ep 16",
-      "episodeNumber": "16",
+      "episode": "Ep 15",
+      "episodeNumber": "15",
       "airType": "SUB",
       "delayed": false,
       "scheduleStatus": "scheduled",
@@ -9299,6 +8779,102 @@
       "anilistFormat": "TV",
       "anilistYear": null,
       "anilistScore": 70,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00384179JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts546525",
+          "matchedTitle": "Kanata kara",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-21T10:48:47.650Z",
+          "lastAttemptAt": "2026-12-21T10:48:47.650Z",
+          "inputSignature": "[\"TV\",null,[\"From Far Away\",\"From far away\",\"Kanata Kara\",\"Kanata kara\",\"彼方から\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-21T10:48:47.650Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384179JAJP",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cddf97b9-bdde-4109-bc93-da7d4770d8d7"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-kanata-kara-13-2027-01-03t17-00-00-01-00",
+      "animeKey": "kanata-kara",
+      "titles": [
+        "Kanata kara",
+        "From Far Away",
+        "彼方から",
+        "Kanata Kara"
+      ],
+      "title": "Kanata kara",
+      "route": "kanata-kara",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-03T16:00:00.000Z",
+      "originalReleaseDate": "2027-01-03T16:00:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384179JAJP",
+      "allServices": [
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg",
+      "anilistId": 209463,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384000/from-far-away"
+        },
+        {
+          "service": "iQ",
+          "url": "https://www.iq.com/album/vbssu42k2p"
+        }
+      ],
+      "anilistTitle": "From Far Away",
+      "anilistUrl": "https://anilist.co/anime/209463",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 70,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-21T21:09:23.821Z",
+      "officialSources": [
+        "https://kanatakara-anime.com/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
@@ -9635,9 +9211,18 @@
     }
   ],
   "platforms": {
-    "checked": 55,
+    "checked": 8,
     "errors": 3,
     "issues": [
+      {
+        "key": "mahoushoujoikuseikeikakurestart",
+        "title": "Mahou Shoujo Ikusei Keikaku: Restart",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "error",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-21T21:09:25.572Z"
+      },
       {
         "key": "aokidenshouwelshshedar",
         "title": "Aoki Denshou Welsh & Shedar",
@@ -9663,26 +9248,35 @@
         "reason": "lookup-error",
         "status": "error",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-21T10:48:47.650Z"
+        "lastAttemptAt": "2026-12-21T21:09:25.572Z"
+      },
+      {
+        "key": "anilist-118123",
+        "title": "Holo no Graffiti",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "not-found",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-21T21:09:25.572Z"
       }
     ],
     "degraded": false,
     "totalFailure": false,
-    "queued": 0,
-    "rateLimited": false,
+    "queued": 7,
+    "rateLimited": true,
     "coverage": {
       "ES": {
-        "total": 55,
-        "verified": 42,
-        "pending": 1,
-        "stale": 3
+        "total": 54,
+        "verified": 41,
+        "pending": 2,
+        "stale": 5
       }
     },
     "countries": [
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-21T10:48:47.650Z",
-    "series": 55
+    "checkedAt": "2026-12-21T21:09:25.572Z",
+    "series": 54
   }
 }
