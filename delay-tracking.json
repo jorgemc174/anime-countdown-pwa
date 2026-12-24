@@ -1,6 +1,59 @@
 {
   "releases": [
     {
+      "id": "schedule-gensou-suikoden-13-2027-01-05t15-31-00-01-00",
+      "animeKey": "gensou-suikoden",
+      "titles": [
+        "Gensou Suikoden",
+        "Suikoden: The Anime",
+        "幻想水滸伝",
+        "Suikoden"
+      ],
+      "title": "Gensou Suikoden",
+      "route": "gensou-suikoden",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-05T14:31:00.000Z",
+      "originalReleaseDate": "2027-01-05T14:31:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00393473",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll",
+        "Prime Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187316-jucYCojVTjSY.jpg",
+      "anilistId": 187316,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00393473/suikoden"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
+        }
+      ],
+      "anilistTitle": "Suikoden",
+      "anilistUrl": "https://anilist.co/anime/187316",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 57,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-24T01:32:22.664Z",
+      "officialSources": [
+        "https://suikoden-anime.com/",
+        "https://suikoden-anime.com/en/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed"
+    },
+    {
       "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
       "animeKey": "magic-knight-rayearth-2026",
       "titles": [
