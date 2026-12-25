@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T10:45:17.761Z",
-  "checkedAt": "2026-12-25T10:45:17.761Z",
+  "updatedAt": "2026-12-25T18:48:07.471Z",
+  "checkedAt": "2026-12-25T18:48:07.471Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -59,8 +59,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.\",\"Hello, I am a Witch and my Crush Wants me to Make a Love Potion!\",\"どうも、好きな人に惚れ薬を依頼された魔女です。\"]]"
         }
       },
@@ -68,7 +68,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00378314JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9240b2db-ed35-41ea-9b85-a77f2b923e3b"
@@ -132,8 +132,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"So What's Wrong with Getting Reborn as a Goblin?\",\"Tensei Goblin dakedo Shitsumon Aru?\",\"転生ゴブリンだけど質問ある？\"]]"
         }
       },
@@ -141,7 +141,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384315JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.54582d74-ea67-4d28-b986-9eff6b42c5b9"
@@ -299,12 +299,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-22T02:43:25.334Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"MAGICAL GIRL RAISING PROJECT restart\",\"Magical Girl Raising Project: Restart\",\"MahoIku\",\"Mahou Shoujo Ikusei Keikaku: Restart\",\"Mahou Shoujo Ikusei Keikaku: restart\",\"まほいく\",\"魔法少女育成計画 restart\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 8,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 9,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -391,8 +391,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -400,7 +400,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -916,8 +916,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -925,7 +925,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -988,8 +988,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Sasaki and Peeps\",\"Sasaki and Peeps 2nd Season\",\"Sasaki to Pii-chan\",\"Sasaki to Pii-chan 2nd Season\",\"佐々木とピーちゃん 第２期\"]]"
         }
       },
@@ -997,7 +997,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00328088ENUS",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a9bc062d-3a7a-4c12-81df-080d994e0b42"
@@ -1061,8 +1061,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Sekai Saikyou no Majo, Hajimemashita\",\"The World's Strongest Witch\",\"世界最強の魔女、始めました\"]]"
         }
       },
@@ -1070,7 +1070,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385842ENUS",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.148ba47b-9b79-4352-96e5-9f204abee607"
@@ -1258,7 +1258,7 @@
       "releaseDate": "2026-12-23T16:00:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/G14U4M1KV",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GVWU0973V",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
@@ -1281,7 +1281,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/G14U4M1KV",
+              "url": "https://www.crunchyroll.com/watch/GVWU0973V",
               "monetizationType": "FLATRATE"
             },
             {
@@ -1295,8 +1295,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Shin Tennis no Ouji-sama\",\"Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen\",\"Shin Tennis no Oujisama: U-17 World Cup Kesshou Member Ketteisen\",\"The Prince of Tennis II U-17 WORLD CUP: The Final Tryouts\",\"新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦\"]]"
         }
       },
@@ -1304,9 +1304,9 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/G14U4M1KV",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GVWU0973V",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.13153729-7070-45dc-9cc3-bc0868c67e43"
       },
       "platformStatus": "verified",
@@ -1367,8 +1367,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T01:25:34.303Z",
-          "lastAttemptAt": "2026-12-25T01:25:34.303Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Dandivine\",\"Juuou Mujin Dandivine\",\"獣王武神ダンデヴァイン\"]]"
         }
       },
@@ -1376,7 +1376,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T01:25:34.303Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389700JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1465de62-6777-4bcb-ade4-694c8422db76"
@@ -1456,8 +1456,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]"
         }
       },
@@ -1465,7 +1465,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2432495"
@@ -1539,12 +1539,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-17T17:58:00.451Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"4649Girl\",\"A(E)LIENS\",\"AELIENS\",\"Evening Dew Heads to Its Death★Girl\",\"GROTESQQQUE\",\"GROTESQQQUE-グロテスク-\",\"GTQ123\",\"NOCTURN: EN CETTE NUIT GROTESQUE\",\"NOCTURNE: NUIT GROTESQUE\",\"Nocturne: Kono Grotesque na Yoru ni (ノクターン～このグロテスクな夜に～)\",\"Nocturne: On This Grotesque Night\",\"YOROSHIKU★Girl\",\"Yoroshiku★Shoujo (夜露死駆★少女)\",\"ÆLIENS (エリィアンズ)\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 18,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 19,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -1689,8 +1689,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"TETSURYO! Meet With Tetsudou Musume\",\"TETSURYO! meet with Tetsudou Musume\",\"Tetsuryou! Meet with Tetsudou Musume\",\"Tetsuryou! meet with Tetsudou Musume\",\"เท็ตสึเรียว! พบกับเท็ตสึโด มุสุเมะ\",\"てつりょー！meet with 鉄道むすめ\"]]"
         }
       },
@@ -1698,7 +1698,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39542",
         "YouTube": "https://www.youtube.com/playlist?list=PLJaKlqcb9GkQ"
@@ -1907,12 +1907,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 2,
-          "nextRetryAt": "2026-12-25T11:15:18.000Z"
+          "consecutiveErrors": 3,
+          "nextRetryAt": "2026-12-25T19:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -2020,9 +2020,7 @@
         "Toaru Anbu no Item",
         "Toaru Anbu no ITEM",
         "A Certain Dark Item",
-        "とある暗部の少女共棲",
-        "A Certain Dark Side's Item",
-        "ไอเทม ปฏิบัติการลับด้านมืด"
+        "とある暗部の少女共棲"
       ],
       "title": "Toaru Anbu no Item",
       "route": "toaru-anbu-no-item",
@@ -2040,19 +2038,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186742-v7yfbefc8fuO.png",
-      "anilistId": 186742,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383991/a-certain-dark-item"
-        }
-      ],
-      "anilistTitle": "A Certain Dark Item",
-      "anilistUrl": "https://anilist.co/anime/186742",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 66,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/toaru-anbu-no-item-589d2d09cf651d6cd5beaf4f5f9a0485.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00383991",
@@ -2080,19 +2067,18 @@
           ],
           "justwatchId": "ts469815",
           "matchedTitle": "Toaru Anbu no Item",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
-          "inputSignature": "[\"TV\",null,[\"A Certain Dark Item\",\"A Certain Dark Side's Item\",\"Toaru Anbu no ITEM\",\"Toaru Anbu no Item\",\"ไอเทม ปฏิบัติการลับด้านมืด\",\"とある暗部の少女共棲\"]]"
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
+          "inputSignature": "[\"SHOW\",null,[\"A Certain Dark Item\",\"Toaru Anbu no ITEM\",\"Toaru Anbu no Item\",\"とある暗部の少女共棲\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389351JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4aaa4105-e30f-4615-a315-ac838b9e7195"
@@ -2106,9 +2092,7 @@
       "titles": [
         "Hotaru no Yomeiri",
         "Firefly Wedding",
-        "ホタルの嫁入り",
-        "Les Noces des Lucioles",
-        "วิวาห์แห่งหิ่งห้อย"
+        "ホタルの嫁入り"
       ],
       "title": "Hotaru no Yomeiri",
       "route": "hotaru-no-yomeiri",
@@ -2120,25 +2104,14 @@
       "releaseDate": "2026-12-25T16:00:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384155ES419",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384155DEDE",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205909-DM0fAzNQulod.jpg",
-      "anilistId": 205909,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00383999"
-        }
-      ],
-      "anilistTitle": "Firefly Wedding",
-      "anilistUrl": "https://anilist.co/anime/205909",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 77,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/hotaru-no-yomeiri-221774749703afb6582344b006e11820.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00383999",
@@ -2155,7 +2128,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384155ES419",
+              "url": "https://www.crunchyroll.com/watch/GE00384155DEDE",
               "monetizationType": "FLATRATE"
             },
             {
@@ -2166,21 +2139,20 @@
           ],
           "justwatchId": "ts516716",
           "matchedTitle": "Firefly Wedding",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
-          "inputSignature": "[\"TV\",null,[\"Firefly Wedding\",\"Hotaru no Yomeiri\",\"Les Noces des Lucioles\",\"วิวาห์แห่งหิ่งห้อย\",\"ホタルの嫁入り\"]]"
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
+          "inputSignature": "[\"SHOW\",null,[\"Firefly Wedding\",\"Hotaru no Yomeiri\",\"ホタルの嫁入り\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384155ES419",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384155DEDE",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d518b586-4bdb-4c0a-8877-a182a4a853b0"
       },
       "platformStatus": "verified",
@@ -2192,9 +2164,7 @@
       "titles": [
         "Tokyo Revengers: Santen Sensou-hen",
         "Tokyo Revengers: War of the Three Titans Arc",
-        "東京リベンジャーズ 三天戦争編",
-        "Tokyo Revengers (Sequel)",
-        "Tokyo Revengers: Wojna trzech tytanów"
+        "東京リベンジャーズ 三天戦争編"
       ],
       "title": "Tokyo Revengers: Santen Sensou-hen",
       "route": "tokyo-revengers-zoku-hen",
@@ -2206,30 +2176,15 @@
       "releaseDate": "2026-12-25T17:00:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GMKUX5XG8",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GD9UV5V9P",
       "allServices": [
         "Crunchyroll",
         "Disney+",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-      "anilistId": 178083,
-      "anilistOffers": [
-        {
-          "service": "Hulu",
-          "url": "https://www.hulu.com/series/1a195a35-e19c-4e36-b609-3b1c451f6ce4"
-        },
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/@animetoman"
-        }
-      ],
-      "anilistTitle": "Tokyo Revengers: War of the Three Titans Arc",
-      "anilistUrl": "https://anilist.co/anime/178083",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 78,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/tokyo-revengers-zoku-hen-e319b90f01a783f702c61db9c2179542.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189",
@@ -2246,7 +2201,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GMKUX5XG8",
+              "url": "https://www.crunchyroll.com/watch/GD9UV5V9P",
               "monetizationType": "FLATRATE"
             },
             {
@@ -2262,21 +2217,20 @@
           ],
           "justwatchId": "ts249912",
           "matchedTitle": "Tokyo Revengers",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
-          "inputSignature": "[\"TV\",null,[\"Tokyo Revengers\",\"Tokyo Revengers (Sequel)\",\"Tokyo Revengers: Santen Sensou-hen\",\"Tokyo Revengers: War of the Three Titans Arc\",\"Tokyo Revengers: Wojna trzech tytanów\",\"東京リベンジャーズ 三天戦争編\"]]"
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
+          "inputSignature": "[\"SHOW\",null,[\"Tokyo Revengers\",\"Tokyo Revengers: Santen Sensou-hen\",\"Tokyo Revengers: War of the Three Titans Arc\",\"東京リベンジャーズ 三天戦争編\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GMKUX5XG8",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GD9UV5V9P",
         "Disney+": "https://www.disneyplus.com/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fc1bfea2-314b-44b1-9842-1c9c17cd236d"
       },
@@ -2340,8 +2294,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV_SHORT\",null,[\"Ghost Meets Gal!\",\"ごーすと・みーつ・ぎゃる！\"]]"
         }
       },
@@ -2349,7 +2303,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA"
       },
@@ -2652,11 +2606,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 24,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 25,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -3141,8 +3095,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Anche il consiglio studentesco cade in fallo!\",\"Even the Student Council Has Its Holes !\",\"Even the Student Council Has Its Holes!\",\"NamaAnaru\",\"Seitokai ni mo Ana wa Aru!\",\"สภานักเรียนฉบับรั่ว!\",\"生徒会にも穴はある！\",\"生穴る\"]]"
         }
       },
@@ -3150,7 +3104,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "OceanVeil": "https://oceanveil.net/anime_titles/542",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433041",
@@ -3640,8 +3594,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -3649,7 +3603,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -4258,8 +4212,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -4267,7 +4221,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -4489,12 +4443,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 2,
-          "nextRetryAt": "2026-12-25T11:15:18.000Z"
+          "consecutiveErrors": 3,
+          "nextRetryAt": "2026-12-25T19:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -4652,8 +4606,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV_SHORT\",null,[\"Ghost Meets Gal!\",\"ごーすと・みーつ・ぎゃる！\"]]"
         }
       },
@@ -4661,7 +4615,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA"
       },
@@ -4818,11 +4772,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 24,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 25,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -5218,8 +5172,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -5227,7 +5181,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -5491,8 +5445,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -5500,7 +5454,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -5557,8 +5511,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -5566,7 +5520,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -5627,12 +5581,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 2,
-          "nextRetryAt": "2026-12-25T11:15:18.000Z"
+          "consecutiveErrors": 3,
+          "nextRetryAt": "2026-12-25T19:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -5790,8 +5744,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV_SHORT\",null,[\"Ghost Meets Gal!\",\"ごーすと・みーつ・ぎゃる！\"]]"
         }
       },
@@ -5799,7 +5753,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA"
       },
@@ -5956,11 +5910,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 24,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 25,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -6356,8 +6310,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -6365,7 +6319,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -6643,8 +6597,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -6652,7 +6606,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -6810,8 +6764,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -6819,7 +6773,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -6885,8 +6839,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -6894,7 +6848,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -6951,8 +6905,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -6960,7 +6914,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -7109,12 +7063,12 @@
           ],
           "lookupVersion": 9,
           "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 2,
-          "nextRetryAt": "2026-12-25T11:15:18.000Z"
+          "consecutiveErrors": 3,
+          "nextRetryAt": "2026-12-25T19:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -7272,8 +7226,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV_SHORT\",null,[\"Ghost Meets Gal!\",\"ごーすと・みーつ・ぎゃる！\"]]"
         }
       },
@@ -7281,7 +7235,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA"
       },
@@ -7526,11 +7480,11 @@
         "ES": {
           "status": "error",
           "offers": [],
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 24,
-          "nextRetryAt": "2026-12-25T16:45:18.000Z"
+          "consecutiveErrors": 25,
+          "nextRetryAt": "2026-12-26T00:48:07.700Z"
         }
       },
       "platformSource": "anilist",
@@ -7816,12 +7770,12 @@
           "anilistOffers": [],
           "lookupVersion": 9,
           "checkedAt": "2026-12-23T19:05:51.479Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]",
           "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
           "errorProvider": "JustWatch",
-          "consecutiveErrors": 4,
-          "nextRetryAt": "2026-12-25T12:45:18.000Z"
+          "consecutiveErrors": 5,
+          "nextRetryAt": "2026-12-25T22:48:07.700Z"
         }
       },
       "platformSource": "",
@@ -7990,8 +7944,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -7999,7 +7953,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -8475,8 +8429,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -8484,7 +8438,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -8659,8 +8613,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-25T10:45:18.000Z",
-          "lastAttemptAt": "2026-12-25T10:45:18.000Z",
+          "checkedAt": "2026-12-25T18:48:07.700Z",
+          "lastAttemptAt": "2026-12-25T18:48:07.700Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -8668,7 +8622,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-25T10:45:18.000Z",
+      "jwVerifiedAt": "2026-12-25T18:48:07.700Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -8678,7 +8632,7 @@
     }
   ],
   "platforms": {
-    "checked": 49,
+    "checked": 23,
     "errors": 5,
     "issues": [
       {
@@ -8688,7 +8642,7 @@
         "reason": "lookup-error",
         "status": "not-found",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       },
       {
         "key": "grotesqqque",
@@ -8697,7 +8651,7 @@
         "reason": "lookup-error",
         "status": "not-found",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       },
       {
         "key": "tetsuryoumeetwithtetsudoumusume",
@@ -8706,7 +8660,7 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       },
       {
         "key": "aokidenshouwelshshedar",
@@ -8715,7 +8669,7 @@
         "reason": "lookup-error",
         "status": "not-found",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       },
       {
         "key": "anilist-205907",
@@ -8724,7 +8678,7 @@
         "reason": "lookup-error",
         "status": "error",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       },
       {
         "key": "mahoushoujomadokamagicawalpurgisnokaiten",
@@ -8733,7 +8687,7 @@
         "reason": "lookup-error",
         "status": "not-found",
         "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-25T10:45:18.000Z"
+        "lastAttemptAt": "2026-12-25T18:48:07.700Z"
       }
     ],
     "degraded": false,
@@ -8752,7 +8706,7 @@
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-25T10:45:18.000Z",
+    "checkedAt": "2026-12-25T18:48:07.700Z",
     "series": 55
   }
 }
