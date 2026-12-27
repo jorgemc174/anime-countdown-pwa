@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:33:43.445Z",
-  "checkedAt": "2026-12-27T13:33:43.445Z",
+  "updatedAt": "2026-12-27T14:26:35.307Z",
+  "checkedAt": "2026-12-27T14:26:35.307Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -298,26 +298,22 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-22T02:43:25.334Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"MAGICAL GIRL RAISING PROJECT restart\",\"Magical Girl Raising Project: Restart\",\"MahoIku\",\"Mahou Shoujo Ikusei Keikaku: Restart\",\"Mahou Shoujo Ikusei Keikaku: restart\",\"まほいく\",\"魔法少女育成計画 restart\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 13,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"MAGICAL GIRL RAISING PROJECT restart\",\"Magical Girl Raising Project: Restart\",\"MahoIku\",\"Mahou Shoujo Ikusei Keikaku: Restart\",\"Mahou Shoujo Ikusei Keikaku: restart\",\"まほいく\",\"魔法少女育成計画 restart\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-22T02:43:25.334Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/@mahoiku2official",
         "OceanVeil": "https://oceanveil.net/anime_titles/544"
       },
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-kyouran-reijou-nia-liston-byoujaku-reijou-ni-tensei-shita-kamigoroshi-no-bujin-no-karei-naru-musouroku-12-2026-12-22t13-55-00-01-00",
@@ -391,8 +387,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -400,7 +396,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -916,8 +912,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -925,7 +921,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -1456,8 +1452,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"SHOW\",null,[\"A Returner's Magic Should Be Special\",\"A Returner's Magic Should Be Special 2nd Season\",\"A Returner's Magic Should be Special Season 2\",\"Gwihwanjaui Mabeobeun\",\"Kikansha no Mahou wa Tokubetsu desu 2nd Season\",\"La magia de un retornado debe ser especial\",\"Teukbyeolhaeya Hamnida\",\"พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2\",\"帰還者の魔法は特別です 第2期\",\"帰還者の魔法は特別です2期\",\"귀환자의 마법은 특별해야 합니다\"]]"
         }
       },
@@ -1465,7 +1461,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2432495"
@@ -1889,25 +1885,21 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 7,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-24T18:54:06.990Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-yu-gi-oh-card-game-the-chronicles-2025-21-2026-12-25t01-01-00-01-00",
@@ -2341,8 +2333,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"SHOW\",null,[\"Ghost Meets Gal!\",\"ごーすと・みーつ・ぎゃる！\"]]"
         }
       },
@@ -2350,7 +2342,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PLMeyOW8qY3fA"
       },
@@ -2639,26 +2631,43 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "error",
+          "status": "not-found",
           "offers": [],
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 29,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "season": null,
+          "aliases": [
+            "Huo Wang",
+            "火旺",
+            "Dao of the Bizarre Immortal ",
+            "Dao Gui Yi Xian",
+            "道诡异仙"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384002/huo-wang"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
       },
-      "platformStatus": "error",
-      "platformStale": true
+      "platformStatus": "not-found",
+      "platformStale": false
     },
     {
       "id": "schedule-detective-conan-1225-2026-12-26t13-30-00-01-00",
@@ -3012,8 +3021,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"SHOW\",null,[\"Anche il consiglio studentesco cade in fallo!\",\"Even the Student Council Has Its Holes !\",\"Even the Student Council Has Its Holes!\",\"NamaAnaru\",\"Seitokai ni mo Ana wa Aru!\",\"สภานักเรียนฉบับรั่ว!\",\"生徒会にも穴はある！\",\"生穴る\"]]"
         }
       },
@@ -3021,7 +3030,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "OceanVeil": "https://oceanveil.net/anime_titles/542",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433041",
@@ -3264,7 +3273,7 @@
       "releaseDate": "2026-12-27T08:30:00.000Z",
       "originalReleaseDate": "",
       "service": "Disney+",
-      "serviceUrl": "https://www.disneyplus.com/browse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74",
+      "serviceUrl": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
       "allServices": [
         "Disney+"
       ],
@@ -3281,16 +3290,34 @@
         ],
         "hasAllowedPlatform": true
       },
-      "platformsByCountry": {},
-      "platformSource": "animeschedule",
-      "jwVerified": false,
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Disney+",
+              "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts419586",
+          "matchedTitle": "Mission: Yozakura Family",
+          "season": 2,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Mission: Yozakura Family\",\"Mission: Yozakura Family 2nd Season Part 2\",\"Yozakura-san Chi no Daisakusen 2nd Season Part 2\",\"夜桜さんちの大作戦 第2期2クール\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
-        "Disney+": "https://www.disneyplus.com/browse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74"
+        "Disney+": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
       },
-      "platformStatus": "pending",
+      "platformStatus": "verified",
       "platformStale": false
     },
     {
@@ -3416,7 +3443,7 @@
       "releaseDate": "2026-12-27T14:00:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00389229PTBR",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00389229FRFR",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
@@ -3439,21 +3466,21 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00389229PTBR",
+              "url": "https://www.crunchyroll.com/watch/GE00389229FRFR",
               "monetizationType": "FLATRATE"
             },
             {
               "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46be8191-8efd-4650-bef7-bd640a44f1b2",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9926471d-ad66-4a84-8ec3-ae569f0ca1f6",
               "monetizationType": "FLATRATE"
             }
           ],
           "justwatchId": "ts469750",
           "matchedTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship",
-          "aliases": [],
-          "lookupVersion": 6,
-          "checkedAt": "2026-11-06T19:30:09.325Z",
-          "lastAttemptAt": "2026-11-06T19:30:09.325Z",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"SHOW\",null,[\"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai\",\"Mezameza\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!\",\"目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい\"]]"
         }
       },
@@ -3461,13 +3488,13 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-11-06T19:30:09.325Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389229PTBR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46be8191-8efd-4650-bef7-bd640a44f1b2"
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389229FRFR",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9926471d-ad66-4a84-8ec3-ae569f0ca1f6"
       },
       "platformStatus": "verified",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-12-2026-12-27t15-31-00-01-00",
@@ -3647,9 +3674,7 @@
       "animeKey": "dragon-ball-super-beerus",
       "titles": [
         "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス",
-        "DBS Beerus",
-        "ดราก้อนบอล ซูเปอร์: บีรุส"
+        "ドラゴンボール超 ビルス"
       ],
       "title": "Dragon Ball Super: Beerus",
       "route": "dragon-ball-super-beerus",
@@ -3670,23 +3695,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "anilistId": 206814,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-        },
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/83189604"
-        }
-      ],
-      "anilistTitle": "Dragon Ball Super: Beerus",
-      "anilistUrl": "https://anilist.co/anime/206814",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 79,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/dragon-ball-super-beerus-fe0ed879f5eb582a6614d2103d5e61d0.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
@@ -3730,19 +3740,18 @@
           ],
           "justwatchId": "ts517188",
           "matchedTitle": "Dragon Ball Super: Beerus",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Dragon Ball Super: Beerus\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -3984,8 +3993,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -3993,7 +4002,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -4214,25 +4223,21 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 7,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-24T18:54:06.990Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-demons-crest-10-2027-01-01t13-01-00-01-00",
@@ -4368,8 +4373,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -4377,7 +4382,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -4530,26 +4535,43 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "error",
+          "status": "not-found",
           "offers": [],
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 29,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "season": null,
+          "aliases": [
+            "Huo Wang",
+            "火旺",
+            "Dao of the Bizarre Immortal ",
+            "Dao Gui Yi Xian",
+            "道诡异仙"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384002/huo-wang"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
       },
-      "platformStatus": "error",
-      "platformStale": true
+      "platformStatus": "not-found",
+      "platformStale": false
     },
     {
       "id": "schedule-detective-conan-1226-2027-01-02t13-30-00-01-00",
@@ -4831,9 +4853,7 @@
       "animeKey": "dragon-ball-super-beerus",
       "titles": [
         "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス",
-        "DBS Beerus",
-        "ดราก้อนบอล ซูเปอร์: บีรุส"
+        "ドラゴンボール超 ビルス"
       ],
       "title": "Dragon Ball Super: Beerus",
       "route": "dragon-ball-super-beerus",
@@ -4854,23 +4874,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "anilistId": 206814,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-        },
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/83189604"
-        }
-      ],
-      "anilistTitle": "Dragon Ball Super: Beerus",
-      "anilistUrl": "https://anilist.co/anime/206814",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 79,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/dragon-ball-super-beerus-fe0ed879f5eb582a6614d2103d5e61d0.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
@@ -4914,19 +4919,18 @@
           ],
           "justwatchId": "ts517188",
           "matchedTitle": "Dragon Ball Super: Beerus",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Dragon Ball Super: Beerus\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -5083,8 +5087,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -5092,7 +5096,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -5149,8 +5153,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -5158,7 +5162,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -5218,25 +5222,21 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 7,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-24T18:54:06.990Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-demons-crest-11-2027-01-08t13-01-00-01-00",
@@ -5372,8 +5372,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -5381,7 +5381,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -5534,26 +5534,43 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "error",
+          "status": "not-found",
           "offers": [],
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 29,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "season": null,
+          "aliases": [
+            "Huo Wang",
+            "火旺",
+            "Dao of the Bizarre Immortal ",
+            "Dao Gui Yi Xian",
+            "道诡异仙"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384002/huo-wang"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
       },
-      "platformStatus": "error",
-      "platformStale": true
+      "platformStatus": "not-found",
+      "platformStale": false
     },
     {
       "id": "schedule-detective-conan-1227-2027-01-09t13-30-00-01-00",
@@ -5835,9 +5852,7 @@
       "animeKey": "dragon-ball-super-beerus",
       "titles": [
         "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス",
-        "DBS Beerus",
-        "ดราก้อนบอล ซูเปอร์: บีรุส"
+        "ドラゴンボール超 ビルス"
       ],
       "title": "Dragon Ball Super: Beerus",
       "route": "dragon-ball-super-beerus",
@@ -5858,23 +5873,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "anilistId": 206814,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-        },
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/83189604"
-        }
-      ],
-      "anilistTitle": "Dragon Ball Super: Beerus",
-      "anilistUrl": "https://anilist.co/anime/206814",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 79,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/dragon-ball-super-beerus-fe0ed879f5eb582a6614d2103d5e61d0.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
@@ -5918,19 +5918,18 @@
           ],
           "justwatchId": "ts517188",
           "matchedTitle": "Dragon Ball Super: Beerus",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Dragon Ball Super: Beerus\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -6101,8 +6100,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -6110,7 +6109,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -6268,8 +6267,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -6277,7 +6276,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -6343,8 +6342,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -6352,7 +6351,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -6409,8 +6408,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -6418,7 +6417,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -6566,25 +6565,21 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-24T18:54:06.990Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 7,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-24T18:54:06.990Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-demons-crest-12-2027-01-15t13-01-00-01-00",
@@ -6720,8 +6715,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -6729,7 +6724,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -6970,26 +6965,43 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "error",
+          "status": "not-found",
           "offers": [],
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 29,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "season": null,
+          "aliases": [
+            "Huo Wang",
+            "火旺",
+            "Dao of the Bizarre Immortal ",
+            "Dao Gui Yi Xian",
+            "道诡异仙"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384002/huo-wang"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
       },
-      "platformStatus": "error",
-      "platformStale": true
+      "platformStatus": "not-found",
+      "platformStale": false
     },
     {
       "id": "schedule-detective-conan-1228-2027-01-16t13-30-00-01-00",
@@ -7261,23 +7273,19 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-23T19:05:51.479Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]",
-          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
-          "errorProvider": "JustWatch",
-          "consecutiveErrors": 9,
-          "nextRetryAt": "2026-12-27T11:57:32.454Z"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]"
         }
       },
       "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-23T19:05:51.479Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
-      "platformStale": true
+      "platformStale": false
     },
     {
       "id": "schedule-meitantei-precure-50-2027-01-17t02-30-00-01-00",
@@ -7422,9 +7430,7 @@
       "animeKey": "dragon-ball-super-beerus",
       "titles": [
         "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス",
-        "DBS Beerus",
-        "ดราก้อนบอล ซูเปอร์: บีรุส"
+        "ドラゴンボール超 ビルス"
       ],
       "title": "Dragon Ball Super: Beerus",
       "route": "dragon-ball-super-beerus",
@@ -7445,23 +7451,8 @@
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "anilistId": 206814,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-        },
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/83189604"
-        }
-      ],
-      "anilistTitle": "Dragon Ball Super: Beerus",
-      "anilistUrl": "https://anilist.co/anime/206814",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 79,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/dragon-ball-super-beerus-fe0ed879f5eb582a6614d2103d5e61d0.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
@@ -7505,19 +7496,18 @@
           ],
           "justwatchId": "ts517188",
           "matchedTitle": "Dragon Ball Super: Beerus",
-          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
+          "inputSignature": "[\"SHOW\",null,[\"Dragon Ball Super: Beerus\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -7886,8 +7876,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -7895,7 +7885,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -8070,8 +8060,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "checkedAt": "2026-12-27T14:26:35.534Z",
+          "lastAttemptAt": "2026-12-27T14:26:35.534Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -8079,7 +8069,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-12-27T14:26:35.534Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -8184,18 +8174,9 @@
     }
   ],
   "platforms": {
-    "checked": 3,
-    "errors": 3,
+    "checked": 15,
+    "errors": 0,
     "issues": [
-      {
-        "key": "mahoushoujoikuseikeikakurestart",
-        "title": "Mahou Shoujo Ikusei Keikaku: Restart",
-        "country": "ES",
-        "reason": "lookup-error",
-        "status": "not-found",
-        "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-27T05:57:32.454Z"
-      },
       {
         "key": "tetsuryoumeetwithtetsudoumusume",
         "title": "Tetsuryou! Meet with Tetsudou Musume",
@@ -8206,22 +8187,13 @@
         "lastAttemptAt": "2026-12-27T05:57:32.454Z"
       },
       {
-        "key": "aokidenshouwelshshedar",
-        "title": "Aoki Denshou Welsh & Shedar",
-        "country": "ES",
-        "reason": "lookup-error",
-        "status": "not-found",
-        "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-27T05:57:32.454Z"
-      },
-      {
         "key": "anilist-205907",
         "title": "Huo Wang",
         "country": "ES",
-        "reason": "lookup-error",
-        "status": "error",
-        "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-27T05:57:32.454Z"
+        "reason": "unresolved-title-with-source-platform",
+        "status": "not-found",
+        "errorProvider": null,
+        "lastAttemptAt": "2026-12-27T14:26:35.534Z"
       },
       {
         "key": "aonohako2ndseason",
@@ -8231,15 +8203,6 @@
         "status": "error",
         "errorProvider": "JustWatch",
         "lastAttemptAt": "2026-12-27T13:33:43.708Z"
-      },
-      {
-        "key": "yozakurasanchinodaisakusen2ndseasonpart2",
-        "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-        "country": "ES",
-        "reason": "not-checked",
-        "status": "pending",
-        "errorProvider": null,
-        "lastAttemptAt": null
       },
       {
         "key": "diamondnoaceactiisecondseasonpart2",
@@ -8258,34 +8221,31 @@
         "status": "error",
         "errorProvider": "JustWatch",
         "lastAttemptAt": "2026-12-27T13:33:43.708Z"
-      },
-      {
-        "key": "mahoushoujomadokamagicawalpurgisnokaiten",
-        "title": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
-        "country": "ES",
-        "reason": "lookup-error",
-        "status": "not-found",
-        "errorProvider": "JustWatch",
-        "lastAttemptAt": "2026-12-27T05:57:32.454Z"
       }
     ],
     "degraded": false,
-    "totalFailure": true,
-    "queued": 16,
-    "rateLimited": true,
+    "totalFailure": false,
+    "queued": 5,
+    "rateLimited": false,
+    "retryAt": null,
+    "outage": {
+      "lastSuccessAt": "2026-12-27T14:26:35.534Z",
+      "days": 0,
+      "alert": false
+    },
     "coverage": {
       "ES": {
         "total": 57,
-        "verified": 39,
-        "pending": 5,
-        "stale": 8
+        "verified": 40,
+        "pending": 3,
+        "stale": 3
       }
     },
     "countries": [
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-27T13:33:43.708Z",
+    "checkedAt": "2026-12-27T14:26:35.534Z",
     "series": 57
   }
 }
