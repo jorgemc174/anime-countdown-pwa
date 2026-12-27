@@ -1,56 +1,6 @@
 {
   "releases": [
     {
-      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-13-2027-01-09t16-00-00-01-00",
-      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
-      "titles": [
-        "Marronnier Oukoku no Shichinin no Kishi",
-        "The Seven Knights of the Marronnier Kingdom",
-        "マロニエ王国の七人の騎士",
-        "Siedmiu Rycerzy Królestwa Marronnier",
-        "Os Sete Cavaleiros do Reino Marronnier",
-        "Los siete caballeros del Reino Marronnier",
-        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
-      ],
-      "title": "Marronnier Oukoku no Shichinin no Kishi",
-      "route": "marronnier-oukoku-no-shichinin-no-kishi",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-09T15:00:00.000Z",
-      "originalReleaseDate": "2027-01-09T15:00:00.000Z",
-      "service": "Prime Video",
-      "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
-      "allServices": [
-        "Apple TV+",
-        "Prime Video"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
-      "anilistId": 212799,
-      "anilistOffers": [
-        {
-          "service": "Prime Video",
-          "url": "https://www.amazon.com/dp/B0HG6N5R36"
-        }
-      ],
-      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
-      "anilistUrl": "https://anilist.co/anime/212799",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 72,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-27T05:57:31.760Z",
-      "officialSources": [
-        "https://www.nhk-character.com/chara/marronnier/"
-      ],
-      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
-      "delayResearchStatus": "error"
-    },
-    {
       "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
       "animeKey": "magic-knight-rayearth-2026",
       "titles": [
@@ -379,7 +329,7 @@
       "anilistUrl": "https://anilist.co/anime/209463",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 70,
+      "anilistScore": 71,
       "confirmedSubDate": "",
       "officialEvidence": [],
       "lastDelayCheck": "2026-12-21T21:09:23.821Z",
@@ -476,7 +426,7 @@
       "anilistUrl": "https://anilist.co/anime/187316",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 57,
+      "anilistScore": 56,
       "confirmedSubDate": "",
       "officialEvidence": [],
       "lastDelayCheck": "2026-12-24T01:32:22.664Z",
@@ -520,6 +470,101 @@
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
       },
       "platformStatus": "no-offers",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-13-2027-01-09t16-00-00-01-00",
+      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
+      "titles": [
+        "Marronnier Oukoku no Shichinin no Kishi",
+        "The Seven Knights of the Marronnier Kingdom",
+        "マロニエ王国の七人の騎士",
+        "Siedmiu Rycerzy Królestwa Marronnier",
+        "Os Sete Cavaleiros do Reino Marronnier",
+        "Los siete caballeros del Reino Marronnier",
+        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+      ],
+      "title": "Marronnier Oukoku no Shichinin no Kishi",
+      "route": "marronnier-oukoku-no-shichinin-no-kishi",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T15:00:00.000Z",
+      "originalReleaseDate": "2027-01-09T15:00:00.000Z",
+      "service": "Prime Video",
+      "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
+      "allServices": [
+        "Apple TV+",
+        "Prime Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
+      "anilistId": 212799,
+      "anilistOffers": [
+        {
+          "service": "Prime Video",
+          "url": "https://www.amazon.com/dp/B0HG6N5R36"
+        }
+      ],
+      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
+      "anilistUrl": "https://anilist.co/anime/212799",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 72,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T05:57:31.760Z",
+      "officialSources": [
+        "https://www.nhk-character.com/chara/marronnier/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error",
+      "basePlatforms": {
+        "service": "Prime Video",
+        "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
+        "allServices": [
+          "Apple TV+",
+          "Prime Video"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Prime Video",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Amazon Prime Video with Ads",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts530857",
+          "matchedTitle": "Los siete caballeros del Reino Marronnier",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T05:57:32.454Z",
+          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "inputSignature": "[\"TV\",null,[\"Die sieben Ritter des Königreichs der Marronniers\",\"I sette cavalieri del regno di Marronnier\",\"Les 7 Chevaliers du Royaume des Marronniers\",\"Los siete caballeros del Reino Marronnier\",\"Marronnier Oukoku no Shichinin no Kishi\",\"Os Sete Cavaleiros do Reino Marronnier\",\"Siedmiu Rycerzy Królestwa Marronnier\",\"The Seven Knights of the Marronnier Kingdom\",\"เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์\",\"マロニエ王国の七人の騎士\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "serviceUrls": {
+        "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+        "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
+      },
+      "platformStatus": "verified",
       "platformStale": false
     }
   ]

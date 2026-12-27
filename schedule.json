@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T05:57:32.315Z",
-  "checkedAt": "2026-12-27T05:57:32.315Z",
+  "updatedAt": "2026-12-27T13:33:43.445Z",
+  "checkedAt": "2026-12-27T13:33:43.445Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -2628,7 +2628,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 64,
+      "anilistScore": 65,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -2725,7 +2725,7 @@
       "anilistUrl": "https://anilist.co/anime/235",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 82,
+      "anilistScore": 81,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/case-closed",
@@ -3197,10 +3197,7 @@
       "titles": [
         "Ao no Hako 2nd Season",
         "Blue Box 2nd Season",
-        "アオのハコ 第2期",
-        "Ao no Hako Season 2",
-        "Blue Box Season 2",
-        "アオのハコ Season２"
+        "アオのハコ 第2期"
       ],
       "title": "Ao no Hako 2nd Season",
       "route": "ao-no-hako-2nd-season",
@@ -3217,19 +3214,8 @@
         "Netflix"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx189123-0secXELIhkIW.jpg",
-      "anilistId": 189123,
-      "anilistOffers": [
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/81663323"
-        }
-      ],
-      "anilistTitle": "Blue Box Season 2",
-      "anilistUrl": "https://anilist.co/anime/189123",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 83,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/ao-no-hako-2nd-season-1e7a7c1af3c733a57018cd086bc117b8.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Netflix",
         "serviceUrl": "https://www.netflix.com/title/81663323",
@@ -3240,34 +3226,25 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Netflix",
-              "url": "https://www.netflix.com/title/81663323",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts361082",
-          "matchedTitle": "La caja azul",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"Ao no Hako 2nd Season\",\"Ao no Hako Season 2\",\"Blue Box\",\"Blue Box 2nd Season\",\"Blue Box Season 2\",\"La caja azul\",\"アオのハコ Season２\",\"アオのハコ 第2期\"]]"
+          "status": "error",
+          "offers": [],
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "justwatch",
-      "jwVerified": true,
+      "platformSource": "animeschedule",
+      "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/81663323"
       },
-      "platformStatus": "verified",
-      "platformStale": false
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-yozakura-san-chi-no-daisakusen-2nd-season-part-2-12-2026-12-27t09-30-00-01-00",
@@ -3275,9 +3252,7 @@
       "titles": [
         "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
         "Mission: Yozakura Family 2nd Season Part 2",
-        "夜桜さんちの大作戦 第2期2クール",
-        "Mission: Yozakura Family Season 2 Part 2",
-        "夜桜さんちの大作戦 第2期 第2クール"
+        "夜桜さんちの大作戦 第2期2クール"
       ],
       "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
       "route": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
@@ -3289,28 +3264,13 @@
       "releaseDate": "2026-12-27T08:30:00.000Z",
       "originalReleaseDate": "",
       "service": "Disney+",
-      "serviceUrl": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
+      "serviceUrl": "https://www.disneyplus.com/browse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74",
       "allServices": [
         "Disney+"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213657-ORNXVEBCjXaz.jpg",
-      "anilistId": 213657,
-      "anilistOffers": [
-        {
-          "service": "Disney+",
-          "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
-        },
-        {
-          "service": "Hulu",
-          "url": "https://www.hulu.com/series/ac689bea-f955-4d95-8693-7b87b5a309cb"
-        }
-      ],
-      "anilistTitle": "Mission: Yozakura Family Season 2 Part 2",
-      "anilistUrl": "https://anilist.co/anime/213657",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 73,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/yozakura-san-chi-no-daisakusen-2nd-season-part-2-22984ad28baadc9db76d8d9431b608f9.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74",
@@ -3321,35 +3281,16 @@
         ],
         "hasAllowedPlatform": true
       },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Disney+",
-              "url": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts419586",
-          "matchedTitle": "Mission: Yozakura Family",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"Mission: Yozakura Family\",\"Mission: Yozakura Family 2nd Season Part 2\",\"Mission: Yozakura Family Season 2 Part 2\",\"Yozakura Family\",\"Yozakura-san Chi no Daisakusen\",\"Yozakura-san Chi no Daisakusen 2nd Season Part 2\",\"夜桜さんちの大作戦 第2期 第2クール\",\"夜桜さんちの大作戦 第2期2クール\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
+      "platformsByCountry": {},
+      "platformSource": "animeschedule",
+      "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "",
       "serviceUrls": {
-        "Disney+": "https://www.disneyplus.com/browse/entity-ac689bea-f955-4d95-8693-7b87b5a309cb"
+        "Disney+": "https://www.disneyplus.com/browse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74"
       },
-      "platformStatus": "verified",
+      "platformStatus": "pending",
       "platformStale": false
     },
     {
@@ -3358,10 +3299,7 @@
       "titles": [
         "Diamond no Ace Act II: Second Season Part 2",
         "Ace of the Diamond Act II: Second Season Part 2",
-        "ダイヤのA actⅡ Second Season 第2クール",
-        "Diamond no Ace act II: Second Season Part 2",
-        "Ace of the Diamond act II -Second Season-",
-        "ダイヤのA actⅡ -Second Season- 第2クール"
+        "ダイヤのA actⅡ Second Season 第2クール"
       ],
       "title": "Diamond no Ace Act II: Second Season Part 2",
       "route": "diamond-no-ace-act-ii-zoku-hen-part-2",
@@ -3372,25 +3310,14 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2026-12-27T09:00:00.000Z",
       "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ccfe5a9-30ed-4dec-8947-7e58b01cb1e1",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond",
       "allServices": [
-        "Crunchyroll Amazon Channel"
+        "Crunchyroll"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213658-D3BPJaqawLxS.png",
-      "anilistId": 213658,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
-        }
-      ],
-      "anilistTitle": "Ace of the Diamond act II -Second Season-",
-      "anilistUrl": "https://anilist.co/anime/213658",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 84,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/diamond-no-ace-act-ii-zoku-hen-part-2-985481cc406d66b2159491b5cc32f9d2.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond",
@@ -3402,34 +3329,25 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ccfe5a9-30ed-4dec-8947-7e58b01cb1e1",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts20807",
-          "matchedTitle": "Ace of the Diamond",
-          "aliases": [],
-          "season": 2,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"Ace of the Diamond\",\"Ace of the Diamond Act II: Second Season Part 2\",\"Ace of the Diamond act II -Second Season-\",\"Diamond no Ace Act II: Second Season Part 2\",\"Diamond no Ace act II: Second Season Part 2\",\"ダイヤのA actⅡ -Second Season- 第2クール\",\"ダイヤのA actⅡ Second Season 第2クール\"]]"
+          "status": "error",
+          "offers": [],
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "justwatch",
-      "jwVerified": true,
+      "platformSource": "animeschedule",
+      "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "",
       "serviceUrls": {
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ccfe5a9-30ed-4dec-8947-7e58b01cb1e1"
+        "Crunchyroll": "https://www.crunchyroll.com/series/GYX0MZ58R/ace-of-the-diamond"
       },
-      "platformStatus": "verified",
-      "platformStale": false
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-holo-no-graffiti-398-2026-12-27t10-01-00-01-00",
@@ -3437,12 +3355,7 @@
       "titles": [
         "Holo no Graffiti",
         "Holo Graffiti",
-        "ホロのぐらふぃてぃ",
-        "Hologra 3D Short Animation",
-        "Hologra",
-        "ホロぐら",
-        "Hololive",
-        "הולולייב"
+        "ホロのぐらふぃてぃ"
       ],
       "title": "Holo no Graffiti",
       "route": "holo-no-graffiti",
@@ -3453,25 +3366,12 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2026-12-27T09:01:00.000Z",
       "originalReleaseDate": "",
-      "service": "YouTube",
-      "serviceUrl": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq",
-      "allServices": [
-        "YouTube"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-      "anilistId": 118123,
-      "anilistOffers": [
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-        }
-      ],
-      "anilistTitle": "Holo no Graffiti",
-      "anilistUrl": "https://anilist.co/anime/118123",
-      "anilistFormat": "ONA",
-      "anilistYear": null,
-      "anilistScore": 78,
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/holo-no-graffiti-95cd497081.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "No legal platform",
         "serviceUrl": "",
@@ -3480,40 +3380,23 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "not-found",
+          "status": "error",
           "offers": [],
-          "season": null,
-          "aliases": [
-            "Holo no Graffiti",
-            "ホロのぐらふぃてぃ",
-            "Hologra 3D Short Animation",
-            "Hologra",
-            "ホロぐら",
-            "Hololive",
-            "הולולייב"
-          ],
-          "anilistOffers": [
-            {
-              "service": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-            }
-          ],
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "anilist",
+      "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
-      "serviceUrls": {
-        "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-      },
-      "platformStatus": "not-found",
-      "platformStale": false
+      "jwVerifiedAt": "",
+      "serviceUrls": {},
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai-13-2026-12-27t15-00-00-01-00",
@@ -3521,11 +3404,7 @@
       "titles": [
         "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
         "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-        "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-        "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai",
-        "Saikyosoubi",
-        "めざめざ",
-        "ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง"
+        "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい"
       ],
       "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
       "route": "mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai",
@@ -3537,25 +3416,14 @@
       "releaseDate": "2026-12-27T14:00:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00389229FRFR",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00389229PTBR",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186541-caYpLsLmbCh7.jpg",
-      "anilistId": 186541,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00384006/reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship"
-        }
-      ],
-      "anilistTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-      "anilistUrl": "https://anilist.co/anime/186541",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 68,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/mezametara-saikyou-soubi-to-uchuusenmochi-datta-node-ikkodate-mezashite-youhei-toshite-jiyuu-ni-ikitai-f999768f0f3547194db31e008d41070a.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00384006",
@@ -3571,36 +3439,35 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00389229FRFR",
+              "url": "https://www.crunchyroll.com/watch/GE00389229PTBR",
               "monetizationType": "FLATRATE"
             },
             {
               "service": "Crunchyroll Amazon Channel",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9926471d-ad66-4a84-8ec3-ae569f0ca1f6",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46be8191-8efd-4650-bef7-bd640a44f1b2",
               "monetizationType": "FLATRATE"
             }
           ],
           "justwatchId": "ts469750",
           "matchedTitle": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship",
           "aliases": [],
-          "season": 1,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai\",\"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai\",\"Mezameza\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!\",\"Saikyosoubi\",\"ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง\",\"めざめざ\",\"目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい\"]]"
+          "lookupVersion": 6,
+          "checkedAt": "2026-11-06T19:30:09.325Z",
+          "lastAttemptAt": "2026-11-06T19:30:09.325Z",
+          "inputSignature": "[\"SHOW\",null,[\"Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai\",\"Mezameza\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship\",\"Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!\",\"目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "jwVerifiedAt": "2026-11-06T19:30:09.325Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389229FRFR",
-        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9926471d-ad66-4a84-8ec3-ae569f0ca1f6"
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389229PTBR",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.46be8191-8efd-4650-bef7-bd640a44f1b2"
       },
       "platformStatus": "verified",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku-12-2026-12-27t15-31-00-01-00",
@@ -4652,7 +4519,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 64,
+      "anilistScore": 65,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -4749,7 +4616,7 @@
       "anilistUrl": "https://anilist.co/anime/235",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 82,
+      "anilistScore": 81,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/case-closed",
@@ -4916,12 +4783,7 @@
       "titles": [
         "Holo no Graffiti",
         "Holo Graffiti",
-        "ホロのぐらふぃてぃ",
-        "Hologra 3D Short Animation",
-        "Hologra",
-        "ホロぐら",
-        "Hololive",
-        "הולולייב"
+        "ホロのぐらふぃてぃ"
       ],
       "title": "Holo no Graffiti",
       "route": "holo-no-graffiti",
@@ -4932,25 +4794,12 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-03T09:01:00.000Z",
       "originalReleaseDate": "",
-      "service": "YouTube",
-      "serviceUrl": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq",
-      "allServices": [
-        "YouTube"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-      "anilistId": 118123,
-      "anilistOffers": [
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-        }
-      ],
-      "anilistTitle": "Holo no Graffiti",
-      "anilistUrl": "https://anilist.co/anime/118123",
-      "anilistFormat": "ONA",
-      "anilistYear": null,
-      "anilistScore": 78,
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/holo-no-graffiti-95cd497081.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "No legal platform",
         "serviceUrl": "",
@@ -4959,40 +4808,23 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "not-found",
+          "status": "error",
           "offers": [],
-          "season": null,
-          "aliases": [
-            "Holo no Graffiti",
-            "ホロのぐらふぃてぃ",
-            "Hologra 3D Short Animation",
-            "Hologra",
-            "ホロぐら",
-            "Hololive",
-            "הולולייב"
-          ],
-          "anilistOffers": [
-            {
-              "service": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-            }
-          ],
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "anilist",
+      "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
-      "serviceUrls": {
-        "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-      },
-      "platformStatus": "not-found",
-      "platformStale": false
+      "jwVerifiedAt": "",
+      "serviceUrls": {},
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-13-2027-01-03t17-00-00-01-00",
@@ -5691,7 +5523,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 64,
+      "anilistScore": 65,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -5788,7 +5620,7 @@
       "anilistUrl": "https://anilist.co/anime/235",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 82,
+      "anilistScore": 81,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/case-closed",
@@ -5955,12 +5787,7 @@
       "titles": [
         "Holo no Graffiti",
         "Holo Graffiti",
-        "ホロのぐらふぃてぃ",
-        "Hologra 3D Short Animation",
-        "Hologra",
-        "ホロぐら",
-        "Hololive",
-        "הולולייב"
+        "ホロのぐらふぃてぃ"
       ],
       "title": "Holo no Graffiti",
       "route": "holo-no-graffiti",
@@ -5971,25 +5798,12 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-10T09:01:00.000Z",
       "originalReleaseDate": "",
-      "service": "YouTube",
-      "serviceUrl": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq",
-      "allServices": [
-        "YouTube"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-      "anilistId": 118123,
-      "anilistOffers": [
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-        }
-      ],
-      "anilistTitle": "Holo no Graffiti",
-      "anilistUrl": "https://anilist.co/anime/118123",
-      "anilistFormat": "ONA",
-      "anilistYear": null,
-      "anilistScore": 78,
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/holo-no-graffiti-95cd497081.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "No legal platform",
         "serviceUrl": "",
@@ -5998,40 +5812,23 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "not-found",
+          "status": "error",
           "offers": [],
-          "season": null,
-          "aliases": [
-            "Holo no Graffiti",
-            "ホロのぐらふぃてぃ",
-            "Hologra 3D Short Animation",
-            "Hologra",
-            "ホロぐら",
-            "Hololive",
-            "הולולייב"
-          ],
-          "anilistOffers": [
-            {
-              "service": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-            }
-          ],
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "anilist",
+      "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
-      "serviceUrls": {
-        "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-      },
-      "platformStatus": "not-found",
-      "platformStale": false
+      "jwVerifiedAt": "",
+      "serviceUrls": {},
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-14-2027-01-10t17-00-00-01-00",
@@ -6185,7 +5982,7 @@
       "anilistUrl": "https://anilist.co/anime/209463",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 70,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
@@ -6451,7 +6248,7 @@
       "anilistUrl": "https://anilist.co/anime/187316",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 57,
+      "anilistScore": 56,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00393473",
@@ -7162,7 +6959,7 @@
       "anilistUrl": "https://anilist.co/anime/205907",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 64,
+      "anilistScore": 65,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/watch/GE00391095ZHCN",
@@ -7259,7 +7056,7 @@
       "anilistUrl": "https://anilist.co/anime/235",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 82,
+      "anilistScore": 81,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/case-closed",
@@ -7577,12 +7374,7 @@
       "titles": [
         "Holo no Graffiti",
         "Holo Graffiti",
-        "ホロのぐらふぃてぃ",
-        "Hologra 3D Short Animation",
-        "Hologra",
-        "ホロぐら",
-        "Hololive",
-        "הולולייב"
+        "ホロのぐらふぃてぃ"
       ],
       "title": "Holo no Graffiti",
       "route": "holo-no-graffiti",
@@ -7593,25 +7385,12 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-17T09:01:00.000Z",
       "originalReleaseDate": "",
-      "service": "YouTube",
-      "serviceUrl": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq",
-      "allServices": [
-        "YouTube"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx118123-xqn5fYsjKXJU.png",
-      "anilistId": 118123,
-      "anilistOffers": [
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-        }
-      ],
-      "anilistTitle": "Holo no Graffiti",
-      "anilistUrl": "https://anilist.co/anime/118123",
-      "anilistFormat": "ONA",
-      "anilistYear": null,
-      "anilistScore": 78,
+      "service": "No legal platform",
+      "serviceUrl": "",
+      "allServices": [],
+      "hasAllowedPlatform": false,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/holo-no-graffiti-95cd497081.jpg",
+      "anilistOffers": [],
       "basePlatforms": {
         "service": "No legal platform",
         "serviceUrl": "",
@@ -7620,40 +7399,23 @@
       },
       "platformsByCountry": {
         "ES": {
-          "status": "not-found",
+          "status": "error",
           "offers": [],
-          "season": null,
-          "aliases": [
-            "Holo no Graffiti",
-            "ホロのぐらふぃてぃ",
-            "Hologra 3D Short Animation",
-            "Hologra",
-            "ホロぐら",
-            "Hololive",
-            "הולולייב"
-          ],
-          "anilistOffers": [
-            {
-              "service": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-            }
-          ],
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
+          "lastAttemptAt": "2026-12-27T13:33:43.708Z",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2026-12-27T13:48:43.708Z"
         }
       },
-      "platformSource": "anilist",
+      "platformSource": "",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
-      "serviceUrls": {
-        "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
-      },
-      "platformStatus": "not-found",
-      "platformStale": false
+      "jwVerifiedAt": "",
+      "serviceUrls": {},
+      "platformStatus": "error",
+      "platformStale": true
     },
     {
       "id": "schedule-dragon-ball-super-beerus-15-2027-01-17t17-00-00-01-00",
@@ -7807,7 +7569,7 @@
       "anilistUrl": "https://anilist.co/anime/209463",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 70,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00384000/from-far-away",
@@ -7850,101 +7612,6 @@
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384179JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6252520-16c7-427d-8a76-23fbf8c2ed0c"
-      },
-      "platformStatus": "verified",
-      "platformStale": false
-    },
-    {
-      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-13-2027-01-09t16-00-00-01-00",
-      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
-      "titles": [
-        "Marronnier Oukoku no Shichinin no Kishi",
-        "The Seven Knights of the Marronnier Kingdom",
-        "マロニエ王国の七人の騎士",
-        "Siedmiu Rycerzy Królestwa Marronnier",
-        "Os Sete Cavaleiros do Reino Marronnier",
-        "Los siete caballeros del Reino Marronnier",
-        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
-      ],
-      "title": "Marronnier Oukoku no Shichinin no Kishi",
-      "route": "marronnier-oukoku-no-shichinin-no-kishi",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-09T15:00:00.000Z",
-      "originalReleaseDate": "2027-01-09T15:00:00.000Z",
-      "service": "Prime Video",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
-      "allServices": [
-        "Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
-      "anilistId": 212799,
-      "anilistOffers": [
-        {
-          "service": "Prime Video",
-          "url": "https://www.amazon.com/dp/B0HG6N5R36"
-        }
-      ],
-      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
-      "anilistUrl": "https://anilist.co/anime/212799",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 72,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-27T05:57:31.760Z",
-      "officialSources": [
-        "https://www.nhk-character.com/chara/marronnier/"
-      ],
-      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
-      "delayResearchStatus": "error",
-      "basePlatforms": {
-        "service": "Prime Video",
-        "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
-        "allServices": [
-          "Apple TV+",
-          "Prime Video"
-        ],
-        "hasAllowedPlatform": true
-      },
-      "platformsByCountry": {
-        "ES": {
-          "status": "verified",
-          "offers": [
-            {
-              "service": "Prime Video",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
-              "monetizationType": "FLATRATE"
-            },
-            {
-              "service": "Amazon Prime Video with Ads",
-              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
-              "monetizationType": "FLATRATE"
-            }
-          ],
-          "justwatchId": "ts530857",
-          "matchedTitle": "Los siete caballeros del Reino Marronnier",
-          "aliases": [],
-          "season": 1,
-          "lookupVersion": 9,
-          "checkedAt": "2026-12-27T05:57:32.454Z",
-          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
-          "inputSignature": "[\"TV\",null,[\"Die sieben Ritter des Königreichs der Marronniers\",\"I sette cavalieri del regno di Marronnier\",\"Les 7 Chevaliers du Royaume des Marronniers\",\"Los siete caballeros del Reino Marronnier\",\"Marronnier Oukoku no Shichinin no Kishi\",\"Os Sete Cavaleiros do Reino Marronnier\",\"Siedmiu Rycerzy Królestwa Marronnier\",\"The Seven Knights of the Marronnier Kingdom\",\"เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์\",\"マロニエ王国の七人の騎士\"]]"
-        }
-      },
-      "platformSource": "justwatch",
-      "jwVerified": true,
-      "jwSource": "shared",
-      "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
-      "serviceUrls": {
-        "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
-        "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -8278,7 +7945,7 @@
       "anilistUrl": "https://anilist.co/anime/209463",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 70,
+      "anilistScore": 71,
       "confirmedSubDate": "",
       "officialEvidence": [],
       "lastDelayCheck": "2026-12-21T21:09:23.821Z",
@@ -8374,7 +8041,7 @@
       "anilistUrl": "https://anilist.co/anime/187316",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 57,
+      "anilistScore": 56,
       "confirmedSubDate": "",
       "officialEvidence": [],
       "lastDelayCheck": "2026-12-24T01:32:22.664Z",
@@ -8419,11 +8086,106 @@
       },
       "platformStatus": "no-offers",
       "platformStale": false
+    },
+    {
+      "id": "schedule-marronnier-oukoku-no-shichinin-no-kishi-13-2027-01-09t16-00-00-01-00",
+      "animeKey": "marronnier-oukoku-no-shichinin-no-kishi",
+      "titles": [
+        "Marronnier Oukoku no Shichinin no Kishi",
+        "The Seven Knights of the Marronnier Kingdom",
+        "マロニエ王国の七人の騎士",
+        "Siedmiu Rycerzy Królestwa Marronnier",
+        "Os Sete Cavaleiros do Reino Marronnier",
+        "Los siete caballeros del Reino Marronnier",
+        "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+      ],
+      "title": "Marronnier Oukoku no Shichinin no Kishi",
+      "route": "marronnier-oukoku-no-shichinin-no-kishi",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T15:00:00.000Z",
+      "originalReleaseDate": "2027-01-09T15:00:00.000Z",
+      "service": "Prime Video",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+      "allServices": [
+        "Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png",
+      "anilistId": 212799,
+      "anilistOffers": [
+        {
+          "service": "Prime Video",
+          "url": "https://www.amazon.com/dp/B0HG6N5R36"
+        }
+      ],
+      "anilistTitle": "The Seven Knights of the Marronnier Kingdom",
+      "anilistUrl": "https://anilist.co/anime/212799",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 72,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T05:57:31.760Z",
+      "officialSources": [
+        "https://www.nhk-character.com/chara/marronnier/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error",
+      "basePlatforms": {
+        "service": "Prime Video",
+        "serviceUrl": "https://www.amazon.com/Seven-Knights-Marronnier-Kingdom/dp/B0HF9RBZL7",
+        "allServices": [
+          "Apple TV+",
+          "Prime Video"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Prime Video",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Amazon Prime Video with Ads",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts530857",
+          "matchedTitle": "Los siete caballeros del Reino Marronnier",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T05:57:32.454Z",
+          "lastAttemptAt": "2026-12-27T05:57:32.454Z",
+          "inputSignature": "[\"TV\",null,[\"Die sieben Ritter des Königreichs der Marronniers\",\"I sette cavalieri del regno di Marronnier\",\"Les 7 Chevaliers du Royaume des Marronniers\",\"Los siete caballeros del Reino Marronnier\",\"Marronnier Oukoku no Shichinin no Kishi\",\"Os Sete Cavaleiros do Reino Marronnier\",\"Siedmiu Rycerzy Królestwa Marronnier\",\"The Seven Knights of the Marronnier Kingdom\",\"เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์\",\"マロニエ王国の七人の騎士\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-27T05:57:32.454Z",
+      "serviceUrls": {
+        "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
+        "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
     }
   ],
   "platforms": {
-    "checked": 57,
-    "errors": 4,
+    "checked": 3,
+    "errors": 3,
     "issues": [
       {
         "key": "mahoushoujoikuseikeikakurestart",
@@ -8462,6 +8224,42 @@
         "lastAttemptAt": "2026-12-27T05:57:32.454Z"
       },
       {
+        "key": "aonohako2ndseason",
+        "title": "Ao no Hako 2nd Season",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "error",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-27T13:33:43.708Z"
+      },
+      {
+        "key": "yozakurasanchinodaisakusen2ndseasonpart2",
+        "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+        "country": "ES",
+        "reason": "not-checked",
+        "status": "pending",
+        "errorProvider": null,
+        "lastAttemptAt": null
+      },
+      {
+        "key": "diamondnoaceactiisecondseasonpart2",
+        "title": "Diamond no Ace Act II: Second Season Part 2",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "error",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-27T13:33:43.708Z"
+      },
+      {
+        "key": "holonograffiti",
+        "title": "Holo no Graffiti",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "error",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2026-12-27T13:33:43.708Z"
+      },
+      {
         "key": "mahoushoujomadokamagicawalpurgisnokaiten",
         "title": "Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten",
         "country": "ES",
@@ -8472,22 +8270,22 @@
       }
     ],
     "degraded": false,
-    "totalFailure": false,
-    "queued": 0,
-    "rateLimited": false,
+    "totalFailure": true,
+    "queued": 16,
+    "rateLimited": true,
     "coverage": {
       "ES": {
         "total": 57,
-        "verified": 42,
-        "pending": 1,
-        "stale": 4
+        "verified": 39,
+        "pending": 5,
+        "stale": 8
       }
     },
     "countries": [
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-27T05:57:32.454Z",
+    "checkedAt": "2026-12-27T13:33:43.708Z",
     "series": 57
   }
 }
