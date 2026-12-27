@@ -1,6 +1,131 @@
 {
   "releases": [
     {
+      "id": "schedule-detective-conan-1226-2027-01-09t13-30-00-01-00",
+      "animeKey": "detective-conan",
+      "titles": [
+        "Detective Conan",
+        "Meitantei Conan",
+        "名探偵コナン",
+        "Case Closed",
+        "Detectiu Conan",
+        "הבלש קונאן",
+        "Detektyw Conan",
+        "المحقق كونان",
+        "名侦探柯南",
+        "Meitantei Conan: Keisaku Gakkou Hen - Wild Police Story",
+        "名探偵コナン 警察学校編 Wild Police Story",
+        "Détective Conan",
+        "ยอดนักสืบจิ๋วโคนัน",
+        "Thám Tử Lừng Danh Conan",
+        "Detektiv Conan",
+        "Detetive Conan"
+      ],
+      "title": "Detective Conan",
+      "route": "detective-conan",
+      "episode": "Ep 1226",
+      "episodeNumber": "1226",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T12:30:00.000Z",
+      "originalReleaseDate": "2027-01-09T12:30:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/case-closed",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
+      "anilistId": 235,
+      "anilistOffers": [
+        {
+          "service": "Prime Video",
+          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
+        },
+        {
+          "service": "Crackle",
+          "url": "https://www.crackle.com/details/00bf3d7c-564a-49a7-9661-b57c8743882c/case-closed"
+        },
+        {
+          "service": "Tubi TV",
+          "url": "https://tubitv.com/series/300010357/case-closed-subbed?start=true"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@conan_anime"
+        }
+      ],
+      "anilistTitle": "Detective Conan",
+      "anilistUrl": "https://anilist.co/anime/235",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 81,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
+      "officialSources": [
+        "https://www.ytv.co.jp/conan/",
+        "https://www.ytv.co.jp/conan/police/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed"
+    },
+    {
+      "id": "schedule-meitantei-precure-48-2027-01-10t02-30-00-01-00",
+      "animeKey": "meitantei-precure",
+      "titles": [
+        "Meitantei Precure!",
+        "Star Detective Precure!",
+        "名探偵プリキュア！",
+        "TanPre",
+        "たんプリ"
+      ],
+      "title": "Meitantei Precure!",
+      "route": "meitantei-precure",
+      "episode": "Ep 48",
+      "episodeNumber": "48",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-10T01:30:00.000Z",
+      "originalReleaseDate": "2027-01-10T01:30:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00369409",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
+      "anilistId": 202957,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00369409"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@precure/videos"
+        }
+      ],
+      "anilistTitle": "Star Detective Precure!",
+      "anilistUrl": "https://anilist.co/anime/202957",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 76,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
+      "officialSources": [
+        "https://www.toei-anim.co.jp/tv/star-detective_precure/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed"
+    },
+    {
       "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
       "animeKey": "magic-knight-rayearth-2026",
       "titles": [
