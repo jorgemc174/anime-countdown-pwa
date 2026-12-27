@@ -14,7 +14,11 @@ module.exports = async ({ scenario, base, ready, nativeMock }) => {
       invalidateDataCaches(); setMode("all");
     });
   }
-  async function open(page) { await page.locator(".anime-card").first().dispatchEvent("contextmenu"); }
+  async function open(page) {
+    // The dialog's close event arrives after focus returns: reopening earlier would lose the return target.
+    await page.waitForFunction(() => linkDialogReturn === null || document.getElementById("linkDialog").open);
+    await page.locator(".anime-card").first().dispatchEvent("contextmenu");
+  }
   async function choose(page, value) {
     const radio = page.locator(`#activeLinkOptions input[value="${value}"]`);
     if (value === "auto") await radio.click(); else await radio.check();
