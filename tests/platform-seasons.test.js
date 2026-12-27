@@ -100,7 +100,7 @@ test("season migration cannot bypass F2 mass-loss protection", async () => {
     now, concurrency: 10, lookup: async () => ({ status: "no-offers", offers: [], season: 2 })
   });
   assert.equal(result.summary.degraded[0].receivedVerified, 0);
-  for (const entry of Object.values(result.cache.series)) assert.deepEqual(entry.countries.ES, previous);
+  for (const entry of Object.values(result.cache.series)) assert.deepEqual(entry.countries.ES, { ...previous, lastAttemptAt: new Date(now).toISOString() });
 });
 
 test("a cached JustWatch parent alias cannot supply the item's season", async () => {

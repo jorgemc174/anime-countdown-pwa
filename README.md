@@ -55,10 +55,13 @@ tienen prioridad. Si la serie no se encuentra o la consulta está pendiente o fa
 streaming de AniList como alternativa, sin marcarlos como disponibilidad regional
 verificada. No se recurre a plataformas globales de AnimeSchedule.
 
-Las consultas se agrupan por serie y país, se reutilizan durante doce horas y se
-limitan a tres simultáneas y cuatro minutos por ejecución. Los pendientes continúan
-en los próximos cron. Las peticiones se espacian al menos 1,3 segundos. Un límite
-429 detiene nuevas consultas hasta otra ejecución. Si falta un alias (por ejemplo, «Ao no Exorcist»
+Las consultas se agrupan por serie y país y se reutilizan durante doce horas. Cada
+ejecución consulta como máximo quince series, de una en una y empezando por las que
+llevan más tiempo sin revisarse; el resto continúa en los próximos cron, así que el
+catálogo completo se recorre en unas cuatro ejecuciones. Las peticiones se espacian
+entre tres y cuatro segundos. Ante un 429 se espera 10, 20 y 40 segundos; si el límite
+sigue, se detiene la ejecución y la pausa guardada se duplica cada vez (de una a doce
+horas, o lo que pida `Retry-After`). Si falta un alias (por ejemplo, «Ao no Exorcist»
 frente a «Blue Exorcist»), se consulta AniList por ID o nombre exacto y se
 reintenta JustWatch con los nombres de esa misma serie. Estos alias se guardan
 para futuras actualizaciones. Los enlaces de AniList se guardan también en la
@@ -105,8 +108,11 @@ npm run sync:platforms
   proveedor se guardan entre ejecuciones para no repetir peticiones bloqueadas.
 - Cada actualización guarda el artefacto `platform-audit` durante catorce días:
   nombres sin resolver, consultas fallidas, cambios pendientes y plataformas
-  retiradas. El resumen de Actions avisa de estas incidencias. Si todas las
-  consultas fallan, el job falla conservando la información conocida.
+  retiradas. El resumen de Actions avisa de estas incidencias.
+- Un corte o límite temporal de JustWatch solo deja un aviso: el job termina bien y
+  conserva la información conocida. Falla si no quedan emisiones SUB futuras, si
+  falta el catálogo o si pasan siete días sin ninguna consulta satisfactoria
+  (`health.JustWatch` en la caché); en ese caso, como mucho una vez al día.
 - Las pruebas incluyen los fallos de nombres ya encontrados, cambios de título,
   nuevas traducciones, límites de consultas y desapariciones transitorias.
 

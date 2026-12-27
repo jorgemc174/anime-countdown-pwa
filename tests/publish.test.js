@@ -80,9 +80,9 @@ for (const scenario of ["outage", "totalFailure", "exception", "allowed-drop"]) 
   await fs.writeFile(path.join(dir, "hook.cjs"), `require('node:timers/promises').setTimeout = async () => {}; global.fetch = async () => ${scenario === "totalFailure" ? "new Response('{}', {status:429})" : "Response.json({data:{popularTitles:{edges:[]},Media:null}})"};`);
   const env = { ...process.env, JUSTWATCH_COUNTRIES: scenario === "exception" ? "INVALID" : "ES", RUNNER_TEMP: dir, ALLOW_DATA_DROP: String(scenario === "allowed-drop") };
   const run = execFile(process.execPath, ["--require", "./hook.cjs", "scripts/enrich-platforms.js"], { cwd: dir, env });
-  if (scenario === "allowed-drop") {
+  if (scenario !== "exception") {
     const output = await run;
-    assert.match(output.stderr, /::warning::/);
+    assert.match(output.stderr, scenario === "totalFailure" ? /JustWatch incompleto/ : /::warning::/);
   } else await assert.rejects(run, error => error.code === 1);
   const updated = JSON.parse(await fs.readFile(path.join(dir, "schedule.json"), "utf8"));
   const updatedCache = JSON.parse(await fs.readFile(path.join(dir, "platform-cache.json"), "utf8"));
@@ -98,7 +98,7 @@ for (const scenario of ["outage", "totalFailure", "exception", "allowed-drop"]) 
     assert.equal(updated.platforms.coverage.ES.verified, scenario === "allowed-drop" ? 0 : rows.length);
     if (scenario === "outage") {
       assert.ok(updated.platforms.degraded);
-      for (const [key, entry] of Object.entries(records.series)) assert.deepEqual(updatedCache.series[key].countries.ES, entry.countries.ES);
+      for (const [key, entry] of Object.entries(records.series)) assert.deepEqual({ ...updatedCache.series[key].countries.ES, lastAttemptAt: undefined }, { ...entry.countries.ES, lastAttemptAt: undefined });
     }
     if (scenario === "totalFailure") assert.equal(updated.platforms.totalFailure, true);
     if (scenario === "allowed-drop") assert.ok(!updated.platforms.degraded);
@@ -108,13 +108,36 @@ for (const scenario of ["outage", "totalFailure", "exception", "allowed-drop"]) 
 function runBlock(workflow, name) {
   return workflow.split(`      - name: ${name}\n`)[1].split("        run: |\n")[1].split(/\n      - /)[0].split("\n").map(line => line.replace(/^          /, "")).join("\n");
 }
+test("the workflow report warns about JustWatch outages and fails only for lasting or timetable problems", async t => {
+  const workflow = await fs.readFile(path.join(__dirname, "../.github/workflows/update-schedule.yml"), "utf8");
+  const script = runBlock(workflow, "Report update result").split("\n  keep-enabled:")[0];
+  const dir = await temp(t);
+  await fs.copyFile(path.join(__dirname, "../schedule-policy.js"), path.join(dir, "schedule-policy.js"));
+  await fs.writeFile(path.join(dir, "delay-tracking.json"), JSON.stringify({ releases: [] }));
+  const report = async (platforms, days = 1) => {
+    const releases = [{ ...row, releaseDate: new Date(Date.now() + days * 86400000).toISOString() }];
+    await fs.writeFile(path.join(dir, "schedule.json"), JSON.stringify({ updatedAt: "now", releases, platforms }));
+    return execFile("bash", ["-e", "-c", script], { cwd: dir, env: { ...process.env, GITHUB_STEP_SUMMARY: path.join(dir, "summary.md") } })
+      .then(output => ({ code: 0, ...output }), error => error);
+  };
+  const limited = { checked: 1, errors: 1, queued: 18, totalFailure: true, rateLimited: true, retryAt: "later", degraded: false, issues: [], coverage: {}, outage: { days: 0, alert: false } };
+  const temporary = await report(limited);
+  assert.equal(temporary.code, 0);
+  assert.match(temporary.stderr, /::warning::JustWatch ha limitado/);
+  assert.equal((await report({ ...limited, rateLimited: false, degraded: [{}] })).code, 0);
+  const lasting = await report({ ...limited, outage: { days: 7, alert: true, lastSuccessAt: "before" } });
+  assert.equal(lasting.code, 1);
+  assert.match(lasting.stderr, /::error::JustWatch lleva 7 días/);
+  assert.equal((await report(undefined)).code, 1);
+  assert.equal((await report(limited, -1)).code, 1);
+});
 test("workflows gate commits and APK publication, and reject absent keys or wrong certificates", async t => {
   const update = await fs.readFile(path.join(__dirname, "../.github/workflows/update-schedule.yml"), "utf8");
   assert.ok(update.indexOf("node scripts/validate-publish.js") < update.indexOf("git commit"));
   assert.match(update, /name: Validate data before publishing\n\s+id: validate\n\s+if:.*steps.platforms.outcome != 'skipped'/);
   assert.match(update, /name: Commit updated schedule\n\s+if:.*steps.validate.outcome == 'success'/);
   assert.doesNotMatch(update, /steps.platforms.outcome == 'success'/);
-  assert.match(update, /if \(platforms.degraded\).*::error::/);
+  assert.match(update, /if \(platforms.degraded\).*::warning::/);
   assert.match(update, /allow_data_drop:\n\s+description:.*\n\s+type: boolean\n\s+default: false/);
   assert.equal((update.match(/ALLOW_DATA_DROP: \$\{\{ github.event_name == 'workflow_dispatch' && inputs.allow_data_drop \|\| false \}\}/g) || []).length, 2);
   assert.match(update, /name: Prepare shared regional platforms\n\s+id: platforms\n\s+if:.*steps.generate.outcome != 'skipped'/);

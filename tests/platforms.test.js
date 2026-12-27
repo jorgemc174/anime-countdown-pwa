@@ -2,7 +2,7 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const policy = require("../platform-policy");
-const { LOOKUP_VERSION, lookupAvailability, enrichPlatforms } = require("../scripts/enrich-platforms");
+const { LOOKUP_VERSION, lookupAvailability, enrichPlatforms, createThrottledFetch } = require("../scripts/enrich-platforms");
 const now = Date.parse("2026-10-30T12:00:00Z");
 const row = { id: "a4", animeKey: "sample", title: "Sample", episodeNumber: 4,
   releaseDate: "2026-11-01T18:00:00Z", service: "Crunchyroll", serviceUrl: "https://www.crunchyroll.com/series/a", allServices: ["Crunchyroll"] };
@@ -501,16 +501,105 @@ test("a no-offers id from an older version is kept when the new search finds not
 
 test("an empty JustWatch response twice after three hours cannot erase 60 verified series", async () => {
   const input = { ...payload, releases: Array.from({ length: 60 }, (_, i) => ({ ...row, animeKey: `show-${i}`, title: `Show ${i}` })) };
-  const initial = await enrichPlatforms(input, undefined, { now, concurrency: 60, lookup: async () => positive });
+  const initial = await enrichPlatforms(input, undefined, { now, concurrency: 60, maxLookups: 60, lookup: async () => positive });
   const negative = async () => ({ status: "no-offers", offers: [] });
-  const first = await enrichPlatforms(initial.payload, initial.cache, { now: now + 13 * 3600000, concurrency: 60, lookup: negative });
+  const first = await enrichPlatforms(initial.payload, initial.cache, { now: now + 13 * 3600000, concurrency: 60, maxLookups: 60, lookup: negative });
   const snapshot = JSON.stringify(first);
-  const result = await enrichPlatforms(first.payload, first.cache, { now: now + 17 * 3600000, concurrency: 60, lookup: negative });
+  const result = await enrichPlatforms(first.payload, first.cache, { now: now + 17 * 3600000, concurrency: 60, maxLookups: 60, lookup: negative });
   assert.ok(result.summary.degraded);
   assert.equal(result.summary.coverage.ES.verified, 60);
   for (const [key, entry] of Object.entries(first.cache.series)) {
-    assert.equal(result.cache.series[key].countries.ES, entry.countries.ES);
+    assert.deepEqual(result.cache.series[key].countries.ES, { ...entry.countries.ES, lastAttemptAt: new Date(now + 17 * 3600000).toISOString() });
   }
   assert.equal(JSON.stringify(first), snapshot);
   assert.equal(Object.values(first.cache.series).filter(entry => entry.countries.ES.status === "verified").length, 60);
+});
+
+const HOUR = 3600000;
+const catalogue = size => ({ ...payload, releases: Array.from({ length: size }, (_, i) => ({ ...row, animeKey: `show-${i}`, title: `Show ${i}`, releaseDate: "2026-12-31T18:00:00Z" })) });
+const throttledLookup = async () => { throw Object.assign(Error("limited"), { status: 429 }); };
+test("a catalogue of 57 series is spread over several runs, oldest first and one at a time", async () => {
+  let cache, active = 0;
+  const seen = [];
+  for (let pass = 0; pass < 4; pass++) {
+    const result = await enrichPlatforms(catalogue(57), cache, { now: now + pass * 3 * HOUR, lookup: async item => {
+      assert.equal(++active, 1);
+      await null;
+      active--;
+      seen.push(item.title);
+      return positive;
+    } });
+    assert.equal(result.summary.checked, pass < 3 ? 15 : 12);
+    cache = result.cache;
+  }
+  assert.equal(new Set(seen).size, 57);
+});
+test("a sustained empty catalogue cannot erase verified series batch by batch", async () => {
+  const input = catalogue(57);
+  let { cache } = await enrichPlatforms(input, undefined, { now, maxLookups: 57, lookup: async () => positive });
+  let degraded = 0;
+  for (let pass = 0; pass < 24; pass++) {
+    const result = await enrichPlatforms(input, cache, { now: now + (13 + pass * 3) * HOUR, lookup: async () => ({ status: "no-offers", offers: [] }) });
+    assert.equal(result.summary.coverage.ES.verified, 57);
+    degraded += Boolean(result.summary.degraded);
+    cache = result.cache;
+  }
+  assert.ok(degraded > 0);
+});
+test("throttled requests back off exponentially and other requests stay spaced", async () => {
+  const JUSTWATCH = "https://apis.justwatch.com/graphql";
+  const waits = [];
+  const sleep = async ms => { waits.push(ms); };
+  let calls = 0;
+  const recovering = createThrottledFetch({ gapMs: 0, sleep, fetchImpl: async () => new Response("{}", { status: ++calls < 4 ? 429 : 200 }) });
+  assert.equal((await recovering(JUSTWATCH, {})).status, 200);
+  assert.deepEqual(waits.map(ms => Math.floor(ms / 10000)), [1, 2, 4]);
+  calls = 0;
+  const blocked = createThrottledFetch({ gapMs: 0, sleep, fetchImpl: async () => { calls++; return new Response("{}", { status: 429 }); } });
+  assert.equal((await blocked(JUSTWATCH, {})).status, 429);
+  assert.equal(calls, 4);
+  calls = 0;
+  const longPause = createThrottledFetch({ gapMs: 0, sleep, fetchImpl: async () => { calls++; return new Response("{}", { status: 429, headers: { "retry-after": "7200" } }); } });
+  await longPause(JUSTWATCH, {});
+  assert.equal(calls, 1);
+  waits.length = 0;
+  const spaced = createThrottledFetch({ gapMs: 3000, sleep, fetchImpl: async () => new Response("{}") });
+  await spaced(JUSTWATCH, {});
+  await spaced(JUSTWATCH, {});
+  assert.equal(waits.length, 1);
+  assert.ok(waits[0] > 2900 && waits[0] <= 4000);
+});
+test("the pause between runs doubles while JustWatch stays blocked and resets on success", async () => {
+  let { cache } = await enrichPlatforms(catalogue(20), undefined, { now, lookup: async () => positive });
+  let time = now;
+  const pauses = [];
+  for (let pass = 0; pass < 6; pass++) {
+    time = Math.max(time + HOUR, Date.parse(cache.cooldowns.JustWatch || 0));
+    const result = await enrichPlatforms(catalogue(20), cache, { now: time, lookup: throttledLookup });
+    assert.equal(result.summary.errors, 1);
+    cache = result.cache;
+    pauses.push((Date.parse(cache.cooldowns.JustWatch) - time) / HOUR);
+  }
+  assert.deepEqual(pauses, [1, 2, 4, 8, 12, 12]);
+  const recovered = await enrichPlatforms(catalogue(20), cache, { now: time + 12 * HOUR, lookup: async () => positive });
+  assert.equal(recovered.cache.health.JustWatch.throttledRuns, 0);
+});
+test("repeated provider failures stop the pass without spending the whole batch", async () => {
+  const result = await enrichPlatforms(catalogue(20), undefined, { now, lookup: async () => { throw Error("offline"); } });
+  assert.equal(result.summary.checked, 3);
+  assert.equal(result.summary.queued, 17);
+});
+test("only an outage of seven days raises an alert, at most once a day", async () => {
+  let { cache } = await enrichPlatforms(catalogue(20), undefined, { now, lookup: async () => positive });
+  const alerts = [];
+  for (let hour = 13; hour < 10 * 24; hour += 3) {
+    const result = await enrichPlatforms(catalogue(20), cache, { now: now + hour * HOUR, lookup: throttledLookup });
+    if (result.summary.outage.alert) alerts.push(hour);
+    cache = result.cache;
+  }
+  assert.ok(alerts[0] >= 7 * 24 && alerts[0] < 7 * 24 + 3);
+  assert.ok(alerts.length > 1 && alerts.length <= 3);
+  assert.ok(alerts.slice(1).every((hour, i) => hour - alerts[i] >= 24));
+  const recovered = await enrichPlatforms(catalogue(20), cache, { now: now + 11 * 24 * HOUR, lookup: async () => positive });
+  assert.equal(recovered.summary.outage.alert, false);
 });

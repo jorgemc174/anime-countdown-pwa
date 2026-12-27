@@ -28,9 +28,27 @@ const BY_ID = `query GetKnownTitle($id: ID!, $country: Country!, $language: Lang
 }`;
 const NEGATIVE_RETRY_MS = 3 * 3600000;
 // Individual removals still need confirmation; losing over half of a sample of
-// ten verified shows at once signals an outage even after that retry interval.
-const MIN_VERIFIED_SAMPLE = 10;
+// verified shows at once signals an outage even after that retry interval.
+// The sample is what a pass actually consulted, so it must fit in one batch.
+const MIN_VERIFIED_SAMPLE = 6;
 const MAX_VERIFIED_LOSS_RATIO = 0.5;
+// Each pass consults only the oldest records; the rest wait for the next cron.
+const MAX_LOOKUPS_PER_RUN = 15;
+const REQUEST_GAP_MS = 3000;
+const REQUEST_TIMEOUT_MS = 15000;
+const LOOKUP_TIMEOUT_MS = 120000;
+// Within a pass a throttled request is retried after 10, 20 and 40 s. If it is
+// still blocked the pass stops and the pause doubles from one run to the next.
+const BACKOFF_BASE_MS = 10000;
+const BACKOFF_RETRIES = 3;
+const MAX_INLINE_WAIT_MS = 60000;
+const COOLDOWN_BASE_MS = 3600000;
+const COOLDOWN_MAX_MS = 12 * 3600000;
+const MAX_CONSECUTIVE_ERRORS = 3;
+// Short outages only warn. A longer one fails the job, at most once a day.
+const OUTAGE_ALERT_MS = 7 * 86400000;
+const OUTAGE_REMINDER_MS = 86400000;
+const isThrottled = status => status === 429 || status === 403;
 function inputSignature(item) {
   return JSON.stringify([item.anilistFormat || item.format || "SHOW", item.anilistYear || null,
     [...new Set([item.title, item.anilistTitle, ...(item.titles || [])].filter(Boolean))].sort()]);
@@ -68,6 +86,25 @@ function providerError(response) {
   const duration = seconds !== null ? seconds * 1000 : Math.max(0, Date.parse(value || "") - Date.now());
   error.retryAfterMs = Number.isFinite(duration) ? Math.min(duration, 24 * 3600000) : 0;
   return error;
+}
+
+// Spaces every request and retries JustWatch throttling with exponential backoff.
+function createThrottledFetch({ fetchImpl = fetch, sleep = delay, deadline = Infinity, gapMs = REQUEST_GAP_MS } = {}) {
+  let nextRequestAt = 0;
+  return async (url, options) => {
+    for (let attempt = 0; ; attempt++) {
+      const start = Math.max(Date.now(), nextRequestAt);
+      nextRequestAt = start + gapMs + Math.random() * gapMs / 3;
+      if (start > Date.now()) await sleep(start - Date.now(), undefined, { signal: options.signal });
+      const signals = [options.signal, AbortSignal.timeout(REQUEST_TIMEOUT_MS)].filter(Boolean);
+      const response = await fetchImpl(url, { ...options, signal: AbortSignal.any(signals) });
+      if (url !== ENDPOINT || response.status !== 429 || attempt >= BACKOFF_RETRIES) return response;
+      const wait = Math.max(providerError(response).retryAfterMs, BACKOFF_BASE_MS * 2 ** attempt) + Math.random() * 1000;
+      if (wait > MAX_INLINE_WAIT_MS || Date.now() + wait >= deadline) return response;
+      console.warn(`JustWatch limita las consultas: nuevo intento en ${Math.round(wait / 1000)} s.`);
+      await sleep(wait, undefined, { signal: options.signal });
+    }
+  };
 }
 
 async function lookupKnownTitle(item, country, { previous, knownId, fetchImpl = fetch, signal, season: requested = detectSeason(item) } = {}) {
@@ -195,23 +232,16 @@ function mergeResult(previous, result, timestamp) {
 
 async function enrichPlatforms(payload, cache = { version: 1, series: {} }, {
   countries = policy.COUNTRIES, lookup = lookupAvailability, now = Date.now(),
-  budgetMs = 240000, concurrency = 3, ttlMs = 12 * 3600000
+  budgetMs = 360000, concurrency = 1, ttlMs = 12 * 3600000, maxLookups = MAX_LOOKUPS_PER_RUN
 } = {}) {
   const rows = validate(payload);
-  let nextRequestAt = 0;
   const aliasCache = new Map();
   const aliasState = { unavailable: Date.parse(cache.cooldowns?.AniList || "") > now };
-  const throttledFetch = async (url, options) => {
-    const start = Math.max(Date.now(), nextRequestAt);
-    nextRequestAt = start + 1300;
-    if (start > Date.now()) await delay(start - Date.now(), undefined, { signal: options.signal });
-    return fetch(url, options);
-  };
   const priorSeries = cache.series || {};
   const allowedCountries = new Set(countries.map(country => country.code));
   cache = { version: 1, series: Object.fromEntries(Object.entries(priorSeries).map(([key, entry]) => [key, {
     ...entry, countries: Object.fromEntries(Object.entries(entry.countries || {}).filter(([code]) => allowedCountries.has(code)))
-  }])), cooldowns: { ...cache.cooldowns } };
+  }])), cooldowns: { ...cache.cooldowns }, health: { ...cache.health } };
   const series = new Map();
   for (const row of rows) {
     if (row.scheduleStatus === "cancelled" || (!isPending(row) && Date.parse(row.releaseDate) < now - 7 * 86400000)) continue;
@@ -236,27 +266,42 @@ async function enrichPlatforms(payload, cache = { version: 1, series: {} }, {
   }
   tasks.sort((a, b) => Number(b.country.code === "ES") - Number(a.country.code === "ES") ||
     a.lastAttempt - b.lastAttempt || a.key.localeCompare(b.key) || a.country.code.localeCompare(b.country.code));
-  let cursor = 0, checked = 0, errors = 0, rateLimited = Date.parse(cache.cooldowns.JustWatch || "") > now;
+  const batch = tasks.slice(0, maxLookups);
+  const health = { ...cache.health.JustWatch };
+  // The first run with this record starts counting from the newest known answer.
+  health.lastSuccessAt ||= Object.values(priorSeries).flatMap(entry => Object.values(entry.countries || {}))
+    .map(record => record.checkedAt).filter(value => Number.isFinite(Date.parse(value))).sort().at(-1) || new Date(now).toISOString();
+  const consulted = new Set();
+  let cursor = 0, checked = 0, errors = 0, consecutiveErrors = 0, throttled = null;
+  let rateLimited = Date.parse(cache.cooldowns.JustWatch || "") > now;
   const deadline = Date.now() + budgetMs;
+  const throttledFetch = createThrottledFetch({ deadline });
   const timestamp = new Date(now).toISOString();
   async function worker() {
-    while (cursor < tasks.length && Date.now() < deadline && !rateLimited) {
-      const { key, row, country } = tasks[cursor++];
+    while (cursor < batch.length && Date.now() < deadline && !rateLimited && consecutiveErrors < MAX_CONSECUTIVE_ERRORS) {
+      const { key, row, country } = batch[cursor++];
       const previous = cache.series[key].countries[country.code];
       try {
         const target = { ...row, titles: [...new Set([...(row.titles || []), ...(cache.series[key].aliases || [])])] };
         const knownIds = [...new Set(Object.values(cache.series[key].countries).filter(record => record.status === "verified" && record.lookupVersion === LOOKUP_VERSION).map(record => record.justwatchId).filter(Boolean))];
-        const result = await lookup(target, country, { previous, knownId: knownIds.length === 1 ? knownIds[0] : null, seasonItem: row, aliasCache, aliasState, signal: AbortSignal.timeout(Math.max(1, Math.min(45000, deadline - Date.now()))), fetchImpl: throttledFetch });
+        const result = await lookup(target, country, { previous, knownId: knownIds.length === 1 ? knownIds[0] : null, seasonItem: row, aliasCache, aliasState, signal: AbortSignal.timeout(Math.max(1, Math.min(LOOKUP_TIMEOUT_MS, deadline - Date.now()))), fetchImpl: throttledFetch });
         if (!["verified", "no-offers", "not-found"].includes(result.status) || !Array.isArray(result.offers)) throw new Error("Registro de plataformas inválido");
         if (Array.isArray(result.anilistOffers)) cache.series[key].anilistOffers = result.anilistOffers;
         cache.series[key].aliases = [...new Set([...(cache.series[key].aliases || []), row.title, row.anilistTitle,
           ...(row.titles || []), ...(result.aliases || []), result.matchedTitle].filter(Boolean))];
         const signature = inputSignature({ ...row, titles: [...new Set([...(row.titles || []), ...cache.series[key].aliases])] });
         cache.series[key].countries[country.code] = { ...mergeResult(previous, result, timestamp), inputSignature: signature };
+        consulted.add(`${key}|${country.code}`);
+        consecutiveErrors = 0;
       } catch (error) {
+        // Running out of time is not a provider failure: leave it first in the queue.
+        if (Date.now() >= deadline && !isThrottled(error.status)) break;
         errors++;
         if (error.provider === "AniList" && [403, 429].includes(error.status)) { aliasState.unavailable = true; cache.cooldowns.AniList = new Date(now + 3600000).toISOString(); }
-        if (error.status === 429 && error.provider !== "AniList") { rateLimited = true; cache.cooldowns.JustWatch = new Date(now + Math.max(15 * 60000, error.retryAfterMs || 0)).toISOString(); }
+        if (error.provider !== "AniList") {
+          consecutiveErrors++;
+          if (isThrottled(error.status)) { rateLimited = true; throttled = error; }
+        }
         cache.series[key].countries[country.code] = { ...(previous || { status: "error", offers: [] }), lastAttemptAt: timestamp,
           lastError: error.provider === "AniList" ? "No se pudieron resolver los nombres; se reintentará automáticamente." : "No se pudo consultar JustWatch; se reintentará automáticamente.",
           errorProvider: error.provider || "JustWatch",
@@ -266,14 +311,21 @@ async function enrichPlatforms(payload, cache = { version: 1, series: {} }, {
       const metadata = await (aliasCache.get(key) || Promise.resolve(null)).catch(() => null);
       if (Array.isArray(metadata?.anilistOffers)) cache.series[key].anilistOffers = metadata.anilistOffers;
       checked++;
-      if (cursor < tasks.length && !rateLimited) await new Promise(resolve => setTimeout(resolve, 200));
     }
   }
-  await Promise.all(Array.from({ length: Math.min(concurrency, tasks.length) }, worker));
+  await Promise.all(Array.from({ length: Math.min(concurrency, batch.length) }, worker));
+  if (throttled) {
+    health.throttledRuns = consulted.size ? 1 : (health.throttledRuns || 0) + 1;
+    const pause = Math.min(COOLDOWN_MAX_MS, COOLDOWN_BASE_MS * 2 ** (health.throttledRuns - 1));
+    cache.cooldowns.JustWatch = new Date(now + Math.max(pause, throttled.retryAfterMs || 0)).toISOString();
+  } else if (consulted.size) health.throttledRuns = 0;
   const degraded = [];
   for (const country of countries) {
-    const verifiedKeys = [...series.keys()].filter(key => priorSeries[key]?.countries?.[country.code]?.status === "verified");
-    const retained = verifiedKeys.filter(key => cache.series[key].countries[country.code]?.status === "verified").length;
+    const verifiedKeys = [...series.keys()].filter(key => priorSeries[key]?.countries?.[country.code]?.status === "verified" && consulted.has(`${key}|${country.code}`));
+    // Unconfirmed removals count too: in small batches an outage would otherwise
+    // be confirmed a few series at a time without ever reaching the threshold.
+    const retained = verifiedKeys.filter(key => cache.series[key].countries[country.code]?.status === "verified" &&
+      !cache.series[key].countries[country.code].pendingNegative).length;
     if (verifiedKeys.length >= MIN_VERIFIED_SAMPLE && retained < verifiedKeys.length * (1 - MAX_VERIFIED_LOSS_RATIO)) {
       if (process.env.ALLOW_DATA_DROP === "true") {
         console.warn(`::warning::Descenso de plataformas autorizado en ${country.code}: verificadas ${verifiedKeys.length} → ${retained}.`);
@@ -287,10 +339,17 @@ async function enrichPlatforms(payload, cache = { version: 1, series: {} }, {
     for (const key of series.keys()) for (const country of countries) {
       const previous = priorSeries[key]?.countries?.[country.code];
       if (previous?.status === "verified" && cache.series[key].countries[country.code]?.status !== "verified") {
-        cache.series[key].countries[country.code] = previous;
+        // Keep the attempt date so that restored records do not block the queue.
+        cache.series[key].countries[country.code] = { ...previous, lastAttemptAt: timestamp };
       }
     }
   }
+  if (consulted.size && !degraded.length) health.lastSuccessAt = timestamp;
+  const outageMs = tasks.length ? Math.max(0, now - Date.parse(health.lastSuccessAt)) : 0;
+  const outage = { lastSuccessAt: health.lastSuccessAt, days: Math.floor(outageMs / 86400000),
+    alert: outageMs >= OUTAGE_ALERT_MS && !(now - Date.parse(health.lastAlertAt || "") < OUTAGE_REMINDER_MS) };
+  if (outage.alert) health.lastAlertAt = timestamp;
+  cache.health.JustWatch = health;
   // Keep cache entries for temporarily absent shows, but expire unused ones after 180 days.
   for (const [key, entry] of Object.entries(cache.series)) {
     if (series.has(key)) { entry.lastSeenAt = timestamp; continue; }
@@ -317,7 +376,7 @@ async function enrichPlatforms(payload, cache = { version: 1, series: {} }, {
     if (reason) issues.push({ key, title: row.title, country: country.code, reason, status: record?.status || "pending",
       errorProvider: record?.errorProvider || null, lastAttemptAt: record?.lastAttemptAt || null });
   }
-  const summary = { checked, errors, issues, degraded: degraded.length ? degraded : false, totalFailure: checked > 0 && errors === checked, queued: tasks.length - checked, rateLimited, coverage, countries: countries.map(country => country.code),
+  const summary = { checked, errors, issues, degraded: degraded.length ? degraded : false, totalFailure: checked > 0 && errors === checked, queued: tasks.length - checked, rateLimited, retryAt: rateLimited ? cache.cooldowns.JustWatch : null, outage, coverage, countries: countries.map(country => country.code),
     source: "JustWatch", checkedAt: timestamp, series: series.size };
   return { payload: { ...payload, releases: enriched, platforms: summary }, cache, summary };
 }
@@ -343,9 +402,10 @@ async function main() {
   await atomicWrite(cacheFile, result.cache);
   await atomicWrite(scheduleFile, result.payload);
   console.log(JSON.stringify(result.summary));
-  if (result.summary.totalFailure || result.summary.degraded) process.exitCode = 1;
-  if (result.summary.degraded) console.error("::error::JustWatch degradado: se conservan los registros verificados anteriores y se publica el horario actualizado.");
+  // A provider outage is not a failed run: the timetable and the last valid
+  // platforms are published. The workflow report fails only if it lasts for days.
+  if (result.summary.degraded) console.warn("::warning::JustWatch degradado: se conservan los registros verificados anteriores y se publica el horario actualizado.");
   if (result.summary.errors) console.warn("JustWatch incompleto: se conserva la última información válida y se reintentará en el siguiente cron.");
 }
 if (require.main === module) main().catch(error => { console.error(error.message); process.exitCode = 1; });
-module.exports = { LOOKUP_VERSION, detectSeason, lookupAvailability, enrichPlatforms, main };
+module.exports = { LOOKUP_VERSION, detectSeason, lookupAvailability, enrichPlatforms, createThrottledFetch, main };

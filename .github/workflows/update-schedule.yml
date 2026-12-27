@@ -88,14 +88,16 @@ jobs:
           const platforms = schedule.platforms;
           if (platforms) {
             fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n## Plataformas compartidas (JustWatch)\n\nConsultas: ${platforms.checked}; errores: ${platforms.errors}; pendientes: ${platforms.queued}\n\nCobertura por país: ${JSON.stringify(platforms.coverage)}\n`);
-            if (platforms.errors || platforms.queued) console.warn('::warning::Plataformas parcialmente actualizadas; se conserva la caché y se continuará en el próximo cron.');
+            if (platforms.rateLimited) console.warn(`::warning::JustWatch ha limitado las consultas; se conserva la caché y se reintentará a partir de ${platforms.retryAt}.`);
+            else if (platforms.totalFailure) console.warn('::warning::Ninguna consulta de plataformas pudo completarse; se conserva la información anterior y se reintentará en el próximo cron.');
+            else if (platforms.errors) console.warn('::warning::Plataformas parcialmente actualizadas; se conserva la caché y se continuará en el próximo cron.');
             const issues = platforms.issues || [];
             if (issues.length) {
               fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\nIncidencias para revisar: ${issues.length}. Ver el artefacto platform-audit.\n`);
               console.warn(`::warning::${issues.length} coincidencias, cambios de disponibilidad o consultas requieren seguimiento automático.`);
             }
-            if (platforms.degraded) { console.error('::error::JustWatch degradado: se restauraron las plataformas verificadas anteriores y se publicó el horario actualizado.'); process.exitCode = 1; }
-            if (platforms.totalFailure) { console.error('::error::Ninguna consulta de plataformas pudo completarse; se conserva la información anterior.'); process.exitCode = 1; }
+            if (platforms.degraded) console.warn('::warning::JustWatch degradado: se restauraron las plataformas verificadas anteriores y se publicó el horario actualizado.');
+            if (platforms.outage?.alert) { console.error(`::error::JustWatch lleva ${platforms.outage.days} días sin poder actualizar ninguna plataforma (último acierto: ${platforms.outage.lastSuccessAt}).`); process.exitCode = 1; }
           } else { console.error('::error::Falta el catálogo compartido de plataformas.'); process.exitCode = 1; }
           if (health.stale) { console.error('::error::El horario publicado no tiene emisiones SUB futuras.'); process.exitCode = 1; }
           NODE

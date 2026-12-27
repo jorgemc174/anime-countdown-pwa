@@ -361,7 +361,9 @@ const payload = { source: "AnimeSchedule", updatedAt: now, checkedAt: now, relea
         }
         return { total: new Set(getCatalogItems().map(getSeriesKey)).size, counts };
       });
-      assert.deepEqual(count, { total: 76, counts: Array(16).fill(76) });
+      // The published schedule changes every few hours: check the invariant, not a fixed size.
+      assert.ok(count.total > 0);
+      assert.deepEqual(count.counts, Array(16).fill(count.total));
       await page.evaluate(() => { state.hiddenPlatforms = []; });
       await page.setViewportSize({ width: 360, height: 800 });
       await page.evaluate(() => {
