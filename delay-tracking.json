@@ -1,126 +1,55 @@
 {
   "releases": [
     {
-      "id": "schedule-detective-conan-1226-2027-01-09t13-30-00-01-00",
-      "animeKey": "detective-conan",
+      "id": "schedule-dragon-ball-super-beerus-13-2027-01-10t17-00-00-01-00",
+      "animeKey": "dragon-ball-super-beerus",
       "titles": [
-        "Detective Conan",
-        "Meitantei Conan",
-        "名探偵コナン",
-        "Case Closed",
-        "Detectiu Conan",
-        "הבלש קונאן",
-        "Detektyw Conan",
-        "المحقق كونان",
-        "名侦探柯南",
-        "Meitantei Conan: Keisaku Gakkou Hen - Wild Police Story",
-        "名探偵コナン 警察学校編 Wild Police Story",
-        "Détective Conan",
-        "ยอดนักสืบจิ๋วโคนัน",
-        "Thám Tử Lừng Danh Conan",
-        "Detektiv Conan",
-        "Detetive Conan"
+        "Dragon Ball Super: Beerus",
+        "ドラゴンボール超 ビルス",
+        "DBS Beerus",
+        "ดราก้อนบอล ซูเปอร์: บีรุส"
       ],
-      "title": "Detective Conan",
-      "route": "detective-conan",
-      "episode": "Ep 1226",
-      "episodeNumber": "1226",
+      "title": "Dragon Ball Super: Beerus",
+      "route": "dragon-ball-super-beerus",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
       "airType": "SUB",
       "delayed": true,
       "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-09T12:30:00.000Z",
-      "originalReleaseDate": "2027-01-09T12:30:00.000Z",
+      "releaseDate": "2027-01-10T16:00:00.000Z",
+      "originalReleaseDate": "2027-01-10T16:00:00.000Z",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/case-closed",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
       "allServices": [
         "Apple TV+",
         "Crunchyroll",
+        "Hulu",
         "Netflix"
       ],
       "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
-      "anilistId": 235,
-      "anilistOffers": [
-        {
-          "service": "Prime Video",
-          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
-        },
-        {
-          "service": "Crackle",
-          "url": "https://www.crackle.com/details/00bf3d7c-564a-49a7-9661-b57c8743882c/case-closed"
-        },
-        {
-          "service": "Tubi TV",
-          "url": "https://tubitv.com/series/300010357/case-closed-subbed?start=true"
-        },
-        {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/@conan_anime"
-        }
-      ],
-      "anilistTitle": "Detective Conan",
-      "anilistUrl": "https://anilist.co/anime/235",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 81,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
-      "officialSources": [
-        "https://www.ytv.co.jp/conan/",
-        "https://www.ytv.co.jp/conan/police/"
-      ],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed"
-    },
-    {
-      "id": "schedule-meitantei-precure-48-2027-01-10t02-30-00-01-00",
-      "animeKey": "meitantei-precure",
-      "titles": [
-        "Meitantei Precure!",
-        "Star Detective Precure!",
-        "名探偵プリキュア！",
-        "TanPre",
-        "たんプリ"
-      ],
-      "title": "Meitantei Precure!",
-      "route": "meitantei-precure",
-      "episode": "Ep 48",
-      "episodeNumber": "48",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-10T01:30:00.000Z",
-      "originalReleaseDate": "2027-01-10T01:30:00.000Z",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/series/GT00369409",
-      "allServices": [
-        "Apple TV+",
-        "Crunchyroll"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
-      "anilistId": 202957,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "anilistId": 206814,
       "anilistOffers": [
         {
           "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00369409"
+          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
         },
         {
-          "service": "YouTube",
-          "url": "https://www.youtube.com/@precure/videos"
+          "service": "Netflix",
+          "url": "https://www.netflix.com/title/83189604"
         }
       ],
-      "anilistTitle": "Star Detective Precure!",
-      "anilistUrl": "https://anilist.co/anime/202957",
+      "anilistTitle": "Dragon Ball Super: Beerus",
+      "anilistUrl": "https://anilist.co/anime/206814",
       "anilistFormat": "TV",
       "anilistYear": null,
-      "anilistScore": 76,
+      "anilistScore": 79,
       "confirmedSubDate": "",
       "officialEvidence": [],
-      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
+      "lastDelayCheck": "2026-12-28T01:18:58.391Z",
       "officialSources": [
-        "https://www.toei-anim.co.jp/tv/star-detective_precure/"
+        "https://dragonball-super.com/",
+        "https://dragonball-super.com/en/"
       ],
       "delayCheckError": "",
       "delayResearchStatus": "unconfirmed"
@@ -688,6 +617,246 @@
       "serviceUrls": {
         "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd",
         "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3bbd9a28-ec6d-4ade-ae49-0a6754e5ffcd"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-detective-conan-1226-2027-01-09t13-30-00-01-00",
+      "animeKey": "detective-conan",
+      "titles": [
+        "Detective Conan",
+        "Meitantei Conan",
+        "名探偵コナン",
+        "Case Closed",
+        "Detectiu Conan",
+        "הבלש קונאן",
+        "Detektyw Conan",
+        "المحقق كونان",
+        "名侦探柯南",
+        "Meitantei Conan: Keisaku Gakkou Hen - Wild Police Story",
+        "名探偵コナン 警察学校編 Wild Police Story",
+        "Détective Conan",
+        "ยอดนักสืบจิ๋วโคนัน",
+        "Thám Tử Lừng Danh Conan",
+        "Detektiv Conan",
+        "Detetive Conan"
+      ],
+      "title": "Detective Conan",
+      "route": "detective-conan",
+      "episode": "Ep 1226",
+      "episodeNumber": "1226",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T12:30:00.000Z",
+      "originalReleaseDate": "2027-01-09T12:30:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/case-closed",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll",
+        "Netflix"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx235-MyYT7K3chBdO.jpg",
+      "anilistId": 235,
+      "anilistOffers": [
+        {
+          "service": "Prime Video",
+          "url": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P"
+        },
+        {
+          "service": "Crackle",
+          "url": "https://www.crackle.com/details/00bf3d7c-564a-49a7-9661-b57c8743882c/case-closed"
+        },
+        {
+          "service": "Tubi TV",
+          "url": "https://tubitv.com/series/300010357/case-closed-subbed?start=true"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@conan_anime"
+        }
+      ],
+      "anilistTitle": "Detective Conan",
+      "anilistUrl": "https://anilist.co/anime/235",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 81,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
+      "officialSources": [
+        "https://www.ytv.co.jp/conan/",
+        "https://www.ytv.co.jp/conan/police/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/case-closed",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Netflix"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/G8WUN280N",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Prime Video",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28bc4759-75bf-845c-8267-87b5b6e52fcc",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Amazon Prime Video with Ads",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28bc4759-75bf-845c-8267-87b5b6e52fcc",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "CanalSurMas",
+              "url": "https://www.canalsurmas.es/videos/detail/270447-asesinato-en-la-monta%C3%B1a-rusa",
+              "monetizationType": "ADS"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fb9e6f4c-156e-4505-a492-a4185715ad5b",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Rakuten TV",
+              "url": "https://www.rakuten.tv/es/tv_shows/detective-conan",
+              "monetizationType": "ADS"
+            }
+          ],
+          "justwatchId": "ts10145",
+          "matchedTitle": "O Detective Conan",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T19:52:04.008Z",
+          "lastAttemptAt": "2026-12-27T19:52:04.008Z",
+          "inputSignature": "[\"TV\",null,[\"Case Closed\",\"Detectiu Conan\",\"Detective Conan\",\"Detektiv Conan\",\"Detektyw Conan\",\"Detetive Conan\",\"Détective Conan\",\"Meitantei Conan\",\"Meitantei Conan: Keisaku Gakkou Hen - Wild Police Story\",\"O Detective Conan\",\"Thám Tử Lừng Danh Conan\",\"הבלש קונאן\",\"المحقق كونان\",\"ยอดนักสืบจิ๋วโคนัน\",\"名侦探柯南\",\"名探偵コナン\",\"名探偵コナン 警察学校編 Wild Police Story\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-27T19:52:04.008Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/G8WUN280N",
+        "Prime Video": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28bc4759-75bf-845c-8267-87b5b6e52fcc",
+        "Amazon Prime Video with Ads": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28bc4759-75bf-845c-8267-87b5b6e52fcc",
+        "CanalSurMas": "https://www.canalsurmas.es/videos/detail/270447-asesinato-en-la-monta%C3%B1a-rusa",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fb9e6f4c-156e-4505-a492-a4185715ad5b",
+        "Rakuten TV": "https://www.rakuten.tv/es/tv_shows/detective-conan"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-meitantei-precure-48-2027-01-10t02-30-00-01-00",
+      "animeKey": "meitantei-precure",
+      "titles": [
+        "Meitantei Precure!",
+        "Star Detective Precure!",
+        "名探偵プリキュア！",
+        "TanPre",
+        "たんプリ"
+      ],
+      "title": "Meitantei Precure!",
+      "route": "meitantei-precure",
+      "episode": "Ep 48",
+      "episodeNumber": "48",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-10T01:30:00.000Z",
+      "originalReleaseDate": "2027-01-10T01:30:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00369409",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202957-fxZGgJTvwXzP.jpg",
+      "anilistId": 202957,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00369409"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/@precure/videos"
+        }
+      ],
+      "anilistTitle": "Star Detective Precure!",
+      "anilistUrl": "https://anilist.co/anime/202957",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 76,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-27T19:51:59.812Z",
+      "officialSources": [
+        "https://www.toei-anim.co.jp/tv/star-detective_precure/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00369409",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00369411JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4fa99e76-2793-491b-8141-9b526c95942c",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts508493",
+          "matchedTitle": "Star Detective Precure!",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-27T19:52:04.008Z",
+          "lastAttemptAt": "2026-12-27T19:52:04.008Z",
+          "inputSignature": "[\"TV\",null,[\"Meitantei Precure!\",\"Star Detective PreCure!\",\"Star Detective Precure!\",\"TanPre\",\"たんプリ\",\"名探偵プリキュア！\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-27T19:52:04.008Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00369411JAJP",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4fa99e76-2793-491b-8141-9b526c95942c"
       },
       "platformStatus": "verified",
       "platformStale": false
