@@ -1,60 +1,6 @@
 {
   "releases": [
     {
-      "id": "schedule-dragon-ball-super-beerus-13-2027-01-10t17-00-00-01-00",
-      "animeKey": "dragon-ball-super-beerus",
-      "titles": [
-        "Dragon Ball Super: Beerus",
-        "ドラゴンボール超 ビルス",
-        "DBS Beerus",
-        "ดราก้อนบอล ซูเปอร์: บีรุส"
-      ],
-      "title": "Dragon Ball Super: Beerus",
-      "route": "dragon-ball-super-beerus",
-      "episode": "Ep 13",
-      "episodeNumber": "13",
-      "airType": "SUB",
-      "delayed": true,
-      "scheduleStatus": "rescheduled",
-      "releaseDate": "2027-01-10T16:00:00.000Z",
-      "originalReleaseDate": "2027-01-10T16:00:00.000Z",
-      "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
-      "allServices": [
-        "Apple TV+",
-        "Crunchyroll",
-        "Hulu",
-        "Netflix"
-      ],
-      "hasAllowedPlatform": true,
-      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
-      "anilistId": 206814,
-      "anilistOffers": [
-        {
-          "service": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
-        },
-        {
-          "service": "Netflix",
-          "url": "https://www.netflix.com/title/83189604"
-        }
-      ],
-      "anilistTitle": "Dragon Ball Super: Beerus",
-      "anilistUrl": "https://anilist.co/anime/206814",
-      "anilistFormat": "TV",
-      "anilistYear": null,
-      "anilistScore": 79,
-      "confirmedSubDate": "",
-      "officialEvidence": [],
-      "lastDelayCheck": "2026-12-28T01:18:58.391Z",
-      "officialSources": [
-        "https://dragonball-super.com/",
-        "https://dragonball-super.com/en/"
-      ],
-      "delayCheckError": "",
-      "delayResearchStatus": "unconfirmed"
-    },
-    {
       "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
       "animeKey": "magic-knight-rayearth-2026",
       "titles": [
@@ -857,6 +803,125 @@
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00369411JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4fa99e76-2793-491b-8141-9b526c95942c"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-dragon-ball-super-beerus-13-2027-01-10t17-00-00-01-00",
+      "animeKey": "dragon-ball-super-beerus",
+      "titles": [
+        "Dragon Ball Super: Beerus",
+        "ドラゴンボール超 ビルス",
+        "DBS Beerus",
+        "ดราก้อนบอล ซูเปอร์: บีรุส"
+      ],
+      "title": "Dragon Ball Super: Beerus",
+      "route": "dragon-ball-super-beerus",
+      "episode": "Ep 13",
+      "episodeNumber": "13",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-10T16:00:00.000Z",
+      "originalReleaseDate": "2027-01-10T16:00:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll",
+        "Hulu",
+        "Netflix"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg",
+      "anilistId": 206814,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00389311/dragon-ball-super-beerus"
+        },
+        {
+          "service": "Netflix",
+          "url": "https://www.netflix.com/title/83189604"
+        }
+      ],
+      "anilistTitle": "Dragon Ball Super: Beerus",
+      "anilistUrl": "https://anilist.co/anime/206814",
+      "anilistFormat": "TV",
+      "anilistYear": null,
+      "anilistScore": 79,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2026-12-28T01:18:58.391Z",
+      "officialSources": [
+        "https://dragonball-super.com/",
+        "https://dragonball-super.com/en/"
+      ],
+      "delayCheckError": "",
+      "delayResearchStatus": "unconfirmed",
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00389311",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Hulu",
+          "Netflix"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00389313JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Netflix",
+              "url": "https://www.netflix.com/title/83189604",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Disney+",
+              "url": "https://www.disneyplus.com/browse/entity-cbfdd45c-2b4c-43e9-821f-92928c4b2af1",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Animebox Channel Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197",
+              "monetizationType": "FLATRATE"
+            },
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts517188",
+          "matchedTitle": "Dragon Ball Super: Beerus",
+          "aliases": [],
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-28T01:18:59.507Z",
+          "lastAttemptAt": "2026-12-28T01:18:59.507Z",
+          "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-28T01:18:59.507Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
+        "Netflix": "https://www.netflix.com/title/83189604",
+        "Disney+": "https://www.disneyplus.com/browse/entity-cbfdd45c-2b4c-43e9-821f-92928c4b2af1",
+        "Animebox Channel Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197",
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bdb94f8-cc1d-49e9-a753-94afaea1e197"
       },
       "platformStatus": "verified",
       "platformStale": false
