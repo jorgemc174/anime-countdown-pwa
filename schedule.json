@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T17:07:00.764Z",
-  "checkedAt": "2026-12-30T17:07:00.764Z",
+  "updatedAt": "2026-12-30T23:43:57.124Z",
+  "checkedAt": "2026-12-30T23:43:57.124Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -59,8 +59,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"PSYREN\",\"PSYЯEN\",\"PSYЯEN -サイレン-\",\"Psyren\"]]"
         }
       },
@@ -68,7 +68,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252DEDE",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.859f6f1e-02c3-4d8d-83f5-4f2971a4d06a"
@@ -130,8 +130,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Battle Spirits [Re] Zekkai No Ku\",\"Battle Spirits [Re] 絶界の空\",\"Battle Spirits [Re]: Zekkai no Kuu\"]]"
         }
       },
@@ -139,7 +139,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385794JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9c3aad11-76d3-4cc0-bea3-087c1947a3ef"
@@ -205,8 +205,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -214,7 +214,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -347,8 +347,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Paw & Palaces\",\"Zi Jin: Yu Miao Fang\",\"紫禁·御喵房\"]]"
         }
       },
@@ -356,10 +356,85 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385715ZHCN",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f2bd8af-825f-431b-9d44-a7082ad2fa3e"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-1-2026-12-30t17-00-00-01-00",
+      "animeKey": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "titles": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+        "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+      ],
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "episode": "Ep 1",
+      "episodeNumber": "1",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2026-12-30T16:00:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+      "anilistId": 202503,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392352"
+        }
+      ],
+      "anilistTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "anilistUrl": "https://anilist.co/anime/202503",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts507285",
+          "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -417,8 +492,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -426,7 +501,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -567,8 +642,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -576,7 +651,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -744,8 +819,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -753,7 +828,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -834,8 +909,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -843,7 +918,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -909,8 +984,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -918,7 +993,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -975,8 +1050,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -984,11 +1059,86 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
       "platformStatus": "no-offers",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-2-2027-01-06t17-00-00-01-00",
+      "animeKey": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "titles": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+        "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+      ],
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "episode": "Ep 2",
+      "episodeNumber": "2",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-06T16:00:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+      "anilistId": 202503,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392352"
+        }
+      ],
+      "anilistTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "anilistUrl": "https://anilist.co/anime/202503",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts507285",
+          "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
       "platformStale": false
     },
     {
@@ -1044,8 +1194,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -1053,7 +1203,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -1276,8 +1426,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -1285,7 +1435,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -1459,8 +1609,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -1468,7 +1618,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -1544,8 +1694,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -1553,7 +1703,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -1720,8 +1870,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -1729,7 +1879,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -1799,8 +1949,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -1808,7 +1958,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -1874,8 +2024,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -1883,7 +2033,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -1940,8 +2090,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -1949,7 +2099,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -2045,6 +2195,81 @@
       "platformStale": false
     },
     {
+      "id": "schedule-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-3-2027-01-13t17-00-00-01-00",
+      "animeKey": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "titles": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+        "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+      ],
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "episode": "Ep 3",
+      "episodeNumber": "3",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-13T16:00:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+      "anilistId": 202503,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392352"
+        }
+      ],
+      "anilistTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "anilistUrl": "https://anilist.co/anime/202503",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts507285",
+          "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
       "id": "schedule-aoki-denshou-welsh-shedar-12-2027-01-14t20-00-00-01-00",
       "animeKey": "aoki-denshou-welsh-shedar",
       "titles": [
@@ -2097,8 +2322,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -2106,7 +2331,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -2329,8 +2554,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -2338,7 +2563,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -2600,8 +2825,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -2609,7 +2834,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -2887,8 +3112,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]"
         }
       },
@@ -2896,7 +3121,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -3058,8 +3283,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -3067,7 +3292,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -3165,8 +3390,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -3174,7 +3399,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -3345,8 +3570,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -3354,7 +3579,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -3424,8 +3649,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -3433,7 +3658,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -3499,8 +3724,8 @@
           "aliases": [],
           "season": 2,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Disney Twisted-Wonderland The Animation: Episode of Savanaclaw\",\"Disney Twisted-Wonderland: A Série - O Episódio de Savanaclaw\",\"Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw\",\"Disney Twisted-Wonderland: La serie\",\"Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW\",\"Disney Twisted-Wonderland: The Animation\",\"Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw\",\"ディズニー ツイステッドワンダーランド ザ アニメーション エピソード オブ サバナクロー\",\"ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」\"]]"
         }
       },
@@ -3508,7 +3733,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Disney+": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
       },
@@ -3565,8 +3790,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Bride of the Barrier Master\",\"Kekkaishi no Ichirinka\",\"結界師の一輪華\"]]"
         }
       },
@@ -3574,7 +3799,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Netflix": "https://www.netflix.com/title/82036677"
       },
@@ -3670,6 +3895,81 @@
       "platformStale": false
     },
     {
+      "id": "schedule-majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru-4-2027-01-20t17-00-00-01-00",
+      "animeKey": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "titles": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+        "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+        "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+      ],
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
+      "episode": "Ep 4",
+      "episodeNumber": "4",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-20T16:00:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png",
+      "anilistId": 202503,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392352"
+        }
+      ],
+      "anilistTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+      "anilistUrl": "https://anilist.co/anime/202503",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts507285",
+          "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
       "id": "schedule-tamala-2030-a-punk-cat-in-dark-1-2027-01-22t06-00-00-01-00",
       "animeKey": "tamala-2030-a-punk-cat-in-dark",
       "titles": [
@@ -3723,8 +4023,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"SHOW\",null,[\"TAMALA 2030\",\"TAMALA 2030 -a punk cat in dark-\",\"TAMALA 2030: A Punk Cat in Dark\",\"TAMALA 2030: a punk cat in dark\",\"Tamala 2030\"]]"
         }
       },
@@ -3732,7 +4032,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/@TAMALA_2030"
       },
@@ -3955,8 +4255,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
         }
       },
@@ -3964,7 +4264,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -4226,8 +4526,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -4235,7 +4535,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -4624,8 +4924,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -4633,7 +4933,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -4731,8 +5031,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -4740,7 +5040,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -5109,8 +5409,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -5118,7 +5418,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -5293,8 +5593,8 @@
           "aliases": [],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T17:07:00.916Z",
-          "lastAttemptAt": "2026-12-30T17:07:00.916Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"Gensou Suikoden\",\"La frontera azul\",\"Suikoden\",\"Suikoden: The Anime\",\"幻想水滸伝\"]]"
         }
       },
@@ -5302,7 +5602,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T17:07:00.916Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00393473/suikoden",
         "YouTube": "https://www.youtube.com/playlist?list=PLVEC_1AvVqqE"
@@ -5748,8 +6048,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T06:45:07.741Z",
-          "lastAttemptAt": "2026-12-30T06:45:07.741Z",
+          "checkedAt": "2026-12-30T23:43:57.329Z",
+          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -5757,7 +6057,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T06:45:07.741Z",
+      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -5780,23 +6080,23 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-30T06:45:07.741Z"
+        "lastAttemptAt": "2026-12-30T23:43:57.329Z"
       }
     ],
     "degraded": false,
     "totalFailure": false,
-    "queued": 5,
+    "queued": 0,
     "rateLimited": false,
     "retryAt": null,
     "outage": {
-      "lastSuccessAt": "2026-12-30T17:07:00.916Z",
+      "lastSuccessAt": "2026-12-30T23:43:57.329Z",
       "days": 0,
       "alert": false
     },
     "coverage": {
       "ES": {
-        "total": 24,
-        "verified": 14,
+        "total": 25,
+        "verified": 15,
         "pending": 0,
         "stale": 0
       }
@@ -5805,7 +6105,7 @@
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-30T17:07:00.916Z",
-    "series": 24
+    "checkedAt": "2026-12-30T23:43:57.329Z",
+    "series": 25
   }
 }
