@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T06:43:29.022Z",
-  "checkedAt": "2026-12-31T06:43:29.022Z",
+  "updatedAt": "2026-12-31T17:18:32.964Z",
+  "checkedAt": "2026-12-31T17:18:32.964Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -22,7 +22,7 @@
       "releaseDate": "2026-12-28T14:30:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384252DEDE",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384252PTBR",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
@@ -45,7 +45,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384252DEDE",
+              "url": "https://www.crunchyroll.com/watch/GE00384252PTBR",
               "monetizationType": "FLATRATE"
             },
             {
@@ -59,8 +59,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"PSYREN\",\"PSYЯEN\",\"PSYЯEN -サイレン-\",\"Psyren\"]]"
         }
       },
@@ -68,9 +68,9 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252DEDE",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252PTBR",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.859f6f1e-02c3-4d8d-83f5-4f2971a4d06a"
       },
       "platformStatus": "verified",
@@ -130,8 +130,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Battle Spirits [Re] Zekkai No Ku\",\"Battle Spirits [Re] 絶界の空\",\"Battle Spirits [Re]: Zekkai no Kuu\"]]"
         }
       },
@@ -139,7 +139,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385794JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9c3aad11-76d3-4cc0-bea3-087c1947a3ef"
@@ -186,7 +186,7 @@
       "anilistUrl": "https://anilist.co/anime/202282",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 69,
+      "anilistScore": 70,
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
@@ -311,7 +311,7 @@
       "releaseDate": "2026-12-30T14:30:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00385715ZHCN",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00375141JAJP",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
@@ -334,7 +334,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00385715ZHCN",
+              "url": "https://www.crunchyroll.com/watch/GE00375141JAJP",
               "monetizationType": "FLATRATE"
             },
             {
@@ -348,8 +348,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Paw & Palaces\",\"Zi Jin: Yu Miao Fang\",\"紫禁·御喵房\"]]"
         }
       },
@@ -357,9 +357,9 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385715ZHCN",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00375141JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f2bd8af-825f-431b-9d44-a7082ad2fa3e"
       },
       "platformStatus": "verified",
@@ -383,9 +383,10 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2026-12-30T16:00:00.000Z",
       "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00393735JAJP",
       "allServices": [
+        "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
@@ -401,6 +402,7 @@
       "anilistUrl": "https://anilist.co/anime/202503",
       "anilistFormat": "ONA",
       "anilistYear": null,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
@@ -415,6 +417,11 @@
           "status": "verified",
           "offers": [
             {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00393735JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
               "service": "Crunchyroll Amazon Channel",
               "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
               "monetizationType": "FLATRATE"
@@ -422,10 +429,11 @@
           ],
           "justwatchId": "ts507285",
           "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
@@ -433,9 +441,250 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-xing-men-2-2026-12-31t03-01-00-01-00",
+      "animeKey": "xing-men",
+      "titles": [
+        "Xing Men",
+        "Star Gate",
+        "星门",
+        "赤月临空",
+        "Xingmen"
+      ],
+      "title": "Xing Men",
+      "route": "xingmen",
+      "episode": "Ep 2",
+      "episodeNumber": "2",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2026-12-31T02:01:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+      "allServices": [
+        "Crunchyroll",
+        "Tencent Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
+      "anilistId": 168102,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384012"
+        },
+        {
+          "service": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+        }
+      ],
+      "anilistTitle": "Star Gate",
+      "anilistUrl": "https://anilist.co/anime/168102",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "anilistScore": 63,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "Star Gate",
+            "Xing Men",
+            "星门",
+            "赤月临空",
+            "Xingmen"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384012"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
+        "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+      },
+      "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-monogatari-series-off-monster-season-wazamonogatari-karen-ogre-2-2026-12-31t14-30-00-01-00",
+      "animeKey": "monogatari-series-off-monster-season-wazamonogatari-karen-ogre",
+      "titles": [
+        "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
+      ],
+      "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+      "route": "monogatari-series-off-and-monster-season-shin-episode",
+      "episode": "Ep 2",
+      "episodeNumber": "2",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2026-12-31T13:30:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+      "allServices": [
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://img.animeschedule.net/production/assets/public/img/anime/jpg/default/monogatari-series-off-and-monster-season-shin-episode-78bfee3394f7674580dc2d1c9b7f79c3.jpg",
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series"
+        }
+      ],
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series",
+        "allServices": [
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+            "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"SHOW\",null,[\"MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre\",\"Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre\",\"〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series"
+      },
+      "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-sudachi-no-maoujou-1-2026-12-31t15-31-00-01-00",
+      "animeKey": "sudachi-no-maoujou",
+      "titles": [
+        "Sudachi no Maoujou",
+        "The Fledgling Demon Lord's Starter Shop",
+        "すだちの魔王城"
+      ],
+      "title": "Sudachi no Maoujou",
+      "route": "sudachi-no-maoujou",
+      "episode": "Ep 1",
+      "episodeNumber": "1",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2026-12-31T14:31:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+      "anilistId": 213497,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392351"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+        }
+      ],
+      "anilistTitle": "The Fledgling Demon Lord's Starter Shop",
+      "anilistUrl": "https://anilist.co/anime/213497",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392351",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts558148",
+          "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -493,8 +742,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -502,7 +751,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -820,8 +1069,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T06:43:29.203Z",
-          "lastAttemptAt": "2026-12-31T06:43:29.203Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -829,7 +1078,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T06:43:29.203Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -910,8 +1159,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -919,7 +1168,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -966,7 +1215,7 @@
       "anilistUrl": "https://anilist.co/anime/202282",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 69,
+      "anilistScore": 70,
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
@@ -1085,9 +1334,10 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-06T16:00:00.000Z",
       "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00393735JAJP",
       "allServices": [
+        "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
@@ -1103,6 +1353,7 @@
       "anilistUrl": "https://anilist.co/anime/202503",
       "anilistFormat": "ONA",
       "anilistYear": null,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
@@ -1117,6 +1368,11 @@
           "status": "verified",
           "offers": [
             {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00393735JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
               "service": "Crunchyroll Amazon Channel",
               "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
               "monetizationType": "FLATRATE"
@@ -1124,10 +1380,11 @@
           ],
           "justwatchId": "ts507285",
           "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
@@ -1135,9 +1392,181 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-xing-men-4-2027-01-07t03-01-00-01-00",
+      "animeKey": "xing-men",
+      "titles": [
+        "Xing Men",
+        "Star Gate",
+        "星门",
+        "赤月临空",
+        "Xingmen"
+      ],
+      "title": "Xing Men",
+      "route": "xingmen",
+      "episode": "Ep 4",
+      "episodeNumber": "4",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-07T02:01:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+      "allServices": [
+        "Crunchyroll",
+        "Tencent Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
+      "anilistId": 168102,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384012"
+        },
+        {
+          "service": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+        }
+      ],
+      "anilistTitle": "Star Gate",
+      "anilistUrl": "https://anilist.co/anime/168102",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "anilistScore": 63,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "Star Gate",
+            "Xing Men",
+            "星门",
+            "赤月临空",
+            "Xingmen"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384012"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
+        "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+      },
+      "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-sudachi-no-maoujou-2-2027-01-07t15-31-00-01-00",
+      "animeKey": "sudachi-no-maoujou",
+      "titles": [
+        "Sudachi no Maoujou",
+        "The Fledgling Demon Lord's Starter Shop",
+        "すだちの魔王城"
+      ],
+      "title": "Sudachi no Maoujou",
+      "route": "sudachi-no-maoujou",
+      "episode": "Ep 2",
+      "episodeNumber": "2",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-07T14:31:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+      "anilistId": 213497,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392351"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+        }
+      ],
+      "anilistTitle": "The Fledgling Demon Lord's Starter Shop",
+      "anilistUrl": "https://anilist.co/anime/213497",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392351",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts558148",
+          "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -1195,8 +1624,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -1204,7 +1633,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -1610,8 +2039,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -1619,7 +2048,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -1695,8 +2124,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T06:43:29.203Z",
-          "lastAttemptAt": "2026-12-31T06:43:29.203Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -1704,7 +2133,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T06:43:29.203Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -1871,8 +2300,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -1880,7 +2309,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -2006,7 +2435,7 @@
       "anilistUrl": "https://anilist.co/anime/202282",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 69,
+      "anilistScore": 70,
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
@@ -2213,9 +2642,10 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-13T16:00:00.000Z",
       "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00393735JAJP",
       "allServices": [
+        "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
@@ -2231,6 +2661,7 @@
       "anilistUrl": "https://anilist.co/anime/202503",
       "anilistFormat": "ONA",
       "anilistYear": null,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
@@ -2245,6 +2676,11 @@
           "status": "verified",
           "offers": [
             {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00393735JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
               "service": "Crunchyroll Amazon Channel",
               "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
               "monetizationType": "FLATRATE"
@@ -2252,10 +2688,11 @@
           ],
           "justwatchId": "ts507285",
           "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
@@ -2263,9 +2700,181 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-xing-men-6-2027-01-14t03-01-00-01-00",
+      "animeKey": "xing-men",
+      "titles": [
+        "Xing Men",
+        "Star Gate",
+        "星门",
+        "赤月临空",
+        "Xingmen"
+      ],
+      "title": "Xing Men",
+      "route": "xingmen",
+      "episode": "Ep 6",
+      "episodeNumber": "6",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-14T02:01:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+      "allServices": [
+        "Crunchyroll",
+        "Tencent Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
+      "anilistId": 168102,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384012"
+        },
+        {
+          "service": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+        }
+      ],
+      "anilistTitle": "Star Gate",
+      "anilistUrl": "https://anilist.co/anime/168102",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "anilistScore": 63,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "Star Gate",
+            "Xing Men",
+            "星门",
+            "赤月临空",
+            "Xingmen"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384012"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
+        "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+      },
+      "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-sudachi-no-maoujou-3-2027-01-14t15-31-00-01-00",
+      "animeKey": "sudachi-no-maoujou",
+      "titles": [
+        "Sudachi no Maoujou",
+        "The Fledgling Demon Lord's Starter Shop",
+        "すだちの魔王城"
+      ],
+      "title": "Sudachi no Maoujou",
+      "route": "sudachi-no-maoujou",
+      "episode": "Ep 3",
+      "episodeNumber": "3",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-14T14:31:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+      "anilistId": 213497,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392351"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+        }
+      ],
+      "anilistTitle": "The Fledgling Demon Lord's Starter Shop",
+      "anilistUrl": "https://anilist.co/anime/213497",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392351",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts558148",
+          "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -2323,8 +2932,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -2332,7 +2941,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -2826,8 +3435,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -2835,7 +3444,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -3113,8 +3722,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]"
         }
       },
@@ -3122,7 +3731,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -3284,8 +3893,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T06:43:29.203Z",
-          "lastAttemptAt": "2026-12-31T06:43:29.203Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -3293,7 +3902,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T06:43:29.203Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -3391,8 +4000,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -3400,7 +4009,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -3571,8 +4180,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -3580,7 +4189,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -3706,7 +4315,7 @@
       "anilistUrl": "https://anilist.co/anime/202282",
       "anilistFormat": "ONA",
       "anilistYear": null,
-      "anilistScore": 69,
+      "anilistScore": 70,
       "basePlatforms": {
         "service": "Disney+",
         "serviceUrl": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
@@ -3913,9 +4522,10 @@
       "scheduleStatus": "scheduled",
       "releaseDate": "2027-01-20T16:00:00.000Z",
       "originalReleaseDate": "",
-      "service": "Crunchyroll Amazon Channel",
-      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00393735JAJP",
       "allServices": [
+        "Crunchyroll",
         "Crunchyroll Amazon Channel"
       ],
       "hasAllowedPlatform": true,
@@ -3931,6 +4541,7 @@
       "anilistUrl": "https://anilist.co/anime/202503",
       "anilistFormat": "ONA",
       "anilistYear": null,
+      "anilistScore": 71,
       "basePlatforms": {
         "service": "Crunchyroll",
         "serviceUrl": "https://www.crunchyroll.com/series/GT00392352",
@@ -3945,6 +4556,11 @@
           "status": "verified",
           "offers": [
             {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/watch/GE00393735JAJP",
+              "monetizationType": "FLATRATE"
+            },
+            {
               "service": "Crunchyroll Amazon Channel",
               "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2",
               "monetizationType": "FLATRATE"
@@ -3952,10 +4568,11 @@
           ],
           "justwatchId": "ts507285",
           "matchedTitle": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
@@ -3963,9 +4580,181 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
+      },
+      "platformStatus": "verified",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-xing-men-8-2027-01-21t03-01-00-01-00",
+      "animeKey": "xing-men",
+      "titles": [
+        "Xing Men",
+        "Star Gate",
+        "星门",
+        "赤月临空",
+        "Xingmen"
+      ],
+      "title": "Xing Men",
+      "route": "xingmen",
+      "episode": "Ep 8",
+      "episodeNumber": "8",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-21T02:01:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+      "allServices": [
+        "Crunchyroll",
+        "Tencent Video"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx168102-wtI0o8nmm6bn.jpg",
+      "anilistId": 168102,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00384012"
+        },
+        {
+          "service": "Tencent Video",
+          "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+        }
+      ],
+      "anilistTitle": "Star Gate",
+      "anilistUrl": "https://anilist.co/anime/168102",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "anilistScore": 63,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00384012",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "not-found",
+          "offers": [],
+          "season": null,
+          "aliases": [
+            "Star Gate",
+            "Xing Men",
+            "星门",
+            "赤月临空",
+            "Xingmen"
+          ],
+          "anilistOffers": [
+            {
+              "service": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384012"
+            },
+            {
+              "service": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+            }
+          ],
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
+        }
+      },
+      "platformSource": "anilist",
+      "jwVerified": false,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
+        "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
+      },
+      "platformStatus": "not-found",
+      "platformStale": false
+    },
+    {
+      "id": "schedule-sudachi-no-maoujou-4-2027-01-21t15-31-00-01-00",
+      "animeKey": "sudachi-no-maoujou",
+      "titles": [
+        "Sudachi no Maoujou",
+        "The Fledgling Demon Lord's Starter Shop",
+        "すだちの魔王城"
+      ],
+      "title": "Sudachi no Maoujou",
+      "route": "sudachi-no-maoujou",
+      "episode": "Ep 4",
+      "episodeNumber": "4",
+      "airType": "SUB",
+      "delayed": false,
+      "scheduleStatus": "scheduled",
+      "releaseDate": "2027-01-21T14:31:00.000Z",
+      "originalReleaseDate": "",
+      "service": "Crunchyroll Amazon Channel",
+      "serviceUrl": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+      "allServices": [
+        "Crunchyroll Amazon Channel"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg",
+      "anilistId": 213497,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00392351"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+        }
+      ],
+      "anilistTitle": "The Fledgling Demon Lord's Starter Shop",
+      "anilistUrl": "https://anilist.co/anime/213497",
+      "anilistFormat": "ONA",
+      "anilistYear": null,
+      "basePlatforms": {
+        "service": "Crunchyroll",
+        "serviceUrl": "https://www.crunchyroll.com/series/GT00392351",
+        "allServices": [
+          "Apple TV+",
+          "Crunchyroll",
+          "Bilibili"
+        ],
+        "hasAllowedPlatform": true
+      },
+      "platformsByCountry": {
+        "ES": {
+          "status": "verified",
+          "offers": [
+            {
+              "service": "Crunchyroll Amazon Channel",
+              "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7",
+              "monetizationType": "FLATRATE"
+            }
+          ],
+          "justwatchId": "ts558148",
+          "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "season": 1,
+          "lookupVersion": 9,
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+        }
+      },
+      "platformSource": "justwatch",
+      "jwVerified": true,
+      "jwSource": "shared",
+      "jwCountry": "ES",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "serviceUrls": {
+        "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
       "platformStatus": "verified",
       "platformStale": false
@@ -4024,8 +4813,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"SHOW\",null,[\"TAMALA 2030\",\"TAMALA 2030 -a punk cat in dark-\",\"TAMALA 2030: A Punk Cat in Dark\",\"TAMALA 2030: a punk cat in dark\",\"Tamala 2030\"]]"
         }
       },
@@ -4033,7 +4822,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/@TAMALA_2030"
       },
@@ -4527,8 +5316,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -4536,7 +5325,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -4925,8 +5714,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T06:43:29.203Z",
-          "lastAttemptAt": "2026-12-31T06:43:29.203Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -4934,7 +5723,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T06:43:29.203Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -5032,8 +5821,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -5041,7 +5830,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -5410,8 +6199,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -5419,7 +6208,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -6049,8 +6838,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-30T23:43:57.329Z",
-          "lastAttemptAt": "2026-12-30T23:43:57.329Z",
+          "checkedAt": "2026-12-31T17:18:33.077Z",
+          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -6058,7 +6847,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-30T23:43:57.329Z",
+      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -6071,9 +6860,27 @@
     }
   ],
   "platforms": {
-    "checked": 15,
+    "checked": 14,
     "errors": 0,
     "issues": [
+      {
+        "key": "anilist-168102",
+        "title": "Xing Men",
+        "country": "ES",
+        "reason": "unresolved-title-with-source-platform",
+        "status": "not-found",
+        "errorProvider": null,
+        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
+      },
+      {
+        "key": "monogatariseriesoffmonsterseasonwazamonogatarikarenogre",
+        "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "country": "ES",
+        "reason": "unresolved-title-with-source-platform",
+        "status": "not-found",
+        "errorProvider": null,
+        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
+      },
       {
         "key": "anilist-205907",
         "title": "Huo Wang",
@@ -6081,23 +6888,23 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-30T23:43:57.329Z"
+        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
       }
     ],
     "degraded": false,
     "totalFailure": false,
-    "queued": 5,
+    "queued": 4,
     "rateLimited": false,
     "retryAt": null,
     "outage": {
-      "lastSuccessAt": "2026-12-31T06:43:29.203Z",
+      "lastSuccessAt": "2026-12-31T17:18:33.077Z",
       "days": 0,
       "alert": false
     },
     "coverage": {
       "ES": {
-        "total": 25,
-        "verified": 15,
+        "total": 28,
+        "verified": 16,
         "pending": 0,
         "stale": 0
       }
@@ -6106,7 +6913,7 @@
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-31T06:43:29.203Z",
-    "series": 25
+    "checkedAt": "2026-12-31T17:18:33.077Z",
+    "series": 28
   }
 }
