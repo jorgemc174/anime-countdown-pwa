@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:42:17.734Z",
-  "checkedAt": "2026-12-31T23:42:17.734Z",
+  "updatedAt": "2027-01-01T07:10:03.658Z",
+  "checkedAt": "2027-01-01T07:10:03.658Z",
   "timezone": "Europe/Madrid",
   "source": "AnimeSchedule+AniList",
   "releases": [
@@ -22,7 +22,7 @@
       "releaseDate": "2026-12-28T14:30:00.000Z",
       "originalReleaseDate": "",
       "service": "Crunchyroll",
-      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384252PTBR",
+      "serviceUrl": "https://www.crunchyroll.com/watch/GE00384252DEDE",
       "allServices": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
@@ -45,7 +45,7 @@
           "offers": [
             {
               "service": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/watch/GE00384252PTBR",
+              "url": "https://www.crunchyroll.com/watch/GE00384252DEDE",
               "monetizationType": "FLATRATE"
             },
             {
@@ -59,8 +59,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"PSYREN\",\"PSYЯEN\",\"PSYЯEN -サイレン-\",\"Psyren\"]]"
         }
       },
@@ -68,9 +68,9 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
-        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252PTBR",
+        "Crunchyroll": "https://www.crunchyroll.com/watch/GE00384252DEDE",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.859f6f1e-02c3-4d8d-83f5-4f2971a4d06a"
       },
       "platformStatus": "verified",
@@ -130,8 +130,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Battle Spirits [Re] Zekkai No Ku\",\"Battle Spirits [Re] 絶界の空\",\"Battle Spirits [Re]: Zekkai no Kuu\"]]"
         }
       },
@@ -139,7 +139,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00385794JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9c3aad11-76d3-4cc0-bea3-087c1947a3ef"
@@ -348,8 +348,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Paw & Palaces\",\"Zi Jin: Yu Miao Fang\",\"紫禁·御喵房\"]]"
         }
       },
@@ -357,7 +357,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00375141JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4f2bd8af-825f-431b-9d44-a7082ad2fa3e"
@@ -372,7 +372,8 @@
         "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
         "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+        "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
       ],
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -432,16 +433,16 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
@@ -524,8 +525,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
         }
       },
@@ -533,7 +534,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
@@ -584,6 +585,7 @@
           "offers": [],
           "season": null,
           "aliases": [
+            "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
             "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
             "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
           ],
@@ -594,16 +596,16 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"SHOW\",null,[\"MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre\",\"Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre\",\"〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"SHOW\",null,[\"MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre\",\"MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre\",\"Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre\",\"〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ\"]]"
         }
       },
       "platformSource": "anilist",
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/G69PXP1EY/monogatari-series"
       },
@@ -616,7 +618,8 @@
       "titles": [
         "Sudachi no Maoujou",
         "The Fledgling Demon Lord's Starter Shop",
-        "すだちの魔王城"
+        "すだちの魔王城",
+        "Замок начинающего владыки демонов"
       ],
       "title": "Sudachi no Maoujou",
       "route": "sudachi-no-maoujou",
@@ -671,18 +674,19 @@
           ],
           "justwatchId": "ts558148",
           "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"Замок начинающего владыки демонов\",\"すだちの魔王城\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
@@ -742,8 +746,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -751,7 +755,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -893,8 +897,12 @@
           "anilistOffers": [],
           "lookupVersion": 9,
           "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
-          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2027-01-01T07:25:03.826Z"
         }
       },
       "platformSource": "",
@@ -904,7 +912,7 @@
       "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-rilakkuma-goyururi-yume-no-tabi-39-2027-01-02t02-00-00-01-00",
@@ -1069,8 +1077,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -1078,7 +1086,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -1159,8 +1167,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -1168,7 +1176,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -1323,7 +1331,8 @@
         "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
         "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+        "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
       ],
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -1383,16 +1392,16 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
@@ -1475,8 +1484,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
         }
       },
@@ -1484,7 +1493,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
@@ -1498,7 +1507,8 @@
       "titles": [
         "Sudachi no Maoujou",
         "The Fledgling Demon Lord's Starter Shop",
-        "すだちの魔王城"
+        "すだちの魔王城",
+        "Замок начинающего владыки демонов"
       ],
       "title": "Sudachi no Maoujou",
       "route": "sudachi-no-maoujou",
@@ -1553,18 +1563,19 @@
           ],
           "justwatchId": "ts558148",
           "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"Замок начинающего владыки демонов\",\"すだちの魔王城\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
@@ -1624,8 +1635,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -1633,7 +1644,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -1857,8 +1868,12 @@
           "anilistOffers": [],
           "lookupVersion": 9,
           "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
-          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2027-01-01T07:25:03.826Z"
         }
       },
       "platformSource": "",
@@ -1868,7 +1883,7 @@
       "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-rilakkuma-goyururi-yume-no-tabi-40-2027-01-09t02-00-00-01-00",
@@ -2039,8 +2054,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -2048,7 +2063,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -2124,8 +2139,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -2133,7 +2148,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -2300,8 +2315,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -2309,7 +2324,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -2631,7 +2646,8 @@
         "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
         "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+        "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
       ],
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -2691,16 +2707,16 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
@@ -2783,8 +2799,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
         }
       },
@@ -2792,7 +2808,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
@@ -2806,7 +2822,8 @@
       "titles": [
         "Sudachi no Maoujou",
         "The Fledgling Demon Lord's Starter Shop",
-        "すだちの魔王城"
+        "すだちの魔王城",
+        "Замок начинающего владыки демонов"
       ],
       "title": "Sudachi no Maoujou",
       "route": "sudachi-no-maoujou",
@@ -2861,18 +2878,19 @@
           ],
           "justwatchId": "ts558148",
           "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"Замок начинающего владыки демонов\",\"すだちの魔王城\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
@@ -2932,8 +2950,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Aoki Denshou Welsh & Shedar\",\"Aoki Denshou: Welsh & Shedar\",\"Welsh & Shedar\",\"蒼き伝承 ウェルシュ&シェーダー\",\"蒼き伝承 ウェルシュ＆シェダー\"]]"
         }
       },
@@ -2941,7 +2959,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
       },
@@ -3165,8 +3183,12 @@
           "anilistOffers": [],
           "lookupVersion": 9,
           "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
-          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2027-01-01T07:25:03.826Z"
         }
       },
       "platformSource": "",
@@ -3176,7 +3198,7 @@
       "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-keroro-gunsou-14-2027-01-16t02-00-00-01-00",
@@ -3435,8 +3457,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -3444,7 +3466,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -3722,8 +3744,8 @@
           ],
           "anilistOffers": [],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"Magical Girl Madoka Magica Movie 4\",\"Mahou Shoujo Madoka☆Magica: Walpurgis no Kaiten\",\"Puella Magi Madoka Magica Le Film - La Nuit de Walpurgis : Ressuscitée\",\"Puella Magi Madoka Magica Movie 4\",\"Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-\",\"Puella Magi Madoka Magica. La Película. La Noche de Walpurgis. El Ascenso\",\"สาวน้อยเวทมนตร์ มาโดกะ มาจิก้า เดอะ มูฟวี่〈การหวนคืนแห่งวัลเพอร์กิส〉\",\"劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉\"]]"
         }
       },
@@ -3731,7 +3753,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
       "platformStale": false
@@ -3893,8 +3915,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -3902,7 +3924,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -4000,8 +4022,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -4009,7 +4031,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -4180,8 +4202,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -4189,7 +4211,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -4511,7 +4533,8 @@
         "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
         "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
         "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
-        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life"
+        "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+        "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
       ],
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "route": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-moteamashita-jumyou-de-ikeru-densetsu-to-naru",
@@ -4571,16 +4594,16 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru\",\"Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life\",\"The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend\",\"The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend\",\"Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни\",\"魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00393735JAJP",
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ba11f50-c23b-4ef9-9ee7-530eb1c08fd2"
@@ -4663,8 +4686,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Star Gate\",\"Xing Men\",\"Xingmen\",\"星门\",\"赤月临空\"]]"
         }
       },
@@ -4672,7 +4695,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384012",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200kqm01b6.html"
@@ -4686,7 +4709,8 @@
       "titles": [
         "Sudachi no Maoujou",
         "The Fledgling Demon Lord's Starter Shop",
-        "すだちの魔王城"
+        "すだちの魔王城",
+        "Замок начинающего владыки демонов"
       ],
       "title": "Sudachi no Maoujou",
       "route": "sudachi-no-maoujou",
@@ -4741,18 +4765,19 @@
           ],
           "justwatchId": "ts558148",
           "matchedTitle": "The Fledgling Demon Lord's Starter Shop",
+          "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
-          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"すだちの魔王城\"]]"
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"ONA\",null,[\"Sudachi no Maoujou\",\"The Fledgling Demon Lord's Starter Shop\",\"Замок начинающего владыки демонов\",\"すだちの魔王城\"]]"
         }
       },
       "platformSource": "justwatch",
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll Amazon Channel": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.529bc151-d80a-418d-81e0-5715fa3f42d7"
       },
@@ -4813,8 +4838,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"SHOW\",null,[\"TAMALA 2030\",\"TAMALA 2030 -a punk cat in dark-\",\"TAMALA 2030: A Punk Cat in Dark\",\"TAMALA 2030: a punk cat in dark\",\"Tamala 2030\"]]"
         }
       },
@@ -4822,7 +4847,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/@TAMALA_2030"
       },
@@ -5046,8 +5071,12 @@
           "anilistOffers": [],
           "lookupVersion": 9,
           "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
-          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]"
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
+          "inputSignature": "[\"TV\",null,[\"I am the only one who is not attacked in the world filled with zombies.\",\"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked\",\"Zombie no Afureta Sekai de Ore dake ga Osowarenai\",\"ゾンビのあふれた世界で俺だけが襲われない\"]]",
+          "lastError": "No se pudo consultar JustWatch; se reintentará automáticamente.",
+          "errorProvider": "JustWatch",
+          "consecutiveErrors": 1,
+          "nextRetryAt": "2027-01-01T07:25:03.826Z"
         }
       },
       "platformSource": "",
@@ -5057,7 +5086,7 @@
       "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
       "serviceUrls": {},
       "platformStatus": "not-found",
-      "platformStale": false
+      "platformStale": true
     },
     {
       "id": "schedule-keroro-gunsou-15-2027-01-23t02-00-00-01-00",
@@ -5316,8 +5345,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Dao Gui Yi Xian\",\"Dao of the Bizarre Immortal \",\"Huo Wang\",\"火旺\",\"道诡异仙\"]]"
         }
       },
@@ -5325,7 +5354,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/series/GT00384002/huo-wang",
         "Tencent Video": "https://v.qq.com/x/cover/mzc00200r0e75sq/g41034q0qs1.html"
@@ -5714,8 +5743,8 @@
             }
           ],
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T23:42:17.905Z",
-          "lastAttemptAt": "2026-12-31T23:42:17.905Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"ONA\",null,[\"Holo Graffiti\",\"Holo no Graffiti\",\"Hologra\",\"Hologra 3D Short Animation\",\"Hololive\",\"הולולייב\",\"ホロぐら\",\"ホロのぐらふぃてぃ\"]]"
         }
       },
@@ -5723,7 +5752,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T23:42:17.905Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "YouTube": "https://www.youtube.com/playlist?list=PL1NeGg1woXqngQytLzL8lJJLYwmzk1Wuq"
       },
@@ -5821,8 +5850,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -5830,7 +5859,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -6199,8 +6228,8 @@
           ],
           "season": null,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"Kyouran Reijou Nia Liston\",\"Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku\",\"Nia Liston, la spietata nobildonna - Cronache delle grandiose gesta dell'impareggiabile guerriera ammazzadèi reincarnatasi in una giovane nobildonna cagionevole di salute\",\"Nia Liston: The Merciless Maiden\",\"คุณหนูจอมคลั่ง เนีย ลิสตัน\",\"凶乱令嬢ニア・リストン\",\"凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録\"]]"
         }
       },
@@ -6208,7 +6237,7 @@
       "jwVerified": false,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "HIDIVE": "https://www.hidive.com/season/39540",
         "Bilibili TV": "https://www.bilibili.tv/en/media/2433665",
@@ -6838,8 +6867,8 @@
           "aliases": [],
           "season": 1,
           "lookupVersion": 9,
-          "checkedAt": "2026-12-31T17:18:33.077Z",
-          "lastAttemptAt": "2026-12-31T17:18:33.077Z",
+          "checkedAt": "2027-01-01T07:10:03.826Z",
+          "lastAttemptAt": "2027-01-01T07:10:03.826Z",
           "inputSignature": "[\"TV\",null,[\"DBS Beerus\",\"Dragon Ball Super : Beerus\",\"Dragon Ball Super: Beerus\",\"ดราก้อนบอล ซูเปอร์: บีรุส\",\"ドラゴンボール超 ビルス\"]]"
         }
       },
@@ -6847,7 +6876,7 @@
       "jwVerified": true,
       "jwSource": "shared",
       "jwCountry": "ES",
-      "jwVerifiedAt": "2026-12-31T17:18:33.077Z",
+      "jwVerifiedAt": "2027-01-01T07:10:03.826Z",
       "serviceUrls": {
         "Crunchyroll": "https://www.crunchyroll.com/watch/GE00389313JAJP",
         "Netflix": "https://www.netflix.com/title/83189604",
@@ -6861,7 +6890,7 @@
   ],
   "platforms": {
     "checked": 15,
-    "errors": 0,
+    "errors": 1,
     "issues": [
       {
         "key": "anilist-168102",
@@ -6870,7 +6899,7 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
+        "lastAttemptAt": "2027-01-01T07:10:03.826Z"
       },
       {
         "key": "monogatariseriesoffmonsterseasonwazamonogatarikarenogre",
@@ -6879,7 +6908,16 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
+        "lastAttemptAt": "2027-01-01T07:10:03.826Z"
+      },
+      {
+        "key": "anilist-174427",
+        "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+        "country": "ES",
+        "reason": "lookup-error",
+        "status": "not-found",
+        "errorProvider": "JustWatch",
+        "lastAttemptAt": "2027-01-01T07:10:03.826Z"
       },
       {
         "key": "anilist-205907",
@@ -6888,16 +6926,16 @@
         "reason": "unresolved-title-with-source-platform",
         "status": "not-found",
         "errorProvider": null,
-        "lastAttemptAt": "2026-12-31T17:18:33.077Z"
+        "lastAttemptAt": "2027-01-01T07:10:03.826Z"
       }
     ],
     "degraded": false,
     "totalFailure": false,
-    "queued": 7,
+    "queued": 3,
     "rateLimited": false,
     "retryAt": null,
     "outage": {
-      "lastSuccessAt": "2026-12-31T23:42:17.905Z",
+      "lastSuccessAt": "2027-01-01T07:10:03.826Z",
       "days": 0,
       "alert": false
     },
@@ -6906,14 +6944,14 @@
         "total": 28,
         "verified": 16,
         "pending": 0,
-        "stale": 0
+        "stale": 1
       }
     },
     "countries": [
       "ES"
     ],
     "source": "JustWatch",
-    "checkedAt": "2026-12-31T23:42:17.905Z",
+    "checkedAt": "2027-01-01T07:10:03.826Z",
     "series": 28
   }
 }
