@@ -1,6 +1,65 @@
 {
   "releases": [
     {
+      "id": "schedule-rilakkuma-goyururi-yume-no-tabi-39-2027-01-09t02-00-00-01-00",
+      "animeKey": "rilakkuma-goyururi-yume-no-tabi",
+      "titles": [
+        "Rilakkuma: Goyururi Yume no Tabi",
+        "リラックマ ～ごゆるり夢の旅～",
+        "Rilakkuma",
+        "RILAKKUMA",
+        "リラックマ",
+        "リラックマ アニメ",
+        "Rilakkuma Anime",
+        "Rilakkuma: A Leisurely Dream Journey",
+        "Rilakkuma: Tekuteku Sekai Ryokou",
+        "リラックマ てくてく世界旅行",
+        "Rilakkuma: A Fine Day for a Full Tummy"
+      ],
+      "title": "Rilakkuma: Goyururi Yume no Tabi",
+      "route": "rilakkuma",
+      "episode": "Ep 39",
+      "episodeNumber": "39",
+      "airType": "SUB",
+      "delayed": true,
+      "scheduleStatus": "rescheduled",
+      "releaseDate": "2027-01-09T01:00:00.000Z",
+      "originalReleaseDate": "2027-01-09T01:00:00.000Z",
+      "service": "Crunchyroll",
+      "serviceUrl": "https://www.crunchyroll.com/series/GT00374493/rilakkuma",
+      "allServices": [
+        "Apple TV+",
+        "Crunchyroll"
+      ],
+      "hasAllowedPlatform": true,
+      "coverUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b183231-z7SgjmXZBcoX.png",
+      "anilistId": 183231,
+      "anilistOffers": [
+        {
+          "service": "Crunchyroll",
+          "url": "https://www.crunchyroll.com/series/GT00374493/rilakkuma"
+        },
+        {
+          "service": "YouTube",
+          "url": "https://youtube.com/playlist?list=PLwLSw1_eDZl39KDdjidupfewWK2xookSn&si=KFtJ1_LN_fRNx4QX"
+        }
+      ],
+      "anilistTitle": "RILAKKUMA",
+      "anilistUrl": "https://anilist.co/anime/183231",
+      "anilistFormat": "TV_SHORT",
+      "anilistYear": null,
+      "anilistScore": 65,
+      "confirmedSubDate": "",
+      "officialEvidence": [],
+      "lastDelayCheck": "2027-01-02T06:41:09.192Z",
+      "officialSources": [
+        "https://rilakkuma-anime.com/",
+        "https://rilakkuma-anime-en.com/"
+      ],
+      "delayCheckError": "No se pudo consultar una fuente oficial; se reintentará",
+      "delayResearchStatus": "error"
+    },
+    {
       "id": "schedule-magic-knight-rayearth-2026-11-2027-01-06t16-15-00-01-00",
       "animeKey": "magic-knight-rayearth-2026",
       "titles": [
